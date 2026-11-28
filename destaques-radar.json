@@ -1,7 +1,7 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T18:20:58.663058Z",
+  "checked_at": "2026-11-28T18:26:14.485629Z",
   "status": "checado",
   "items": [
     {
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataque em Gaza mata dois funcionários de Médicos Sem Fronteiras que Israel associa ao Hamas",
+      "summary": "Médicos Sem Fronteiras (MSF) expressaram indignação no sábado após um ataque israelense ter matado dois membros da equipe em uma clínica em Gaza, enquanto as Forças Armadas israelenses afirmaram que os dois eram \"terroristas\" do Hamas. O ataque de sexta-feira à noite na Cidade de Gaza foi imediatamente condenado pelo chefe da Organização Mundial da Saúde da ",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+      "published_on": "28/11/2026 10:31 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "As grandes ambições da Rússia em relação à IA são prejudicadas pelas restrições da guerra",
       "summary": "As autoridades russas veem a inteligência artificial como uma forma de resolver os problemas urgentes do país. Mas o desenvolvimento tecnológico da Rússia tem sido freado.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "27/11/2026 08:30 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/7122287ab3f20af90367c34d8dc195ae0c32c24f/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Departamento de Trabalho e Previdência do Reino Unido confirma ciberataque aos seus sistemas",
-      "summary": "Porta-voz afirma que o DWP está trabalhando para entender a causa do ataque após os serviços de benefícios e pensões terem sido colocados offline. O Departamento de Trabalho e Pensões confirmou que foi alvo de um ciberataque, um dia depois de os serviços de benefícios e pensões terem sido colocados offline. O DWP desativou vários sistemas na sexta-feira, e m",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-      "published_on": "28/11/2026 12:46 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ef31645b62e7d758ff7508beb1309ff6",
       "selection": "automatic"
     }
   ]
