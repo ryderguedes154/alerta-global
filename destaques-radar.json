@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T19:02:48.938996Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T19:08:38.356481Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra com Israel transformou Gaza em um cemitério tóxico, diz relatório",
+      "summary": "Ofensiva militar israelense causou grave contaminação ambiental na região, que pode ter chegado à 99% do território ocupado pelo Hamas",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/guerra-com-israel-transformou-gaza-em-um-cemiterio-toxico-diz-relatorio/",
+      "published_on": "28/11/2026 15:00 (Boa Vista)",
+      "image": "https://admin.preprod.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/Pilhas-de-residuos-em-Khan-Younis-sul-de-Gaza.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
       "published_on": "28/11/2026 14:06 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Anúncio pedindo o fim da ajuda militar dos EUA a Israel foi retirado pela NBC: relatos",
-      "summary": "O Projeto de Políticas da IMEU disse à Al Jazeera que ainda não havia recebido notícias da NBC após as notícias de que o anúncio não seria exibido novamente.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-      "published_on": "28/11/2026 12:43 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906",
       "selection": "automatic"
     },
     {
