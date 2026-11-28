@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T19:39:25.145264Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T19:44:32.147613Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataque em Gaza mata dois guardas de MSF que Israel afirma serem combatentes do Hamas",
+      "summary": "As IDF acusou os dois homens mortos de serem terroristas se passando por trabalhadores humanitários.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+      "published_on": "28/11/2026 15:40 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/6420351d-07a4-4796-8dfa-03a6d8ae4bd2/thumbnail/1200x630/747dceb281ae2118a35ba37ea177a826/gettyimages-2306688555.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
       "published_on": "28/11/2026 14:18 (Boa Vista)",
       "image": "https://s.france24.com/media/display/1800e8dc-eb57-11f1-a749-81bc2b1dcd65/w:1024/p:16x9/EN-20261128-180246-180738-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia e Ucrânia atacam infraestrutura energética, com 10 mortos nos ataques",
-      "summary": "Os ataques entre a Rússia e a Ucrânia se tornaram mais frequentes e híbridos, à medida que se aproxima o quinto aniversário da invasão.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-      "published_on": "28/11/2026 14:06 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
