@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T22:43:45.158741Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T22:48:56.076905Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
+      "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio, segundo uma reportagem publicada pelo jornal americano The Washington Post neste sábado (28). A apuração, baseada em relatos de duas fontes, af",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
+      "published_on": "28/11/2026 18:36 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Ataque em Gaza mata dois guardas de MSF que Israel diz serem combatentes do Hamas",
       "summary": "As IDF acusou os dois homens mortos de serem terroristas se passando por trabalhadores humanitários.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -26,7 +39,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
-      "published_on": "28/11/2026 16:39 (Boa Vista)",
+      "published_on": "28/11/2026 16:57 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/6420351d-07a4-4796-8dfa-03a6d8ae4bd2/thumbnail/1200x630/747dceb281ae2118a35ba37ea177a826/gettyimages-2306688555.jpg",
       "selection": "automatic"
     },
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "27/11/2026 08:30 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/7122287ab3f20af90367c34d8dc195ae0c32c24f/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Departamento de Trabalho e Previdência do Reino Unido confirma ciberataque aos seus sistemas",
-      "summary": "Porta-voz afirma que o DWP está trabalhando para entender a causa do ataque após os serviços de benefícios e pensões terem sido colocados offline. O Departamento de Trabalho e Pensões confirmou que foi alvo de um ciberataque, um dia depois de os serviços de benefícios e pensões terem sido colocados offline. O DWP desativou vários sistemas na sexta-feira, e m",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-      "published_on": "28/11/2026 16:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ef31645b62e7d758ff7508beb1309ff6",
       "selection": "automatic"
     }
   ]
