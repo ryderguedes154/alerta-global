@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T17:17:44.716653Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T17:23:36.794575Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Anúncio pedindo o fim da ajuda militar dos EUA a Israel foi retirado pela NBC: relatos",
+      "summary": "O Projeto de Políticas da IMEU disse à Al Jazeera que ainda não havia recebido notícias da NBC após as notícias de que o anúncio não seria exibido novamente.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "published_on": "28/11/2026 12:43 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906",
       "selection": "automatic"
     },
     {
@@ -57,32 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Os ataques profundos da Ucrânia aumentam em escala e alcance na Rússia e além dela",
-      "summary": "Uma campanha destinada a privar a máquina de guerra de Moscou de combustível, armas e dinheiro foi criticada pelo governo Trump.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "published_on": "28/11/2026 09:25 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Análise: Irã quer um “baby boom”, mas economia estagnada impede isso",
-      "summary": "Líder Supremo alerta para crise demográfica e declínio da taxa de natalidade no país de 93 milhões de habitantes; ao contrário das economias avançadas que enfrentam desafios semelhantes, o Irã corre o risco de envelhecer antes de se tornar próspero",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/analise-ira-quer-um-baby-boom-mas-economia-em-dificuldades-impede-isso/",
-      "published_on": "28/11/2026 07:00 (Boa Vista)",
-      "image": "https://admin.alpha.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/MOJTABA-KHAMENEI.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "As grandes ambições da Rússia em relação à IA são prejudicadas pelas restrições da guerra",
       "summary": "As autoridades russas veem a inteligência artificial como uma forma de resolver os problemas urgentes do país. Mas o desenvolvimento tecnológico da Rússia tem sido freado.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
       "published_on": "27/11/2026 11:18 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Republicanos repensam as tarifas, dando aos democratas uma oportunidade de desafiar Trump",
+      "summary": "WASHINGTON (AP) — Os democratas que esperam atenuar as tarifas do presidente Donald Trump quando retomarem o controle do Congresso podem encontrar aliados em um lugar improvável: entre seus colegas republicanos. Depois de derrotas eleitorais devastadoras, centradas no aumento dos custos, muitos republicanos disseram que estão abertos a reconsiderar...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "27/11/2026 08:30 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/7122287ab3f20af90367c34d8dc195ae0c32c24f/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
