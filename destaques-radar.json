@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T20:36:31.213342Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T20:41:39.578943Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -18,7 +18,7 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque em Gaza mata dois guardas de MSF que Israel afirma serem combatentes do Hamas",
+      "title": "Ataque em Gaza mata dois guardas de MSF que Israel diz serem combatentes do Hamas",
       "summary": "As IDF acusou os dois homens mortos de serem terroristas se passando por trabalhadores humanitários.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
@@ -26,7 +26,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
-      "published_on": "28/11/2026 16:28 (Boa Vista)",
+      "published_on": "28/11/2026 16:39 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/6420351d-07a4-4796-8dfa-03a6d8ae4bd2/thumbnail/1200x630/747dceb281ae2118a35ba37ea177a826/gettyimages-2306688555.jpg",
       "selection": "automatic"
     },
@@ -54,19 +54,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/guerra-com-israel-transformou-gaza-em-um-cemiterio-toxico-diz-relatorio/",
       "published_on": "28/11/2026 15:00 (Boa Vista)",
       "image": "https://admin.preprod.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/Pilhas-de-residuos-em-Khan-Younis-sul-de-Gaza.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataque em Gaza mata dois funcionários de Médicos Sem Fronteiras que Israel associa ao Hamas",
-      "summary": "Médicos Sem Fronteiras (MSF) expressaram indignação no sábado após um ataque israelense ter matado dois membros da equipe em uma clínica em Gaza, enquanto as Forças Armadas israelenses afirmaram que os dois eram \"terroristas\" do Hamas. O ataque de sexta-feira à noite na Cidade de Gaza foi imediatamente condenado pelo chefe da Organização Mundial da Saúde da ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
-      "published_on": "28/11/2026 10:31 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "27/11/2026 08:30 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/7122287ab3f20af90367c34d8dc195ae0c32c24f/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O Departamento de Trabalho e Previdência do Reino Unido confirma ciberataque aos seus sistemas",
+      "summary": "Porta-voz afirma que o DWP está trabalhando para entender a causa do ataque após os serviços de benefícios e pensões terem sido colocados offline. O Departamento de Trabalho e Pensões confirmou que foi alvo de um ciberataque, um dia depois de os serviços de benefícios e pensões terem sido colocados offline. O DWP desativou vários sistemas na sexta-feira, e m",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+      "published_on": "28/11/2026 16:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/0d82e1461d1d579ccc389c5c6840749137a2819f/310_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ef31645b62e7d758ff7508beb1309ff6",
       "selection": "automatic"
     }
   ]
