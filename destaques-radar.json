@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-28T22:54:05.790690Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-28T22:59:20.502837Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Em meio aos ataques russos, a Ucrânia restringe a divulgação de informações sobre o seu impacto",
+      "summary": "À medida que os ataques russos continuam, as autoridades ucranianas anunciaram restrições aos meios de comunicação social que informam sobre danos em infra-estruturas críticas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+      "published_on": "28/11/2026 18:44 (Boa Vista)",
+      "image": "https://static.dw.com/image/80086104_6.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
       "published_on": "28/11/2026 16:20 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra com Israel transformou Gaza em um cemitério tóxico, diz relatório",
-      "summary": "Ofensiva militar israelense causou grave contaminação ambiental na região, que pode ter chegado à 99% do território ocupado pelo Hamas",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/guerra-com-israel-transformou-gaza-em-um-cemiterio-toxico-diz-relatorio/",
-      "published_on": "28/11/2026 15:00 (Boa Vista)",
-      "image": "https://admin.preprod.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/Pilhas-de-residuos-em-Khan-Younis-sul-de-Gaza.jpg?w=200",
       "selection": "automatic"
     },
     {
