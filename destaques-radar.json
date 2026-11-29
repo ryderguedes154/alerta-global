@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T19:11:32.216128Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T19:16:42.057828Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A SpaceX nega a notícia de que o Irã usou o Starlink em ataques contra os EUA.",
-      "summary": "A coalizão liderada pela Arábia Saudita, que está lutando contra a milícia Houthi apoiada pelo Irã, disse que interceptou mais ataques com mísseis balísticos no sábado.",
+      "title": "SpaceX nega o conteúdo de um artigo do “Washington Post” segundo o qual o Irã usou Starlink na guerra",
+      "summary": "“Deixe-me ser claro: não temos nenhuma evidência, nem internamente nem do Pentágono, indicando que o Starlink foi usado pelas forças iranianas”, respondeu a empresa no X.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-      "published_on": "29/11/2026 14:53 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/0ff638e5-e007-4748-94d4-b63f2346e1c7/thumbnail/1200x630/619b101a9878af6bcaf7e5c185a55d10/gettyimages-2306688209.jpg",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+      "published_on": "29/11/2026 15:08 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/10/27/0/0/3500/2333/1440/960/60/0/abb5f75_ftp-1-4v6ir02kuzqy-2026-10-27t100017z-1086144442-rc2srlaw086n-rtrmadp-3-israel-cyber-discovertech-starlink.JPG",
       "selection": "automatic"
     },
     {
