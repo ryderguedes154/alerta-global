@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T19:33:06.695463Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T19:38:13.769953Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "SpaceX nega o conteúdo de um artigo do “Washington Post” segundo o qual o Irã usou Starlink na guerra",
-      "summary": "“Deixe-me ser claro: não temos nenhuma evidência, nem internamente nem do Pentágono, indicando que o Starlink foi usado pelas forças iranianas”, respondeu a empresa no X.",
+      "title": "Guerra de palavras: o debate sobre o “terrorismo judaico” de Israel",
+      "summary": "À medida que Gaza desaparece das manchetes, a violência na Cisjordânia aumenta – e os meios de comunicação israelitas lutam com a ideia de “terrorismo judaico”.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
-      "published_on": "29/11/2026 15:08 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/10/27/0/0/3500/2333/1440/960/60/0/abb5f75_ftp-1-4v6ir02kuzqy-2026-10-27t100017z-1086144442-rc2srlaw086n-rtrmadp-3-israel-cyber-discovertech-starlink.JPG",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "published_on": "29/11/2026 15:30 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?resize=1920%2C1080&quality=80",
       "selection": "automatic"
     },
     {
