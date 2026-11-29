@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T15:28:42.354772Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T15:33:51.203345Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques matam pelo menos 4 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Rússia continua a bombardear a Ucrânia com ataques mortais, e Kiev segue com os ataques de drones",
-      "summary": "Pelo menos quatro pessoas foram mortas em ambos os lados da fronteira entre a Rússia e a Ucrânia no fim de semana, disseram as autoridades no domingo, enquanto Moscou continua a bombardear a Ucrânia com mísseis e Kiev segue com sua estratégia de ataques com drones.",
+      "title": "Líder Supremo do Irã reformula inteligência após falhas na guerra com EUA",
+      "summary": "Decisão ocorre após exposição de erros graves na segurança do país durante conflito contra os Estados Unidos e Israel",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-      "published_on": "29/11/2026 11:10 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/fe274e0c-ec04-11f1-a5da-77d069279b82/w:1024/p:16x9/AP26333375040429.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/lider-supremo-do-ira-reformula-inteligencia-apos-falhas-na-guerra-com-eua/",
+      "published_on": "29/11/2026 11:18 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Crise-dos-Bebes-no-Ira-1.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -57,29 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Irã usou tecnologia Starlink em ataques contra forças dos EUA, diz jornal",
-      "summary": "Elon Musk, CEO da SpaceX, ficou enfurecido ao tomar conhecimento dos usos não autorizados, informou o jornal americano Washington Post, citando fontes",
+      "title": "Após a falsa saída de Jensen Huang da Nvidia, a guerra dos chips entre os Estados Unidos e a China se intensifica",
+      "summary": "Aproveitando o caso de Jensen Huang, o CEO da gigante dos semicondutores, o governo Trump restringiu o acesso das empresas chinesas aos chips americanos, especialmente por meio do Sudeste Asiático. Uma nova etapa em uma estratégia de contenção cuja eficácia ainda é debatida em Washington.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/",
-      "published_on": "29/11/2026 00:47 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/protestos-turquia.jpeg.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "O comércio de jumentos do Paquistão para a China coloca em risco os meios de subsistência rurais",
-      "summary": "À medida que a demanda por peles e carne de burro aumenta, as famílias pobres do Baluchistão lutam para substituir os animais dos quais dependem.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
-      "published_on": "29/11/2026 05:40 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Image-7-1795940343.jpg?resize=1200%2C675",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+      "published_on": "29/11/2026 00:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/28/0/0/3600/2400/1440/960/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "published_on": "28/11/2026 20:15 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Taiwan vota para encerrar a política de \"pátria livre de energia nuclear\" e reabrir as portas para o uso da energia nuclear",
+      "summary": "TAIPÉ, Taiwan (AP) — A maioria dos moradores de Taiwan que votaram nas eleições locais de sábado optou por abandonar uma política que visava eliminar gradualmente as usinas nucleares da ilha, uma mudança que, segundo o Partido Nacionalista da oposição, impulsionará a economia. A questão do referendo iniciada pelo …",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "29/11/2026 00:13 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/05a1663fd225f709720089367de47a30e51f4ce0/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
