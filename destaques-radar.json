@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T00:16:41.779999Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T00:22:16.732477Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra no Irã ao vivo: petroleiro em chamas em Ormuz enquanto os combates no Iêmen continuam",
+      "summary": "A Marinha do Irã informou que um petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "published_on": "28/11/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -57,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque em Gaza mata dois guardas de MSF que Israel diz serem combatentes do Hamas",
-      "summary": "As IDF acusou os dois homens mortos de serem terroristas se passando por trabalhadores humanitários.",
+      "title": "Ataque em Gaza mata dois funcionários de Médicos Sem Fronteiras que Israel associa ao Hamas",
+      "summary": "Médicos Sem Fronteiras (MSF) expressaram indignação no sábado após um ataque israelense ter matado dois membros da equipe em uma clínica em Gaza, enquanto as Forças Armadas israelenses afirmaram que os dois eram \"terroristas\" do Hamas. O ataque de sexta-feira à noite na Cidade de Gaza foi imediatamente condenado pelo chefe da Organização Mundial da Saúde da ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
+      "category": "Saúde",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
-      "published_on": "28/11/2026 16:57 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/6420351d-07a4-4796-8dfa-03a6d8ae4bd2/thumbnail/1200x630/747dceb281ae2118a35ba37ea177a826/gettyimages-2306688555.jpg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
+      "published_on": "28/11/2026 10:31 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
       "published_on": "27/11/2026 11:18 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Republicanos repensam as tarifas, dando aos democratas uma oportunidade de desafiar Trump",
-      "summary": "WASHINGTON (AP) — Os democratas que esperam atenuar as tarifas do presidente Donald Trump quando retomarem o controle do Congresso podem encontrar aliados em um lugar improvável: entre seus colegas republicanos. Depois de derrotas eleitorais devastadoras, centradas no aumento dos custos, muitos republicanos disseram que estão abertos a reconsiderar...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "27/11/2026 08:30 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/7122287ab3f20af90367c34d8dc195ae0c32c24f/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
