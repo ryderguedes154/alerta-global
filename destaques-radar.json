@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T05:11:17.051918Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T05:16:30.101396Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "published_on": "28/11/2026 19:14 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto",
+      "summary": "Um policial com roupa de proteção trabalha no Aeroporto de Leipzig/Halle em Schkeuditz, Alemanha, em 5 de agosto de 2026, depois que a polícia disse que especialistas em explosivos examinaram um drone perto de uma pista, e depois que uma aeronave de carga da DHL atingiu um objeto desconhecido ao decolar do aeroporto durante a noite, causando um pouso não pro",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml",
+      "published_on": "29/11/2026 01:10 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/jRdz-9TAqaMM4bwNYqR99Fw5P_U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/y/4Eg0XORAaxtde8Njq8SQ/2026-08-06t121428z-1545967995-rc2csma2fx1q-rtrmadp-3-germany-security-airport.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
       "published_on": "28/11/2026 23:03 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
-      "selection": "automatic"
-    },
-    {
-      "title": "A guerra de Putin contra a Ucrânia não mostra sinais de desaceleração, apesar dos esforços de Trump",
-      "summary": "A guerra do presidente russo Vladimir Putin contra a Ucrânia não mostra sinais de desaceleração, apesar da declaração do presidente Trump de que ele pediu o fim da agressão militar na esperança de chegar a um acordo. Aaron Navarro tem os detalhes.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
-      "published_on": "28/11/2026 22:00 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/29/29104f7e-f324-4163-8a1d-45a96209d32e/thumbnail/1200x630/6e6e2c0d896758bcbd811d48e1e733c6/cbsn-fusion-putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts-thumbnail.jpg",
       "selection": "automatic"
     },
     {
