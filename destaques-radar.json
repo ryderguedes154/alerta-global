@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T12:25:27.653258Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T12:30:58.449937Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O Irã usou o Starlink de Musk em ataques contra as forças dos EUA?",
+      "summary": "O Washington Post informa que o Irã usou o serviço de internet via satélite da Starlink nos primeiros dias da guerra.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+      "published_on": "29/11/2026 08:05 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25255329319393-1795954839.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Guerra leva Ucrânia a proteger sementes em depósito no Ártico",
       "summary": "Material genético foi transferido de Kharkiv para a Noruega em meio à guerra; iniciativa busca preservar variedades agrícolas que podem contribuir para a segurança alimentar e a adaptação das lavouras às mudanças climáticas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -66,20 +79,7 @@
       "source": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/",
       "published_on": "29/11/2026 00:47 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/sanchez-vota.jpeg.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Após a falsa saída de Jensen Huang da Nvidia, a guerra dos chips entre os Estados Unidos e a China se intensifica",
-      "summary": "Aproveitando o caso de Jensen Huang, o CEO da gigante dos semicondutores, o governo Trump restringiu o acesso das empresas chinesas aos chips americanos, especialmente por meio do Sudeste Asiático. Uma nova etapa em uma estratégia de contenção cuja eficácia ainda é debatida em Washington.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-      "published_on": "29/11/2026 00:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/28/0/0/3600/2400/1440/960/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM2T0XF-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
