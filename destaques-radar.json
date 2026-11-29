@@ -1,22 +1,9 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T13:12:45.780928Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T13:17:56.949805Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "62 km NNW of Yelizovo, Russia",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
-      "published_on": "28/11/2026 09:15 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
     {
       "title": "Ataques matam pelo menos 4 na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de 1.000 drones",
       "summary": "KYIV, Ucrânia (AP) – Ataques na Ucrânia e na Rússia mataram pelo menos quatro pessoas e feriram mais de 20, disseram as autoridades no domingo, enquanto Moscou disse ter abatido mais de 1.000 drones ucranianos pela segunda noite consecutiva. A Rússia e a Ucrânia intensificaram os seus ataques aéreos nos últimos meses…",
@@ -79,7 +66,7 @@
       "source": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/",
       "published_on": "29/11/2026 00:47 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/coreia-do-norte-hackers.jpeg.jpg?w=200",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM231KJ-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
       "published_on": "28/11/2026 10:31 (Boa Vista)",
       "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Terremoto de magnitude 5,0 e vários tremores secundários sacodem Los Angeles",
+      "summary": "Um terremoto de magnitude 5,0 atingiu a costa sul da Califórnia no sábado, sacudindo janelas na área de Los Angeles e forçando um avião a abortar o pouso no aeroporto da cidade. O terremoto ocorreu na costa de Manhattan Beach, uma cidade perto de Los Angeles, informou o US Geological Survey, e foi seguido por uma série de tremores secundários.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+      "published_on": "29/11/2026 08:15 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/55554cc2-ebee-11f1-9172-f9cf020caef6/w:1024/p:16x9/2026-11-28T222305Z-450719489-RC29XOAGFOI9-RTRMADP-3-CALIFORNIA-EARTHQUAKE.jpg",
       "selection": "automatic"
     }
   ]
