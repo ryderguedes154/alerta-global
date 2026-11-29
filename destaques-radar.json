@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T10:05:27.903798Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T10:10:43.557602Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O comércio de jumentos do Paquistão para a China coloca em risco os meios de subsistência rurais",
-      "summary": "À medida que a demanda por peles e carne de burro aumenta, as famílias pobres do Baluchistão lutam para substituir os animais dos quais dependem.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
-      "published_on": "29/11/2026 05:40 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Image-7-1795940343.jpg?resize=1200%2C675",
-      "selection": "automatic"
-    },
-    {
       "title": "Ataque em Gaza mata dois funcionários de Médicos Sem Fronteiras que Israel associa ao Hamas",
       "summary": "Médicos Sem Fronteiras (MSF) expressaram indignação no sábado após um ataque israelense ter matado dois membros da equipe em uma clínica em Gaza, enquanto as Forças Armadas israelenses afirmaram que os dois eram \"terroristas\" do Hamas. O ataque de sexta-feira à noite na Cidade de Gaza foi imediatamente condenado pelo chefe da Organização Mundial da Saúde da ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
       "published_on": "28/11/2026 10:31 (Boa Vista)",
       "image": "https://s.france24.com/media/display/3782d5d2-eb37-11f1-abb4-f9cf020caef6/w:1024/p:16x9/EN-20261128-150124-150310-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Vídeo: Voo cancela pouso no Aeroporto Internacional de Los Angeles (LAX) devido a terremoto",
+      "summary": "Um vídeo registra o momento em que um terremoto de magnitude 5,0 forçou um voo da Delta Air Lines a abortar seu pouso.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "published_on": "28/11/2026 20:15 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
       "selection": "automatic"
     }
   ]
