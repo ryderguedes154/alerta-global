@@ -1,9 +1,22 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T17:38:02.283096Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T17:43:40.666730Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
+      "summary": "QUIEV, Ucrânia (AP) — Ataques na Ucrânia e na Rússia mataram pelo menos seis pessoas e feriram mais de 20, disseram as autoridades no domingo, enquanto Moscou afirmou ter abatido mais de mil drones ucranianos pela segunda noite consecutiva. A Rússia e a Ucrânia intensificaram seus ataques aéreos nos últimos meses...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "29/11/2026 07:31 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/ebf012d689df220696b5c87e8473bf0e39b484fb/_large.jpeg",
+      "selection": "automatic"
+    },
     {
       "title": "Um inverno rigoroso na Europa pode elevar ainda mais os preços da energia, alerta o presidente da agência",
       "summary": "O Dr. Fatih Birol, da Agência Internacional de Energia, afirma que é \"impossível\" imaginar que o sistema energético voltará a ser como era antes da guerra.",
@@ -31,29 +44,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Rússia continua a bombardear a Ucrânia com ataques mortais, e Kiev segue com os ataques de drones",
-      "summary": "Pelo menos quatro pessoas foram mortas em ambos os lados da fronteira entre a Rússia e a Ucrânia no fim de semana, disseram as autoridades no domingo, enquanto Moscou continua a bombardear a Ucrânia com mísseis e Kiev segue com sua estratégia de ataques com drones.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-      "published_on": "29/11/2026 11:10 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/fe274e0c-ec04-11f1-a5da-77d069279b82/w:1024/p:16x9/AP26333375040429.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Irã usou o Starlink de Musk em ataques contra as forças dos EUA?",
-      "summary": "O Washington Post informa que o Irã usou o serviço de internet via satélite da Starlink nos primeiros dias da guerra.",
+      "title": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
+      "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio, segundo uma reportagem publicada pelo jornal americano The Washington Post neste sábado (28). A apuração, baseada em relatos de duas fontes, af",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-      "published_on": "29/11/2026 08:05 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25255329319393-1795954839.jpg?resize=1920%2C1440",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
+      "published_on": "28/11/2026 18:36 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg",
       "selection": "automatic"
     },
     {
