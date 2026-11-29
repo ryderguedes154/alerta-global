@@ -1,22 +1,9 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T23:26:52.916897Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T23:32:02.092428Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
-      "summary": "QUIEV, Ucrânia (AP) — Ataques na Ucrânia e na Rússia mataram pelo menos seis pessoas e feriram mais de 20, disseram as autoridades no domingo, enquanto Moscou afirmou ter abatido mais de mil drones ucranianos pela segunda noite consecutiva. A Rússia e a Ucrânia intensificaram seus ataques aéreos nos últimos meses...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "29/11/2026 07:31 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/ebf012d689df220696b5c87e8473bf0e39b484fb/_large.jpeg",
-      "selection": "automatic"
-    },
     {
       "title": "Ucrânia: ataques mortais atingem prédios residenciais em Zaporíjia e Odessa",
       "summary": "Duas pessoas foram mortas e outras oito ficaram feridas em ataques russos durante a noite nas regiões ucranianas de Zaporíjia e Odessa. Entre os feridos estava uma menina de 14 anos resgatada dos escombros em Zaporíjia, cuja mãe foi morta.",
@@ -41,6 +28,19 @@
       "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
       "published_on": "29/11/2026 15:30 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "A SpaceX nega o conteúdo de um artigo do \"Washington Post\" segundo o qual o Irã teria usado o Starlink na guerra no Oriente Médio",
+      "summary": "\"Vamos ser claros: não temos nenhuma evidência, nem interna nem do Pentágono, de que o Starlink tenha sido usado pelas forças iranianas\", respondeu a empresa no X.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/11/29/spacex-dement-le-contenu-d-un-article-du-washington-post-selon-lequel-l-iran-aurait-utilise-starlink-dans-la-guerre_6816381_3210.html",
+      "published_on": "29/11/2026 15:08 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/10/27/0/0/3500/2333/1440/960/60/0/abb5f75_ftp-1-4v6ir02kuzqy-2026-10-27t100017z-1086144442-rc2srlaw086n-rtrmadp-3-israel-cyber-discovertech-starlink.JPG",
       "selection": "automatic"
     },
     {
@@ -105,7 +105,7 @@
       "source": "El País",
       "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
       "published_on": "29/11/2026 17:51 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/XL4KU4NUTBLKPLISISPEJSCET4.jpg?auth=2334b54a94d527e315b1be10193fb902cadd51581020644ea3ca5982a3eb4b03",
+      "image": "https://imagenes.elpais.com/resizer/v2/5RHKHVZGNZBQDDJTB7TLRAUT5Q.jpg?auth=9eb322cd377054b87cd59f29415ddbb334a71a8b7d57f2ef67b6af3db07bdbf0",
       "selection": "automatic"
     }
   ]
