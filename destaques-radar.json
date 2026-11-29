@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T06:19:59.955113Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T06:25:55.228887Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Um inverno rigoroso na Europa pode elevar ainda mais os preços da energia, alerta o presidente da agência",
+      "summary": "O Dr. Fatih Birol, da Agência Internacional de Energia, afirma que é \"impossível\" imaginar que o sistema energético voltará a ser como era antes da guerra.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "29/11/2026 02:00 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
       "selection": "automatic"
     },
     {
@@ -53,7 +66,7 @@
       "source": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/",
       "published_on": "29/11/2026 00:47 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/eisenkot-netanyahu.jpg?w=200",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/pedro-sanchez-alberto-feijoo-espanha-e1795913109623.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
       "published_on": "29/11/2026 00:00 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/28/0/0/3600/2400/1440/960/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelensky rejeita o acordo de Trump que \"faz a Ucrânia pagar pela guerra\"",
-      "summary": "O presidente ucraniano, Volodymyr Zelenskyy, afirmou que não aceitará um acordo mediado pelos Estados Unidos que faça a Ucrânia pagar pela guerra da Rússia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-      "published_on": "28/11/2026 23:03 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
       "selection": "automatic"
     },
     {
