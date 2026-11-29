@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T12:14:55.096807Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T12:20:14.125781Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques russos matam pelo menos 3 pessoas na Ucrânia, enquanto Moscou afirma ter abatido mais de mil drones novamente",
+      "summary": "QUIEV, Ucrânia (AP) — Os ataques russos mataram pelo menos três pessoas e feriram mais de 20 em toda a Ucrânia, disseram as autoridades no domingo, enquanto a Rússia afirmou ter abatido mais de mil drones ucranianos pela segunda noite consecutiva. A Rússia e a Ucrânia intensificaram seus ataques aéreos nos últimos...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "29/11/2026 07:31 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/ebf012d689df220696b5c87e8473bf0e39b484fb/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.cnnbrasil.com.br/agro/guerra-leva-ucrania-a-proteger-sementes-em-deposito-no-artico/",
       "published_on": "29/11/2026 07:45 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/02/cofre-de-sementes-artico.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataques russos na Ucrânia matam três enquanto Moscou afirma capturar aldeia",
-      "summary": "Uma mulher foi morta quando bombas aéreas russas atingiram o centro da cidade de Zaporizhzhia, disse o governador local.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-      "published_on": "29/11/2026 06:50 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bf6f7-1795946231.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
