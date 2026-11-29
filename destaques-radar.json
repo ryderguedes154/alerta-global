@@ -1,7 +1,7 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T17:43:40.666730Z",
+  "checked_at": "2026-11-29T17:48:49.141985Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
+      "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "published_on": "29/11/2026 13:40 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
       "summary": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio, segundo uma reportagem publicada pelo jornal americano The Washington Post neste sábado (28). A apuração, baseada em relatos de duas fontes, af",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
       "published_on": "28/11/2026 18:36 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
-      "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "published_on": "29/11/2026 01:01 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
