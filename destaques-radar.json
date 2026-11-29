@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T20:51:17.975525Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T20:56:26.989317Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
@@ -18,19 +18,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Um inverno rigoroso na Europa pode elevar ainda mais os preços da energia, alerta o presidente da agência",
-      "summary": "O Dr. Fatih Birol, da Agência Internacional de Energia, afirma que é \"impossível\" imaginar que o sistema energético voltará a ser como era antes da guerra.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "29/11/2026 04:54 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Ucrânia: ataques mortais atingem prédios residenciais em Zaporíjia e Odessa",
       "summary": "Duas pessoas foram mortas e outras oito ficaram feridas em ataques russos durante a noite nas regiões ucranianas de Zaporíjia e Odessa. Entre os feridos estava uma menina de 14 anos resgatada dos escombros em Zaporíjia, cuja mãe foi morta.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,6 +28,19 @@
       "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
       "published_on": "29/11/2026 16:19 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/01/32/49/696x392_cmsv2_05a6d6da-cdec-59f8-8de8-fa0ef0334220-10013249.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra de palavras: o debate sobre o “terrorismo judaico” de Israel",
+      "summary": "À medida que Gaza desaparece das manchetes, a violência na Cisjordânia aumenta – e os meios de comunicação israelitas lutam com a ideia de “terrorismo judaico”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "published_on": "29/11/2026 15:30 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?resize=1920%2C1080&quality=80",
       "selection": "automatic"
     },
     {
