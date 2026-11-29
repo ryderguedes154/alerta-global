@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T03:17:14.552828Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T03:22:22.929678Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "As negociações sobre o clima implodiram, mas a ‘era da eletricidade’ continua, afirma o chefe de energia",
-      "summary": "Fatih Birol, chefe da Agência Internacional de Energia, disse que as forças do mercado, os centros de dados e a segurança energética estão, de qualquer forma, a impulsionar a transição limpa.",
+      "title": "Piloto recebe ordem de abortar o pouso enquanto um terremoto sacode o Aeroporto Internacional de Los Angeles (LAX)",
+      "summary": "Os controladores de tráfego aéreo ordenaram que um avião da Delta Airlines abortasse seu pouso no Aeroporto Internacional de Los Angeles.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-      "published_on": "27/11/2026 11:18 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-electric-future-kjtf/27biz-electric-future-kjtf-mediumSquareAt3X.jpg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+      "published_on": "28/11/2026 20:25 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-00.16.00-1795911554.png?resize=1200%2C675",
       "selection": "automatic"
     }
   ]
