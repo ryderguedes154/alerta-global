@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T18:14:26.186492Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T18:19:33.394589Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter abatido mais de mil drones",
@@ -70,29 +70,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 5,0 e vários tremores secundários sacodem Los Angeles",
-      "summary": "Um terremoto de magnitude 5,0 atingiu a costa sul da Califórnia no sábado, sacudindo janelas na área de Los Angeles e forçando um avião a abortar o pouso no aeroporto da cidade. O terremoto ocorreu na costa de Manhattan Beach, uma cidade perto de Los Angeles, informou o US Geological Survey, e foi seguido por uma série de tremores secundários.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-      "published_on": "29/11/2026 08:15 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/55554cc2-ebee-11f1-9172-f9cf020caef6/w:1024/p:16x9/2026-11-28T222305Z-450719489-RC29XOAGFOI9-RTRMADP-3-CALIFORNIA-EARTHQUAKE.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Vídeo: Voo cancela pouso no Aeroporto Internacional de Los Angeles (LAX) devido a terremoto",
-      "summary": "Um vídeo registra o momento em que um terremoto de magnitude 5,0 forçou um voo da Delta Air Lines a abortar seu pouso.",
+      "title": "Los Angeles é atingida por um terremoto de magnitude 5,0 e vários tremores secundários",
+      "summary": "As janelas do Aeroporto Internacional de Los Angeles (LAX) foram quebradas, e algumas lojas e moradores relataram danos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "published_on": "28/11/2026 20:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published_on": "28/11/2026 22:00 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Janelas quebradas e cacos de vidro espalhados no aeroporto de Los Angeles após um terremoto de magnitude 5,0",
+      "summary": "Um terremoto de magnitude 5,0 na costa da Califórnia quebrou janelas e espalhou cacos de vidro pelo Terminal 7 do Aeroporto Internacional de Los Angeles.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake",
+      "published_on": "29/11/2026 02:54 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/29/99/696x392_cmsv2_a8df2734-769c-524d-915f-0bc618dceff4-10012999.jpg",
       "selection": "automatic"
     },
     {
