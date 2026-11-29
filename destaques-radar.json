@@ -1,8 +1,8 @@
 {
-  "edition": "28/11/2026",
+  "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T03:58:38.379488Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T04:03:48.746859Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "published_on": "28/11/2026 19:14 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Após a falsa saída de Jensen Huang da Nvidia, a guerra dos chips entre os Estados Unidos e a China se intensifica",
+      "summary": "Aproveitando o caso de Jensen Huang, o CEO da gigante dos semicondutores, o governo Trump restringiu o acesso das empresas chinesas aos chips americanos, especialmente por meio do Sudeste Asiático. Uma nova etapa em uma estratégia de contenção cuja eficácia ainda é debatida em Washington.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+      "published_on": "29/11/2026 00:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/28/0/0/3600/2400/1440/960/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "published_on": "28/11/2026 20:15 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "As grandes ambições da Rússia em relação à IA são prejudicadas pelas restrições da guerra",
-      "summary": "As autoridades russas veem a inteligência artificial como uma forma de resolver os problemas urgentes do país. Mas o desenvolvimento tecnológico da Rússia tem sido freado.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-      "published_on": "27/11/2026 17:41 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-russia-AI-001-cfkp/27int-russia-AI-001-cfkp-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
