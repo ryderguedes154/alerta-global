@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T02:05:25.809981Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T02:10:32.277925Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "A guerra de Putin contra a Ucrânia não mostra sinais de desaceleração, apesar dos esforços de Trump",
+      "summary": "A guerra do presidente russo Vladimir Putin contra a Ucrânia não mostra sinais de desaceleração, apesar da declaração do presidente Trump de que ele pediu o fim da agressão militar na esperança de chegar a um acordo. Aaron Navarro tem os detalhes.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
+      "published_on": "28/11/2026 22:00 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/29/29104f7e-f324-4163-8a1d-45a96209d32e/thumbnail/1200x630/6e6e2c0d896758bcbd811d48e1e733c6/cbsn-fusion-putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts-thumbnail.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
       "published_on": "28/11/2026 20:00 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Francesca Albanese, relatora da ONU: \"Acusar-me de terrorista é uma declaração de guerra ao meu mandato e à minha reputação\"",
-      "summary": "A relatora especial da ONU para a Palestina acusa o governo da Costa Rica de aplicar automaticamente as sanções impostas contra ela pelos Estados Unidos. “Esperaram que eu chegasse para me atacar e me humilhar”, ela denuncia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
-      "published_on": "28/11/2026 19:14 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/Z5NEX2WRWBFWPPHUQ6PDC6XEN4.jpg?auth=a2aab3c897590946df998df81890bbab8465dc537a7abcd2ea319e9654f69571",
       "selection": "automatic"
     },
     {
