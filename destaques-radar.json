@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T03:42:52.103735Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T03:48:26.524658Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -18,6 +18,32 @@
       "selection": "automatic"
     },
     {
+      "title": "\"Eles simplesmente continuaram matando\": o julgamento pelo assassinato do ex-presidente reabre as lembranças da violenta guerra contra as drogas",
+      "summary": "Ela oferece a milhares de vítimas da campanha antidrogas de Rodrigo Duterte a responsabilização que lhes foi negada desde o início dos assassinatos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "published_on": "28/11/2026 19:14 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Zelensky rejeita o acordo de Trump que \"faz a Ucrânia pagar pela guerra\"",
+      "summary": "O presidente ucraniano, Volodymyr Zelenskyy, afirmou que não aceitará um acordo mediado pelos Estados Unidos que faça a Ucrânia pagar pela guerra da Rússia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "published_on": "28/11/2026 23:03 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
+      "selection": "automatic"
+    },
+    {
       "title": "A guerra de Putin contra a Ucrânia não mostra sinais de desaceleração, apesar dos esforços de Trump",
       "summary": "A guerra do presidente russo Vladimir Putin contra a Ucrânia não mostra sinais de desaceleração, apesar da declaração do presidente Trump de que ele pediu o fim da agressão militar na esperança de chegar a um acordo. Aaron Navarro tem os detalhes.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,32 +54,6 @@
       "url": "https://www.cbsnews.com/video/putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts/",
       "published_on": "28/11/2026 22:00 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/29/29104f7e-f324-4163-8a1d-45a96209d32e/thumbnail/1200x630/6e6e2c0d896758bcbd811d48e1e733c6/cbsn-fusion-putins-war-with-ukraine-shows-no-signs-of-slowing-down-despite-trumps-efforts-thumbnail.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "3 milhões de riais por US$ 1: Moeda do Irã tem mínima histórica com sanções",
-      "summary": "País enfrenta um dos seus piores surtos inflacionários das últimas décadas, impulsionado pelo conflito em que está envolvido há nove meses, com um aumento particularmente acentuado nos preços dos alimentos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/3-milhoes-de-riais-por-us-1-moeda-do-ira-tem-minima-historica-com-sancoes/",
-      "published_on": "28/11/2026 20:02 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/RIAL_ira_moedairaniana.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra no Irã ao vivo: petroleiro em chamas em Ormuz enquanto os combates no Iêmen continuam",
-      "summary": "A Marinha do Irã informou que um petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "published_on": "28/11/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Vídeo: Voo cancela pouso no Aeroporto Internacional de Los Angeles (LAX) devido a terremoto",
+      "summary": "Um vídeo registra o momento em que um terremoto de magnitude 5,0 forçou um voo da Delta Air Lines a abortar seu pouso.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "published_on": "28/11/2026 20:15 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "As grandes ambições da Rússia em relação à IA são prejudicadas pelas restrições da guerra",
       "summary": "As autoridades russas veem a inteligência artificial como uma forma de resolver os problemas urgentes do país. Mas o desenvolvimento tecnológico da Rússia tem sido freado.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
       "published_on": "27/11/2026 17:41 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-russia-AI-001-cfkp/27int-russia-AI-001-cfkp-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Piloto recebe ordem de abortar o pouso enquanto um terremoto sacode o Aeroporto Internacional de Los Angeles (LAX)",
-      "summary": "Os controladores de tráfego aéreo ordenaram que um avião da Delta Airlines abortasse seu pouso no Aeroporto Internacional de Los Angeles.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "published_on": "28/11/2026 20:25 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-00.16.00-1795911554.png?resize=1200%2C675",
       "selection": "automatic"
     }
   ]
