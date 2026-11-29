@@ -1,8 +1,8 @@
 {
   "edition": "28/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-29T00:32:31.699051Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-29T00:37:38.756257Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.7 — 62 km NNW of Yelizovo, Russia",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
       "published_on": "28/11/2026 09:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "3 milhões de riais por US$ 1: Moeda do Irã tem mínima histórica com sanções",
+      "summary": "País enfrenta um dos seus piores surtos inflacionários das últimas décadas, impulsionado pelo conflito em que está envolvido há nove meses, com um aumento particularmente acentuado nos preços dos alimentos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/3-milhoes-de-riais-por-us-1-moeda-do-ira-tem-minima-historica-com-sancoes/",
+      "published_on": "28/11/2026 20:02 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/RIAL_ira_moedairaniana.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
       "published_on": "28/11/2026 19:14 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/Z5NEX2WRWBFWPPHUQ6PDC6XEN4.jpg?auth=a2aab3c897590946df998df81890bbab8465dc537a7abcd2ea319e9654f69571",
-      "selection": "automatic"
-    },
-    {
-      "title": "Em meio aos ataques russos, a Ucrânia restringe a divulgação de informações sobre o seu impacto",
-      "summary": "À medida que os ataques russos continuam, as autoridades ucranianas anunciaram restrições aos meios de comunicação social que informam sobre danos em infra-estruturas críticas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
-      "published_on": "28/11/2026 18:44 (Boa Vista)",
-      "image": "https://static.dw.com/image/80086104_6.jpg",
       "selection": "automatic"
     },
     {
