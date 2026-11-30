@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T14:33:12.833908Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T14:38:42.408069Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.8 — 8 km WNW of Nuevo México, Mexico",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Irã sugere uso do Starlink na guerra, apesar da negação da SpaceX",
+      "summary": "Questionado sobre uma notícia de que o Irã usou o sistema Starlink de Elon Musk para atacar as forças dos EUA, o Ministério das Relações Exteriores disse que Teerã decidiria como usar os \"despojos de guerra\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
+      "published_on": "30/11/2026 10:32 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/4f8a40fa-0729-424a-a3e0-a04d58129a1b/thumbnail/1200x630/4465978c8a995df94d394a032ff2ba3b/starlink-unit-2229120675.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Netanyahu tenta apoio para ataque ao Irã em reunião com rival",
       "summary": "Gadi Eisenkot rejeita ofensiva imediata e defende criação de governo de coalizão antes de ações militares",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
       "published_on": "30/11/2026 07:12 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Estamos mais perto do que pensamos de uma Terceira Guerra Mundial?",
-      "summary": "Em um mundo cada vez mais em guerra, aumenta o risco de que os conflitos regionais se fundam, colocando as grandes potências diretamente umas contra as outras.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-      "published_on": "30/11/2026 06:00 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
