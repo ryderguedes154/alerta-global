@@ -1,9 +1,22 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T19:14:24.587841Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T19:19:32.875471Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "“Não há danos”, diz presidente do México após terremoto de magnitude 6,8",
+      "summary": "Tremor atingiu estado de Chiapas, no sul do país, nesta segunda-feira (30); Claudia Sheinbaum diz que avaliação mais minuciosa ainda está sendo feita",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/nao-ha-danos-diz-presidente-do-mexico-apos-terremoto-de-magnitude-68/",
+      "published_on": "30/11/2026 14:53 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/terremoto-chile-4-8.png?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "A restrição de reportagens sobre os ataques russos na Ucrânia foi criticada por um grupo de defesa da liberdade de imprensa",
       "summary": "Os críticos afirmam que é improvável que a proibição de reportagens sobre o impacto dos ataques à infraestrutura crítica seja eficaz.",
@@ -18,11 +31,11 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.8 — 8 km WNW of Nuevo México, Mexico",
+      "title": "Terremoto de magnitude 6.8 — 4 km ESE of Nueva Palestina, Mexico",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
-      "region": "8 km WNW of Nuevo México, Mexico",
+      "region": "4 km ESE of Nueva Palestina, Mexico",
       "country": "GLOBAL",
       "source": "USGS",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
@@ -39,7 +52,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
-      "published_on": "30/11/2026 12:10 (Boa Vista)",
+      "published_on": "30/11/2026 12:46 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/4f8a40fa-0729-424a-a3e0-a04d58129a1b/thumbnail/1200x630/4465978c8a995df94d394a032ff2ba3b/starlink-unit-2229120675.jpg",
       "selection": "automatic"
     },
@@ -57,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "287 km ESE of Attu Station, Alaska",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-      "published_on": "29/11/2026 23:12 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
-    {
       "title": "Ciberataque ao DWP provavelmente foi realizado usando IA, diz Burnham",
       "summary": "Os sistemas online de pensões e benefícios ainda estão offline após um ataque que começou na quinta-feira.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -78,8 +78,8 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 12:09 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg",
+      "published_on": "30/11/2026 14:23 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
-      "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
+      "title": "O número de mortes por Ebola no Congo ultrapassa 6 mil, enquanto profissionais de saúde sofrem ataques",
+      "summary": "BENI, Congo (AP) — O surto de Ebola no leste do Congo já matou mais de 6 mil pessoas, enquanto os profissionais de saúde sofrem ataques e desinformação, de acordo com os dados mais recentes do governo. Os números do Ministério da Saúde publicados no domingo mostraram que 12.254 pessoas contraíram Ebola desde que o surto foi...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
+      "category": "Saúde",
       "region": "Global",
       "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "published_on": "29/11/2026 13:40 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/ebola-congo-beni-attack-deaths-disease-outbreak-65c53256ebeb80fa1156072517622a4a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 03:47 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/9a5b7894c0449224ced1c2f6237fd51f906c6b98/_large.webp",
       "selection": "automatic"
     }
   ]
