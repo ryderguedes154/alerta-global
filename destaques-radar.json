@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T10:51:07.014810Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T10:56:26.559711Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
@@ -26,7 +26,7 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-      "published_on": "30/11/2026 06:05 (Boa Vista)",
+      "published_on": "30/11/2026 06:39 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Mais de 100 tremores secundários registrados até agora após terremoto em Los Angeles",
+      "summary": "Especialistas sugerem que os terremotos subsequentes aos tremores de sábado podem durar uma semana ou duas, enquanto enfraquecem com o tempo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/11/2026 06:37 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "O DWP mobiliza 600 funcionários extras com serviços ainda offline após ciberataque",
       "summary": "Os requerentes devem ligar para a linha de ajuda do governo se seus pagamentos estiverem atrasados ou se estiverem preocupados com o ataque.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 05:30 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
-      "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "published_on": "29/11/2026 13:40 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
