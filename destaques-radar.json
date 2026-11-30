@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T08:39:58.974916Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T08:45:08.445429Z",
+  "status": "checado",
   "items": [
     {
       "title": "Chanceler aconselhará as famílias a fixarem os preços da energia antes do aumento de janeiro",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 00:09 (Boa Vista)",
+      "published_on": "30/11/2026 03:22 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     },
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ministro da Fazenda vai escrever para as famílias aconselhando-as a corrigir as tarifas das contas de energia",
+      "summary": "Milhões de pessoas enfrentam um aumento nos custos quando o teto de preços na Grã-Bretanha subir 26% em janeiro Aumento nas contas de energia: como trocar de fornecedor e vale a pena? Manter ou trocar? Os consumidores avaliam como lidar com o aumento de janeiro O ministro da Fazenda escreverá para milhões de famílias pela primeira vez para aconselhá-las a co",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "published_on": "30/11/2026 04:30 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2baa7c57728dc21aebc6de5cb23e6aa2",
+      "selection": "automatic"
+    },
+    {
       "title": "A SpaceX nega a notícia de que o Irã usou o Starlink em ataques contra os EUA.",
       "summary": "A coalizão liderada pela Arábia Saudita, que está lutando contra a milícia Houthi apoiada pelo Irã, disse que interceptou mais ataques com mísseis balísticos no sábado.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
       "published_on": "28/11/2026 18:36 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/HMUry1r5yL6PId1nTbZbvhUPQSs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/2/HJLgcVR06aVeEkh9jBKw/2025-02-14t192736z-633766360-rc2jscampz0b-rtrmadp-3-usa-trump-judges-leases.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Terremoto de magnitude 7,5 atinge Alasca e provoca alerta de tsunami",
-      "summary": "Tremor ocorreu a 31 quilômetros de profundidade, próximo à estação de Attu, segundo USGS; após alerta inicial, serviço de emergência informa que não há ameaça para as costas do Pacífico dos EUA e do Canadá",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/",
-      "published_on": "29/11/2026 23:44 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/terremoto-magnitude-6-6-nova-caledonia.png?w=200",
       "selection": "automatic"
     }
   ]
