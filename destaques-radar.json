@@ -1,8 +1,8 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T00:13:30.321823Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T00:18:37.697995Z",
+  "status": "checado",
   "items": [
     {
       "title": "Guerra no Irã ao vivo: Teerã diz que não houve progresso nas negociações com os EUA; Ras Isa, no Iêmen, foi atacada",
@@ -83,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Vídeo: Voo cancela pouso no Aeroporto Internacional de Los Angeles (LAX) devido a terremoto",
-      "summary": "Um vídeo registra o momento em que um terremoto de magnitude 5,0 forçou um voo da Delta Air Lines a abortar seu pouso.",
+      "title": "Janelas quebradas e cacos de vidro espalhados no aeroporto de Los Angeles após um terremoto de magnitude 5,0",
+      "summary": "Um terremoto de magnitude 5,0 na costa da Califórnia quebrou janelas e espalhou cacos de vidro pelo Terminal 7 do Aeroporto Internacional de Los Angeles.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "published_on": "28/11/2026 20:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/29/shattered-windows-and-scattered-glass-at-los-angeles-airport-after-50-earthquake",
+      "published_on": "29/11/2026 02:54 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/29/99/696x392_cmsv2_a8df2734-769c-524d-915f-0bc618dceff4-10012999.jpg",
       "selection": "automatic"
     },
     {
