@@ -1,7 +1,7 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T14:38:42.408069Z",
+  "checked_at": "2026-11-30T14:43:54.034001Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Burnham diz ao comitê de ligação que o ciberataque ao DWP foi \"possibilitado pela IA\" – Política do Reino Unido ao vivo",
+      "summary": "O primeiro-ministro está respondendo às perguntas do comitê sobre desafios nacionais e globais pela primeira vez. Andy Burnham usará sua primeira aparição perante o Comitê de Ligação da Câmara dos Comuns esta tarde para manifestar preocupações sobre a velocidade com que a tecnologia avançada de inteligência artificial está evoluindo, informou Downing Street.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+      "published_on": "30/11/2026 10:39 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=ffbb12246923a81c201d53f27987619b",
+      "selection": "automatic"
+    },
+    {
       "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
       "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
       "published_on": "29/11/2026 13:40 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Gana limita saques bancários devido a ataques cibernéticos direcionados ao sistema financeiro",
-      "summary": "A mudança segue-se a dias de interrupção dos pagamentos digitais através de bancos e plataformas de pagamento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 08:45 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
       "selection": "automatic"
     }
   ]
