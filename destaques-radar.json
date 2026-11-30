@@ -1,7 +1,7 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T13:46:42.410813Z",
+  "checked_at": "2026-11-30T13:51:50.597424Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Em meio ao conflito Israel-Hezbollah, como continua a vida no Líbano",
+      "summary": "A população do país é conhecida por suportar dificuldades e turbulências, mas muitos estão exaustos pelo sofrimento e pelo pavor da vida quotidiana após mais um ano de conflito.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+      "published_on": "30/11/2026 07:12 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Estamos mais perto do que pensamos de uma Terceira Guerra Mundial?",
       "summary": "Em um mundo cada vez mais em guerra, aumenta o risco de que os conflitos regionais se fundam, colocando as grandes potências diretamente umas contra as outras.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
       "published_on": "30/11/2026 04:47 (Boa Vista)",
       "image": "https://static.dw.com/image/79602176_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A SpaceX nega a notícia de que o Irã usou o Starlink em ataques contra os EUA.",
-      "summary": "A coalizão liderada pela Arábia Saudita, que está lutando contra a milícia Houthi apoiada pelo Irã, disse que interceptou mais ataques com mísseis balísticos no sábado.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-      "published_on": "29/11/2026 22:30 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/0ff638e5-e007-4748-94d4-b63f2346e1c7/thumbnail/1200x630/619b101a9878af6bcaf7e5c185a55d10/gettyimages-2306688209.jpg",
       "selection": "automatic"
     },
     {
