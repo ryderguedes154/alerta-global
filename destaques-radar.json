@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T15:09:46.750663Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T15:14:56.486324Z",
+  "status": "checado",
   "items": [
     {
       "title": "A restrição da Ucrânia às notícias sobre os ataques russos é criticada por um grupo de defesa da liberdade de imprensa",
@@ -14,7 +14,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 10:28 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b034/live/09792ad0-ec84-11f1-b797-d5150bd7b577.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
     {
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "287 km ESE of Attu Station, Alaska",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-      "published_on": "29/11/2026 23:12 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
-    {
       "title": "Irã sugere uso do Starlink na guerra, apesar da negação da SpaceX",
       "summary": "Questionado sobre uma notícia de que o Irã usou o sistema Starlink de Elon Musk para atacar as forças dos EUA, o Ministério das Relações Exteriores disse que Teerã decidiria como usar os \"despojos de guerra\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -52,7 +39,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
-      "published_on": "30/11/2026 10:32 (Boa Vista)",
+      "published_on": "30/11/2026 11:00 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/4f8a40fa-0729-424a-a3e0-a04d58129a1b/thumbnail/1200x630/4465978c8a995df94d394a032ff2ba3b/starlink-unit-2229120675.jpg",
       "selection": "automatic"
     },
@@ -67,6 +54,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-tenta-apoio-para-ataque-ao-ira-em-reuniao-com-rival/",
       "published_on": "30/11/2026 09:52 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/instalacao-apoio-logistico-isf.jpeg.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "287 km ESE of Attu Station, Alaska",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
+      "published_on": "29/11/2026 23:12 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     },
     {
@@ -104,7 +104,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-      "published_on": "30/11/2026 10:53 (Boa Vista)",
+      "published_on": "30/11/2026 11:10 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=ffbb12246923a81c201d53f27987619b",
       "selection": "automatic"
     }
