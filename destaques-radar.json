@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T05:15:32.308661Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T05:20:56.311025Z",
+  "status": "checado",
   "items": [
     {
       "title": "Chanceler aconselhará as famílias a fixarem os preços da energia antes do aumento de janeiro",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Israel tenta convencer Trump ‘in extremis’ a reativar a guerra no Irão",
+      "summary": "Netanyahu quer lançar um terceiro ataque contra a República Islâmica antes que, em janeiro, a vitória dos democratas nos Estados Unidos se reflita nas Câmaras",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/internacional/2026-11-30/israel-trata-de-convencer-in-extremis-a-trump-para-reactivar-la-guerra-de-iran.html",
+      "published_on": "30/11/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/X6FOG5JGANBLNBB73VZ3KDUXTI.JPG?auth=88adc2853040ffb73eabae123ccd5d249ffc35b935c79d3f9ac32735d995d628",
+      "selection": "automatic"
+    },
+    {
       "title": "A SpaceX nega a notícia de que o Irã usou o Starlink em ataques contra os EUA.",
       "summary": "A coalizão liderada pela Arábia Saudita, que está lutando contra a milícia Houthi apoiada pelo Irã, disse que interceptou mais ataques com mísseis balísticos no sábado.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
       "published_on": "29/11/2026 21:44 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/10/16/0/0/1023/682/1440/960/60/0/24e644a_ftp-1-4f5zsq0694lr-afp-d3hv2gx-1024.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataques matam pelo menos 6 pessoas na Ucrânia e na Rússia, enquanto Moscou afirma ter derrubado mais de mil drones",
-      "summary": "QUIEV, Ucrânia (AP) — Ataques na Ucrânia e na Rússia mataram pelo menos seis pessoas e feriram mais de 20, disseram as autoridades no domingo, enquanto Moscou afirmou ter abatido mais de mil drones ucranianos pela segunda noite consecutiva. A Rússia e a Ucrânia intensificaram seus ataques aéreos nos últimos meses...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "29/11/2026 07:31 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/ebf012d689df220696b5c87e8473bf0e39b484fb/_large.jpeg",
       "selection": "automatic"
     },
     {
