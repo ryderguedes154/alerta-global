@@ -1,7 +1,7 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T03:50:27.324802Z",
+  "checked_at": "2026-11-30T03:55:34.884539Z",
   "status": "checado",
   "items": [
     {
@@ -83,29 +83,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 7,5 atinge região próxima ao Alasca e gera alerta de tsunami",
-      "summary": "Um terremoto de magnitude 7,5 atingiu uma região próxima ao Alasca, nos Estados Unidos, neste domingo (29), e levou à emissão de um alerta de tsunami, segundo o Sistema de Alerta de Tsunami dos Estados Unidos. De acordo com o Serviço Geológico dos Estados Unidos (USGS), o terremoto ocorreu a uma profundidade de 31 quilômetros. As coordenadas divulgadas no al",
+      "title": "Terremoto de magnitude 7,5 atinge Alasca e provoca alerta de tsunami",
+      "summary": "Tremor ocorreu a 31 quilômetros de profundidade, próximo à estação de Attu, segundo USGS",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
       "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml",
-      "published_on": "29/11/2026 23:33 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/",
+      "published_on": "29/11/2026 23:44 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/terremoto-magnitude-6-6-nova-caledonia.png?w=200",
       "selection": "automatic"
     },
     {
-      "title": "Trump, sobre a derrota eleitoral de Pedro Sánchez: \"Ele fez um trabalho péssimo, merece perder. É uma ótima notícia”",
-      "summary": "Nos últimos anos, o presidente dos EUA tem entrado em confronto com o líder socialista espanhol em questões como imigração, gastos com defesa e tarifas.",
+      "title": "Taiwan vota para encerrar a política de \"pátria livre de energia nuclear\" e reabrir as portas para o uso da energia nuclear",
+      "summary": "TAIPÉ, Taiwan (AP) — A maioria dos moradores de Taiwan que votaram nas eleições locais de sábado optou por abandonar uma política que visava eliminar gradualmente as usinas nucleares da ilha, uma mudança que, segundo o Partido Nacionalista da oposição, impulsionará a economia. A questão do referendo iniciada pelo …",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
-      "published_on": "29/11/2026 17:51 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/5RHKHVZGNZBQDDJTB7TLRAUT5Q.jpg?auth=9eb322cd377054b87cd59f29415ddbb334a71a8b7d57f2ef67b6af3db07bdbf0",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "29/11/2026 00:13 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/05a1663fd225f709720089367de47a30e51f4ce0/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
