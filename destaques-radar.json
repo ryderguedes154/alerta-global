@@ -1,9 +1,22 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T04:06:45.162618Z",
+  "checked_at": "2026-11-30T04:12:10.930143Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Chanceler aconselhará as famílias a fixarem os preços da energia antes do aumento de janeiro",
+      "summary": "A rara intervenção de John Healey surge antes de um aumento substancial no preço máximo em Janeiro.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/11/2026 00:09 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
@@ -83,29 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 7,5 atinge região próxima ao Alasca e gera alerta de tsunami",
-      "summary": "Um alerta de tsunami foi emitido após um terremoto de magnitude 7,5 atingir as proximidades das Ilhas Aleutas, no Alasca, no domingo (29), informou o Sistema de Alerta de Tsunamis dos EUA. Não há ameaça de tsunami para as outras costas do Pacífico dos Estados Unidos ou do Canadá, acrescentou, embora o alerta permaneça em vigor para partes das Ilhas Aleutas,",
+      "title": "Terremoto de magnitude 7,5 atinge Alasca e provoca alerta de tsunami",
+      "summary": "Tremor ocorreu a 31 quilômetros de profundidade, próximo à estação de Attu, segundo USGS; após alerta inicial, serviço de emergência informa que não há ameaça para as costas do Pacífico dos EUA e do Canadá",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
       "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml",
-      "published_on": "29/11/2026 23:33 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/0DF8JvbZYk2dFXopn_3FZQ5R65w=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/55/20/992055",
-      "selection": "automatic"
-    },
-    {
-      "title": "Taiwan vota para encerrar a política de \"pátria livre de energia nuclear\" e reabrir as portas para o uso da energia nuclear",
-      "summary": "TAIPÉ, Taiwan (AP) — A maioria dos moradores de Taiwan que votaram nas eleições locais de sábado optou por abandonar uma política que visava eliminar gradualmente as usinas nucleares da ilha, uma mudança que, segundo o Partido Nacionalista da oposição, impulsionará a economia. A questão do referendo iniciada pelo …",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/taiwan-nuclear-free-homeland-policy-election-ai-e4ca5bd52b6f53aed44626aa22ae4767?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "29/11/2026 00:13 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/05a1663fd225f709720089367de47a30e51f4ce0/_xlarge.jpeg",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/",
+      "published_on": "29/11/2026 23:44 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/terremoto-magnitude-6-6-nova-caledonia.png?w=200",
       "selection": "automatic"
     }
   ]
