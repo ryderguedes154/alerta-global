@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T20:32:46.946621Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T20:38:07.834636Z",
+  "status": "checado",
   "items": [
     {
       "title": "“Não há danos”, diz presidente do México após terremoto de magnitude 6,8",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Em meio ao conflito Israel-Hezbollah, como continua a vida no Líbano",
+      "summary": "A população do país é conhecida por suportar dificuldades e turbulências, mas muitos estão exaustos pelo sofrimento e pelo pavor da vida quotidiana após mais um ano de conflito.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+      "published_on": "30/11/2026 16:32 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Alemanha e Itália alertam a Ucrânia sobre o alargamento da guerra após os ataques na Líbia e nos países bálticos",
       "summary": "Os Estados europeus reiteram seu apoio a Kiev, mas dizem temer uma escalada mais ampla do conflito com a Rússia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
       "published_on": "30/11/2026 15:50 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Netanyahu tentou convencer Eisenkot a apoiar ataque ao Irã, dizem fontes",
-      "summary": "Operação militar poderia acontecer ainda nesta semana; rival do primeiro-ministro afirmou que não há necessidade de ofensiva imediata",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-tentou-convencer-eisenkot-a-apoiar-ataque-ao-ira-dizem-fontes/",
-      "published_on": "30/11/2026 15:31 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/eisenkot-netanyahu.jpg?w=200",
       "selection": "automatic"
     },
     {
