@@ -1,22 +1,9 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T13:25:01.489731Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T13:30:27.564578Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Chanceler escreverá às famílias aconselhando-as a fixar tarifas nas contas de energia",
-      "summary": "Milhões de pessoas enfrentam um aumento nos custos quando o limite de preços na Grã-Bretanha aumenta 26% em Janeiro As contas de energia aumentam: como mudar de fornecedor e vale a pena? Ficar ou trocar? Contribuintes avaliam como superar o salto de janeiro",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
-      "published_on": "30/11/2026 08:31 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2baa7c57728dc21aebc6de5cb23e6aa2",
-      "selection": "automatic"
-    },
     {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
@@ -106,6 +93,19 @@
       "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
       "published_on": "29/11/2026 13:40 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Gana limita saques bancários devido a ataques cibernéticos direcionados ao sistema financeiro",
+      "summary": "A mudança segue-se a dias de interrupção dos pagamentos digitais através de bancos e plataformas de pagamento.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/11/2026 08:45 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
       "selection": "automatic"
     }
   ]
