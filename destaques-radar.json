@@ -1,19 +1,19 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T13:51:50.597424Z",
+  "checked_at": "2026-11-30T13:57:00.425952Z",
   "status": "checado",
   "items": [
     {
-      "title": "Terremoto de magnitude 6.8 — 8 km SW of Julián Grajales, Mexico",
+      "title": "Terremoto de magnitude 6.8 — 8 km WNW of Nuevo México, Mexico",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
-      "region": "8 km SW of Julián Grajales, Mexico",
+      "region": "8 km WNW of Nuevo México, Mexico",
       "country": "GLOBAL",
       "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pt26334002",
-      "published_on": "30/11/2026 09:35 (Boa Vista)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "published_on": "30/11/2026 09:36 (Boa Vista)",
       "image": "",
       "selection": "automatic"
     },
