@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T20:01:16.350991Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T20:06:26.855163Z",
+  "status": "checado",
   "items": [
     {
       "title": "“Não há danos”, diz presidente do México após terremoto de magnitude 6,8",
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Alemanha e Itália alertam a Ucrânia sobre o risco de ampliação da guerra após os ataques na Líbia e nos países bálticos",
-      "summary": "Os Estados europeus reiteram seu apoio a Kiev, mas dizem temer uma escalada mais ampla do conflito com a Rússia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "published_on": "30/11/2026 15:50 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
-      "selection": "automatic"
-    },
-    {
       "title": "Netanyahu tentou convencer Eisenkot a apoiar ataque ao Irã, dizem fontes",
       "summary": "Operação militar poderia acontecer ainda nesta semana; rival do primeiro-ministro afirmou que não há necessidade de ofensiva imediata",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/netanyahu-tentou-convencer-eisenkot-a-apoiar-ataque-ao-ira-dizem-fontes/",
       "published_on": "30/11/2026 15:31 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/eisenkot-netanyahu.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Irã sugere uso do Starlink na guerra, apesar da negação da SpaceX",
+      "summary": "Questionado sobre uma notícia de que o Irã usou o sistema Starlink de Elon Musk para atacar as forças dos EUA, o Ministério das Relações Exteriores disse que Teerã decidiria como usar os \"despojos de guerra\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/iran-starlink-war-us-elon-musk-spacex-denies-trump-says-possible/",
+      "published_on": "30/11/2026 12:46 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/30/4f8a40fa-0729-424a-a3e0-a04d58129a1b/thumbnail/1200x630/4465978c8a995df94d394a032ff2ba3b/starlink-unit-2229120675.jpg",
       "selection": "automatic"
     },
     {
