@@ -1,8 +1,8 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T21:46:39.326028Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T21:51:53.624576Z",
+  "status": "checado",
   "items": [
     {
       "title": "“Não há danos”, diz presidente do México após terremoto de magnitude 6,8",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O chanceler alemão Merz alerta a Ucrânia contra a expansão da guerra com a Rússia",
+      "summary": "O chanceler alemão, Friedrich Merz, instou na segunda-feira Kiev a não ampliar o conflito geograficamente após os recentes ataques ucranianos a navios russos no Mar Báltico e na costa da Líbia. Ao reafirmar o apoio militar da Alemanha à Ucrânia, Merz sublinhou a necessidade de evitar uma nova escalada e de pôr fim à guerra o mais rapidamente possível.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+      "published_on": "30/11/2026 17:39 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/a0da927a-ed05-11f1-8e57-2196f73d5710/w:1024/p:16x9/AP26334352666729.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Em meio ao conflito Israel-Hezbollah, como continua a vida no Líbano",
       "summary": "A população do país é conhecida por suportar dificuldades e turbulências, mas muitos estão exaustos pelo sofrimento e pelo pavor da vida quotidiana após mais um ano de conflito.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
       "published_on": "30/11/2026 16:32 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Alemanha e Itália alertam a Ucrânia sobre o alargamento da guerra após os ataques na Líbia e nos países bálticos",
-      "summary": "Os Estados europeus reiteram seu apoio a Kiev, mas dizem temer uma escalada mais ampla do conflito com a Rússia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "published_on": "30/11/2026 15:50 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80",
       "selection": "automatic"
     },
     {
