@@ -1,22 +1,9 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T10:14:50.413503Z",
+  "checked_at": "2026-11-30T10:19:59.400346Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Devo fixar minha tarifa de energia? Quatro coisas a considerar à medida que as contas disparam",
-      "summary": "As contas de energia doméstica estão prestes a aumentar, mas há maneiras de controlar seus gastos.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 06:13 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53c7/live/9b2f4a60-bd7f-11f1-bc2e-018d645d8d21.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 05:30 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Os refugiados escolhidos por Trump dizem que estão sendo confundidos com nacionalistas brancos",
+      "summary": "Alguns sul-africanos brancos dizem que foram rejeitados no programa especial de refugiados do Presidente Trump depois de terem sido injustamente avaliados como extremistas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "published_on": "29/11/2026 13:40 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
