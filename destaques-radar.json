@@ -1,9 +1,22 @@
 {
   "edition": "29/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-11-30T01:46:13.263564Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-11-30T01:51:20.550812Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Cisjordânia: Israel abre duas investigações após ataques de colonos a jornalistas estrangeiros",
+      "summary": "No domingo, dois alemães e uma espanhola foram atacados por colonos israelenses no Vale do Jordão. A violência desse tipo contra repórteres aumentou nos últimos meses.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/11/30/cisjordanie-israel-ouvre-deux-enquetes-apres-des-attaques-de-journalistes-etrangers-par-des-colons_6816451_3210.html",
+      "published_on": "29/11/2026 21:44 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/10/16/0/0/1023/682/1440/960/60/0/24e644a_ftp-1-4f5zsq0694lr-afp-d3hv2gx-1024.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Guerra no Irã ao vivo: Teerã diz que não houve progresso nas negociações com os EUA; Ras Isa, no Iêmen, foi atacada",
       "summary": "Araghchi afirma que não há \"nenhum novo desenvolvimento\" nas negociações indiretas com os EUA, enquanto a coalizão liderada pela Arábia Saudita e os houthis trocam ataques.",
@@ -28,19 +41,6 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
       "published_on": "29/11/2026 19:39 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/28/0ff638e5-e007-4748-94d4-b63f2346e1c7/thumbnail/1200x630/619b101a9878af6bcaf7e5c185a55d10/gettyimages-2306688209.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia: ataques mortais atingem prédios residenciais em Zaporíjia e Odessa",
-      "summary": "Duas pessoas foram mortas e outras oito ficaram feridas em ataques russos durante a noite nas regiões ucranianas de Zaporíjia e Odessa. Entre os feridos estava uma menina de 14 anos resgatada dos escombros em Zaporíjia, cuja mãe foi morta.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-      "published_on": "29/11/2026 16:19 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/32/49/696x392_cmsv2_05a6d6da-cdec-59f8-8de8-fa0ef0334220-10013249.jpg",
       "selection": "automatic"
     },
     {
