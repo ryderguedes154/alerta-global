@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T18:18:57.061592Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T18:24:08.068914Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -15,6 +15,19 @@
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
       "published_on": "01/12/2026 12:22 (Boa Vista)",
       "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1710926&o=rss",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
+      "summary": "WASHINGTON (AP) – O presidente Donald Trump decidiu na terça-feira suspender permanentemente as restrições impostas ao Azerbaijão há mais de 30 anos devido ao seu conflito de longa data com a Arménia. Durante uma visita ao presidente do Azerbaijão, Ilham Aliyev, na Casa Branca, Trump assinou uma determinação notificando…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/trump-azerbaijan-sanctions-waiver-armenia-282d707c04ea7499829ec9a11a18fb62?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "01/12/2026 14:03 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/fb28daab494f6200111cf599a4c9e6056861b936/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-all-1573-rdf",
       "published_on": "01/12/2026 10:58 (Boa Vista)",
       "image": "https://static.dw.com/image/75409461_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
-      "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "30/11/2026 22:24 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/237c4cd8ea6f4197b3a5d40493bbf571606abe26/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
