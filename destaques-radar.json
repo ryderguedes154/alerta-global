@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T06:16:18.277249Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T06:21:33.976064Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Rússia ataca instalações de energia ucranianas em seis regiões antes da reunião de autoridades da UE e da OTAN em Kiev",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Mais de 100 tremores secundários registrados até agora após terremoto em Los Angeles",
-      "summary": "Especialistas sugerem que os terremotos subsequentes aos tremores de sábado podem durar uma semana ou duas, enquanto enfraquecem com o tempo.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 06:37 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "EUA emitem alerta raro sobre os riscos de fazer negócios na China",
       "summary": "A medida ocorre apesar de Donald Trump exaltar seus fortes laços com seu homólogo chinês, Xi Jinping.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 21:55 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+      "selection": "automatic"
+    },
+    {
+      "title": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
+      "summary": "Autoridades norte-americanas suspenderam um alerta de tsunami para as áreas costeiras das Ilhas Aleutas, no Alasca, depois que um terremoto de magnitude 7,5 atingiu a região próxima ao arquipélago no final desse domingo (29). O terremoto não representou ameaça de tsunami para outras costas do Pacífico nos Estados Unidos ou no Canadá, de acordo com o Sistema",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto",
+      "published_on": "30/11/2026 09:58 (Boa Vista)",
+      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1710777&o=rss",
       "selection": "automatic"
     }
   ]
