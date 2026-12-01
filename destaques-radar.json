@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T20:09:41.163102Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T20:15:31.693556Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Câmara dos Representantes dos EUA avança com projeto de lei de licenciamento de energia apoiado por Trump",
+      "summary": "Os legisladores votaram por 213 votos a 210 para abrir o debate sobre o Baaja, o que significa que a votação sobre a aprovação do projeto de lei pode ocorrer mais tarde na terça-feira Política dos EUA ao vivo – últimas notícias O que saber sobre o projeto de lei de licenciamento dos EUA, dos data centers ao arco de Trump A Câmara dos Representantes, controla",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+      "published_on": "01/12/2026 16:09 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/55a699ab0b1a147a6ba070b86ac30af8d779149a/290_0_3289_2632/master/3289.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ca67ac63ea4a5bdbfbdc6400a1baa3cf",
+      "selection": "automatic"
+    },
+    {
       "title": "O campeão holandês ASML cada vez mais ameaçado pela guerra de chips entre os Estados Unidos e a China",
       "summary": "O carro-chefe europeu dos semicondutores enfrenta o risco de endurecer as restrições americanas, o que a impediria de vender máquinas de fabricação de chips na China.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
       "published_on": "01/12/2026 06:41 (Boa Vista)",
       "image": "https://static.dw.com/image/72532268_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
-      "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "30/11/2026 22:24 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/237c4cd8ea6f4197b3a5d40493bbf571606abe26/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
