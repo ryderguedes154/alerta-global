@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T17:15:51.243043Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T17:21:14.691805Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -41,6 +41,19 @@
       "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "01/12/2026 05:21 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/100f19d63cd0936fb80361a4cb880ea2012dc6ba/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O campeão holandês ASML cada vez mais ameaçado pela guerra de chips entre os Estados Unidos e a China",
+      "summary": "O carro-chefe europeu dos semicondutores enfrenta o risco de endurecer as restrições americanas, o que a impediria de vender máquinas de fabricação de chips na China.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+      "published_on": "01/12/2026 13:02 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/26/0/0/4500/3000/1440/960/60/0/bec421c_ftp-1-19v1fiqhqy44-2026-11-26t153928z-788298952-rc2kbkaih0rb-rtrmadp-3-europe-chips-us-netherlands.JPG",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 22:24 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/237c4cd8ea6f4197b3a5d40493bbf571606abe26/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
-      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "30/11/2026 17:41 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
