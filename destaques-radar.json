@@ -1,9 +1,22 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T16:02:18.902834Z",
+  "checked_at": "2026-12-01T16:07:30.638772Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Rússia ataca ponte ucraniana importante em grande ataque durante o dia",
+      "summary": "Cinco pessoas foram mortas em Kiev e mais de 50 ficaram feridas quando Moscou disparou mísseis balísticos e de cruzeiro contra a Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "published_on": "01/12/2026 11:58 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e7d/live/c3fd81f0-ed9f-11f1-b42b-bf3e2a1d8570.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "A residência do embaixador do Reino Unido em Kiev foi danificada enquanto a Rússia bombardeia a Ucrânia com drones e mísseis",
       "summary": "QUIEV, Ucrânia (AP) — Os ataques com drones e mísseis da Rússia a Kiev e outras cidades ucranianas na terça-feira mataram seis pessoas e feriram dezenas de outras, além de danificar a residência do embaixador do Reino Unido na Ucrânia. A residência diplomática britânica em Kiev foi atingida por fragmentos de drones, e o Reino Unido...",
@@ -18,29 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "O novo orçamento da Rússia aloca gastos militares recordes para a guerra na Ucrânia",
-      "summary": "O novo orçamento aloca o maior valor para gastos militares desde o início da invasão em grande escala da Ucrânia pela Rússia, em fevereiro de 2022.",
+      "title": "ONU diz que Israel provavelmente cometeu crimes de guerra no Líbano",
+      "summary": "O Escritório de Direitos Humanos da ONU afirma ter encontrado \"motivos razoáveis para acreditar\" que Israel cometeu crimes de guerra e crimes contra a humanidade na condução da guerra no Líbano desde março. As conclusões de um novo relatório também citam \"ataques indiscriminados e direcionados\" do grupo militante Hezbollah no norte de Israel que podem consti",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
-      "published_on": "01/12/2026 11:56 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/52/49/696x392_cmsv2_2a807250-c791-5720-ad8e-b89a04242995-10015249.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
-      "summary": "A agência de direitos humanos das Nações Unidas afirma que tanto Israel como o grupo Hezbollah, apoiado pelo Irão, cometeram crimes de guerra durante o conflito no Líbano.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-      "published_on": "01/12/2026 11:51 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon",
+      "published_on": "01/12/2026 12:02 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/04248d1a-ed9f-11f1-8d85-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261201-160144-160402-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
-      "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "published_on": "01/12/2026 00:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
       "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 17:41 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ciberataque ao DWP provavelmente foi realizado usando IA, diz Burnham",
+      "summary": "Os sistemas online de pensões e benefícios ainda estão offline após um ataque que começou na quinta-feira.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/11/2026 14:23 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
       "selection": "automatic"
     }
   ]
