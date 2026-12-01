@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T19:00:53.038710Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T19:06:05.542383Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A inflação fora de controle do Irã está levando a uma crise nutricional?",
-      "summary": "Garantir alimentos básicos, como pão, frango e ovos, carne, arroz, óleo de cozinha e laticínios, tornou-se um desafio exaustivo para uma grande parte da sociedade iraniana.",
+      "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
+      "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/is-iran-s-out-of-control-inflation-leading-to-a-nutrition-crisis/a-80108647?maca=en-rss-en-all-1573-rdf",
-      "published_on": "01/12/2026 10:58 (Boa Vista)",
-      "image": "https://static.dw.com/image/75409461_6.jpg",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 22:24 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/237c4cd8ea6f4197b3a5d40493bbf571606abe26/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
