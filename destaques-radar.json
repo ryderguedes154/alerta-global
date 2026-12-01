@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T10:32:39.951209Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T10:38:07.968268Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia dispara drones contra a Ucrânia enquanto Zelenskyy alerta sobre um possível ataque com mísseis balísticos",
@@ -41,6 +41,19 @@
       "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
       "published_on": "01/12/2026 06:12 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Bolsas da Europa avançam com papéis de mineradoras, energia e bancos",
+      "summary": "Na contramão, setor de tecnologia recua após CEO da Anthropic, Dario Amodei, defender limites ao desenvolvimento de novos modelos avançados de inteligência artificial",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-avancam-com-papeis-de-mineradoras-energia-e-bancos/",
+      "published_on": "01/12/2026 06:12 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2J0EF-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 17:41 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ciberataque ao DWP provavelmente foi realizado usando IA, diz Burnham",
-      "summary": "Os sistemas online de pensões e benefícios ainda estão offline após um ataque que começou na quinta-feira.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/11/2026 14:23 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
       "selection": "automatic"
     }
   ]
