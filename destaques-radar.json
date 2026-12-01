@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T15:57:07.910194Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T16:02:18.902834Z",
+  "status": "checado",
   "items": [
     {
       "title": "A residência do embaixador do Reino Unido em Kiev foi danificada enquanto a Rússia bombardeia a Ucrânia com drones e mísseis",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O novo orçamento da Rússia aloca gastos militares recordes para a guerra na Ucrânia",
+      "summary": "O novo orçamento aloca o maior valor para gastos militares desde o início da invasão em grande escala da Ucrânia pela Rússia, em fevereiro de 2022.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
+      "published_on": "01/12/2026 11:56 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/52/49/696x392_cmsv2_2a807250-c791-5720-ad8e-b89a04242995-10015249.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
       "summary": "A agência de direitos humanos das Nações Unidas afirma que tanto Israel como o grupo Hezbollah, apoiado pelo Irão, cometeram crimes de guerra durante o conflito no Líbano.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
       "published_on": "01/12/2026 11:51 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Primeiro-ministro do Reino Unido afirma que a residência do embaixador britânico em Kiev foi danificada por um \"ataque russo imprudente\" – Europa ao vivo",
-      "summary": "A Rússia lançou uma onda de ataques mortais contra cidades ucranianas. Rutte afirma que a Rússia \"não está indo bem\" em sua guerra contra a Ucrânia, dizendo que o presidente russo, Vladimir Putin, está \"sacrificando\" cerca de 50 mil soldados por mês, que são mortos ou gravemente feridos no conflito. Ele disse que a Ucrânia está \"mantendo a linha de frente\" e",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published_on": "01/12/2026 11:21 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=44701ce870bcbdeddbccbeedc8015c0a",
       "selection": "automatic"
     },
     {
