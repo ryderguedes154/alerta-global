@@ -1,7 +1,7 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T02:31:51.682771Z",
+  "checked_at": "2026-12-01T02:37:03.602840Z",
   "status": "checado",
   "items": [
     {
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
+      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
-      "region": "287 km ESE of Attu Station, Alaska",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-      "published_on": "29/11/2026 23:12 (Boa Vista)",
-      "image": "",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 17:41 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
       "selection": "automatic"
     },
     {
