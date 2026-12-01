@@ -1,9 +1,22 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T14:07:26.987004Z",
+  "checked_at": "2026-12-01T14:12:42.446383Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Primeiro-ministro do Reino Unido afirma que a residência do embaixador britânico em Kiev foi danificada por um \"ataque russo imprudente\" – Europa ao vivo",
+      "summary": "A Rússia lançou uma onda de ataques mortais contra cidades ucranianas. Rutte afirma que a Rússia \"não está indo bem\" em sua guerra contra a Ucrânia, dizendo que o presidente russo, Vladimir Putin, está \"sacrificando\" cerca de 50 mil soldados por mês, que são mortos ou gravemente feridos no conflito. Ele disse que a Ucrânia está \"mantendo a linha de frente\" e",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "published_on": "01/12/2026 10:02 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=44701ce870bcbdeddbccbeedc8015c0a",
+      "selection": "automatic"
+    },
     {
       "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
       "summary": "A agência de direitos humanos das Nações Unidas afirma que tanto Israel como o grupo Hezbollah, apoiado pelo Irão, cometeram crimes de guerra durante o conflito no Líbano.",
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Primeiro-ministro do Reino Unido afirma que a residência do embaixador britânico em Kiev foi danificada por um \"ataque russo imprudente\" – Europa ao vivo",
-      "summary": "A Rússia lançou uma onda de ataques mortais contra cidades ucranianas. Rutte afirma que a Rússia \"não está indo bem\" em sua guerra contra a Ucrânia, dizendo que o presidente russo, Vladimir Putin, está \"sacrificando\" cerca de 50 mil soldados por mês, que são mortos ou gravemente feridos no conflito. Ele disse que a Ucrânia está \"mantendo a linha de frente\" e",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published_on": "01/12/2026 09:45 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=44701ce870bcbdeddbccbeedc8015c0a",
-      "selection": "automatic"
-    },
-    {
       "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
       "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Bolsas da Europa avançam com papéis de mineradoras, energia e bancos",
-      "summary": "Na contramão, setor de tecnologia recua após CEO da Anthropic, Dario Amodei, defender limites ao desenvolvimento de novos modelos avançados de inteligência artificial",
+      "title": "Presidente do Banco Central alerta contra cortes \"aleatórios\" de gastos para combater a inflação \"incômoda\" e elevada",
+      "summary": "Michele Bullock afirma que os preços permaneceram mais altos por mais tempo do que o esperado e que o desemprego \"terá que aumentar\". A presidente do Banco da Reserva disse que os cortes nos gastos do governo e os atrasos em projetos podem ajudar a combater a inflação \"incrivelmente alta\", ao mesmo tempo em que alerta contra cortes \"aleatórios\". Michele Bull",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-avancam-com-papeis-de-mineradoras-energia-e-bancos/",
-      "published_on": "01/12/2026 06:12 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2J0EF-BASEIMAGE.jpg?w=200",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation",
+      "published_on": "01/12/2026 07:25 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/6075f0033ddac66bbd23b8e66c98f0c5331e7084/486_0_4858_3887/master/4858.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3472553dfd3e8c226306f2494aa7e1c7",
       "selection": "automatic"
     },
     {
