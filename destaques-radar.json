@@ -1,7 +1,7 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T12:43:09.826754Z",
+  "checked_at": "2026-12-01T12:48:18.454211Z",
   "status": "checado",
   "items": [
     {
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O Canadá suspeita que o ciberataque aos serviços públicos tenha sido realizado com o uso de IA",
-      "summary": "Ottawa afirma que uma atividade não autorizada foi detectada em um de seus sistemas baseados na Web na semana passada, o que levou à adoção de novas precauções.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "01/12/2026 08:18 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
       "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 22:24 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/237c4cd8ea6f4197b3a5d40493bbf571606abe26/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
+      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 17:41 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
