@@ -1,7 +1,7 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T10:01:24.167361Z",
+  "checked_at": "2026-12-01T10:06:34.777078Z",
   "status": "checado",
   "items": [
     {
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra do Irã ao vivo: Marinha do IRGC diz que 2 navios-tanque foram atingidos por minas navais ao largo de Omã",
-      "summary": "A Marinha do IRGC diz que os navios “contavam com o apoio e cobertura aérea dos militares agressores dos EUA... através de rota não autorizada”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "published_on": "30/11/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20260504__A9RN2PU__v3__HighRes__IranUsIsraelWarTransportHormuz-1793267430.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Terremoto de magnitude 6.8 — 4 km ESE of Nueva Palestina, Mexico",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,6 +41,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
       "published_on": "30/11/2026 09:36 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "O chanceler alemão Merz alerta a Ucrânia contra a expansão da guerra com a Rússia",
+      "summary": "O chanceler alemão, Friedrich Merz, instou na segunda-feira Kiev a não ampliar o conflito geograficamente após os recentes ataques ucranianos a navios russos no Mar Báltico e na costa da Líbia. Ao reafirmar o apoio militar da Alemanha à Ucrânia, Merz sublinhou a necessidade de evitar uma nova escalada e de pôr fim à guerra o mais rapidamente possível.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+      "published_on": "30/11/2026 17:39 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/a0da927a-ed05-11f1-8e57-2196f73d5710/w:1024/p:16x9/AP26334352666729.jpg",
       "selection": "automatic"
     },
     {
@@ -83,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
-      "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
+      "title": "Ciberataque ao DWP provavelmente foi realizado usando IA, diz Burnham",
+      "summary": "Os sistemas online de pensões e benefícios ainda estão offline após um ataque que começou na quinta-feira.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Segurança cibernética",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "published_on": "01/12/2026 00:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/11/2026 14:23 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
       "selection": "automatic"
     },
     {
