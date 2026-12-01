@@ -1,9 +1,22 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T14:18:03.734007Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T14:23:26.985851Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Ataque aéreo russo em Kiev e outras áreas da Ucrânia mata 6 pessoas e fere dezenas de outras pessoas",
+      "summary": "QUIIV, Ucrânia (AP) – Um ataque russo de drones e mísseis contra Kiev e outras cidades ucranianas matou na terça-feira seis pessoas e feriu dezenas de outras, segundo autoridades ucranianas. O presidente Volodymyr Zelenskyy disse que o ataque à capital envolveu quatro mísseis balísticos, 36 mísseis de cruzeiro…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "01/12/2026 05:21 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/350c669cf9c02a5bcdb9b8d23cca22bd36665300/_large.jpeg",
+      "selection": "automatic"
+    },
     {
       "title": "Primeiro-ministro do Reino Unido afirma que a residência do embaixador britânico em Kiev foi danificada por um \"ataque russo imprudente\" – Europa ao vivo",
       "summary": "A Rússia lançou uma onda de ataques mortais contra cidades ucranianas. Rutte afirma que a Rússia \"não está indo bem\" em sua guerra contra a Ucrânia, dizendo que o presidente russo, Vladimir Putin, está \"sacrificando\" cerca de 50 mil soldados por mês, que são mortos ou gravemente feridos no conflito. Ele disse que a Ucrânia está \"mantendo a linha de frente\" e",
@@ -28,19 +41,6 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
       "published_on": "01/12/2026 10:02 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia lança ataque massivo de mísseis contra a Ucrânia, matando cinco pessoas e atingindo uma ponte importante",
-      "summary": "Pelo menos cinco pessoas foram mortas em Kiev em um intenso ataque russo com mísseis e drones. Além disso, uma importante ponte sobre o rio Dnieper foi atingida quando Moscou atacou a infraestrutura de transportes em toda a Ucrânia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf",
-      "published_on": "01/12/2026 10:01 (Boa Vista)",
-      "image": "https://static.dw.com/image/80106665_6.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
-      "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
+      "title": "O desenvolvimento humano estagna no seu nível mais baixo da história, se excluirmos os anos de pandemia",
+      "summary": "O relatório anual do Programa das Nações Unidas para o Desenvolvimento (PNUD) alerta que o mundo avança de forma cada vez mais desigual e que o progresso parou quase completamente, enquanto os desafios globais aceleram",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Saúde",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "published_on": "01/12/2026 00:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/planeta-futuro/2026-12-01/el-desarrollo-humano-se-estanca-hasta-alcanzar-su-nivel-mas-bajo-de-la-historia-si-se-excluyen-los-anos-de-la-pandemia.html",
+      "published_on": "01/12/2026 01:01 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZKJA5FIBVBFJHGEKVOJCA5JPSQ.jpg?auth=50780454e5d5ce5ed6c75a3451a3794360ffc6d789d3e7f6604ad42b417e28e2",
       "selection": "automatic"
     }
   ]
