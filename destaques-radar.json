@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T11:08:58.529775Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T11:14:07.950061Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataque aéreo russo a Kiev e outras regiões da Ucrânia mata 5 pessoas e fere mais de 20",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "20 anos da France 24: cobertura da Revolução do Maidan e da guerra na Ucrânia",
+      "summary": "No dia 6 de dezembro, a France 24 celebrará seu 20º aniversário — vinte anos de notícias internacionais, amplamente cobertas por nossa rede de 200 correspondentes em todo o mundo. Perguntamos a eles qual evento causou a maior impressão neles nos últimos anos. Nesta edição, nosso correspondente na Ucrânia, Gulliver Cragg, relembra os acontecimentos de feverei",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
+      "published_on": "01/12/2026 07:10 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/e83025ac-ed75-11f1-b5c3-2196f73d5710/w:1024/p:16x9/EN-20261201-104212-104345-CS.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "A Estônia fecha a fronteira terrestre com a Rússia; quatro mortos em Kiev após ataques a cidades ucranianas – Europa ao vivo",
       "summary": "O Kremlin promete \"medidas políticas e diplomáticas\" contra a Estônia após o fechamento da fronteira por seis meses Após uma noite de ataques de drones em Kiev, Moscou lançou três ondas de mísseis balísticos e de cruzeiro a partir de bombardeiros estratégicos e navios de guerra, levando ao fechamento das pontes da capital ucraniana, que têm sido alvo de rece",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -26,7 +39,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published_on": "01/12/2026 06:52 (Boa Vista)",
+      "published_on": "01/12/2026 07:02 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1bf315b24fe1e606ce7bbe5e7873e69f",
       "selection": "automatic"
     },
@@ -41,19 +54,6 @@
       "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
       "published_on": "01/12/2026 06:41 (Boa Vista)",
       "image": "https://static.dw.com/image/72532268_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia testa limites da lei com ataques a navios russos distantes",
-      "summary": "Os Aliados expressaram preocupação porque os ataques nos mares Mediterrâneo e Báltico correm o risco de afectar os países europeus.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-      "published_on": "01/12/2026 06:12 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
