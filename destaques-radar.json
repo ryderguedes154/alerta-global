@@ -1,7 +1,7 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T12:58:38.096127Z",
+  "checked_at": "2026-12-01T13:03:49.328222Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.8 — 4 km ESE of Nueva Palestina, Mexico",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "4 km ESE of Nueva Palestina, Mexico",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "published_on": "30/11/2026 09:36 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
-    {
       "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
       "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 17:41 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
+      "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+      "published_on": "01/12/2026 00:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
       "selection": "automatic"
     }
   ]
