@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T10:22:22.227985Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T10:27:31.155816Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia dispara drones contra a Ucrânia enquanto Zelenskyy alerta sobre um possível ataque com mísseis balísticos",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Estónia fecha fronteira terrestre com a Rússia; dois mortos em Kyiv após ataques a cidades ucranianas – Europa ao vivo",
+      "summary": "Kremlin promete “medidas políticas e diplomáticas” contra a Estónia enquanto a fronteira fecha durante seis meses O secretário-geral da NATO, Mark Rutte, dá uma conferência de imprensa em Bruxelas por volta das 11h45, hora local (10h45 GMT), antes de uma reunião de ministros dos Negócios Estrangeiros, que provavelmente terá a Ucrânia e o combate às ameaças r",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "published_on": "01/12/2026 06:23 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1bf315b24fe1e606ce7bbe5e7873e69f",
+      "selection": "automatic"
+    },
+    {
       "title": "Ucrânia testa limites da lei com ataques a navios russos distantes",
       "summary": "Os Aliados expressaram preocupação porque os ataques nos mares Mediterrâneo e Báltico correm o risco de afectar os países europeus.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
       "published_on": "01/12/2026 06:12 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "ONU diz ter 'evidências razoáveis' para acreditar que Israel cometeu crimes de guerra no Líbano; Tel Aviv rejeita acusações",
-      "summary": "Fumaça é vista após explosão na vila de Al-Mansouri, no sul do Líbano, em 5 de setembro de 2026. Kawnat Haju/AFP Uma investigação da ONU concluiu nesta terça-feira que Israel cometeu crimes de guerra no Líbano neste ano, durante a guerra contra o grupo terrorista Hezbollah. O governo israelense negou as acusações e chamou o relatório de \"enviesado\" e \"uma od",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/01/onu-israel-crimes-de-guerra-libano-hezbollah-tel-aviv-rejeita-acusacoes.ghtml",
-      "published_on": "01/12/2026 06:09 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/Ex23uOZDVQ6cdK2iHvR-dKauLzU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/q/DBo2Q8SQyt9aVKgfHLDg/afp-20260905-c7fh7m7-v1-midres-lebanonisraeliranuswar.jpg",
       "selection": "automatic"
     },
     {
