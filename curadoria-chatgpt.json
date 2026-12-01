@@ -2,9 +2,24 @@
   "name": "Radar Mundial — Seleção do ChatGPT",
   "type": "curadoria",
   "description": "Arquivo de matérias selecionadas e resumidas no Radar Mundial do ChatGPT. O ChatGPT é o curador; a origem jornalística de cada fato aparece no campo source. Não é um RSS oficial do ChatGPT nem validação independente da imprensa.",
-  "updated_at": "2026-12-01T13:51:04.216962Z",
+  "updated_at": "2026-12-01T15:13:10.319Z",
   "timezone": "America/Boa_Vista",
   "items": [
+    {
+      "title": "ONU: avanço do desenvolvimento humano global atinge menor ritmo fora da pandemia",
+      "summary": "Relatório do PNUD divulgado em 1º de dezembro mostra que o IDH mundial avançou apenas 0,001 ponto em 2025, um quinto do ritmo médio anterior a 2020. Mantido o ritmo atual, o patamar de desenvolvimento humano muito alto seria alcançado por volta de 2060, em vez de 2030.",
+      "impact_br": "O diagnóstico reforça a importância de políticas de saúde, educação, renda e adaptação climática no Brasil, sem indicar impacto econômico imediato.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GLOBAL",
+      "source": "PNUD",
+      "url": "https://www.undp.org/press-releases/global-human-development-progress-derailed-un-development-programme-warns",
+      "published_on": "2026-12-01",
+      "published_at": null,
+      "curation_source": "Radar Mundial — Seleção do ChatGPT",
+      "selection": "chatgpt_editorial",
+      "saved_at": "2026-12-01T15:13:10.319Z"
+    },
     {
       "title": "Congo inicia primeiro ensaio de eficácia de vacina contra ebola Bundibugyo",
       "summary": "A CEPI anunciou em 30 de novembro o início do ensaio clínico de eficácia da vacina experimental de Oxford e do Serum Institute of India na República Democrática do Congo. O surto já registra 12.254 casos e 6.025 mortes segundo dados governamentais divulgados em 29 de novembro. A eficácia ainda não foi demonstrada.",
@@ -1023,21 +1038,6 @@
       "saved_at": "2026-11-17T14:32:52.134Z"
     },
     {
-      "title": "Surto de ebola no Congo supera 11,3 mil casos e 5,5 mil mortes; OMS mantém emergência internacional",
-      "summary": "Atualização do Centro Europeu de Prevenção e Controle de Doenças publicada em 16 de novembro, com dados até 14 de novembro, registra 11.376 casos confirmados e 5.568 mortes na República Democrática do Congo. O vírus Bundibugyo já atingiu oito províncias. Há casos registrados no Quênia e na Nigéria. A OMS considera o surto uma emergência de saúde pública de importância internacional; a transmissão diminui em algumas áreas, mas novos focos continuam surgindo.",
-      "impact_br": "Não há transmissão ou impacto direto confirmado no Brasil. A expansão exige vigilância sanitária internacional, especialmente de viajantes com exposição em áreas afetadas; não significa risco elevado para a população brasileira.",
-      "category": "Saúde pública",
-      "region": "África Central — República Democrática do Congo",
-      "country": "CD",
-      "source": "Centro Europeu de Prevenção e Controle de Doenças (ECDC)",
-      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-16",
-      "published_on": "2026-11-16",
-      "published_at": "",
-      "image": "",
-      "curation_source": "Radar Mundial — Seleção do ChatGPT",
-      "selection": "chatgpt_editorial"
-    },
-    {
       "title": "Irã lança drones contra instalação de radar militar dos EUA no Bahrein; defesas aéreas interceptam ataque",
       "summary": "Em 17 de novembro, o Irã lançou drones contra uma instalação de radar militar norte-americana no Bahrein. O governo do Bahrein afirmou ter interceptado os drones; a extensão de eventuais danos não foi confirmada de forma independente. A ofensiva aumenta o risco de escalada no Golfo Pérsico, enquanto persistem tensões sobre a navegação no Estreito de Hormuz.",
       "impact_br": "Possível pressão sobre petróleo, combustíveis e fretes marítimos se houver escalada; não há impacto direto adicional confirmado no Brasil.",
@@ -1093,21 +1093,6 @@
       "url": "https://www.reuters.com/business/aerospace-defense/tokyo-lodges-protest-after-aircraft-believed-be-russian-violate-japan-airspace-2026-11-17/",
       "published_on": "2026-11-17",
       "published_at": "2026-11-16T22:35:00-04:00",
-      "image": "",
-      "curation_source": "Radar Mundial — Seleção do ChatGPT",
-      "selection": "chatgpt_editorial"
-    },
-    {
-      "title": "Cargueiro com trigo afunda no Mar Negro perto da Bulgária; 12 tripulantes são resgatados",
-      "summary": "O cargueiro Betul 8, que transportava cerca de 3 mil toneladas de trigo da Romênia ao Egito, afundou em águas próximas à Bulgária em 16 de novembro. Os 12 tripulantes foram resgatados. Fontes de segurança marítima e tripulantes relatam ataque por drones navais, mas as autoridades ainda não confirmaram a autoria. O episódio aumenta o risco à navegação e ao comércio de grãos no Mar Negro.",
-      "impact_br": "Possível pressão sobre fretes marítimos e preços internacionais de grãos, com reflexos indiretos no Brasil; nenhum efeito direto confirmado.",
-      "category": "Guerras e comércio global",
-      "region": "Mar Negro — Bulgária e Romênia",
-      "country": "BG",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/cargo-ship-sinking-black-sea-off-bulgaria-says-transport-ministry-2026-11-16/",
-      "published_on": "16/11/2026",
-      "published_at": "2026-11-16",
       "image": "",
       "curation_source": "Radar Mundial — Seleção do ChatGPT",
       "selection": "chatgpt_editorial"
