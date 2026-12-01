@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T17:00:05.977011Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T17:05:21.952324Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -44,16 +44,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
-      "summary": "A agência de direitos humanos das Nações Unidas afirma que tanto Israel como o grupo Hezbollah, apoiado pelo Irão, cometeram crimes de guerra durante o conflito no Líbano.",
+      "title": "Israel conseguirá um novo primeiro-ministro ou haverá novos ataques ao Irão?",
+      "summary": "O primeiro-ministro Benjamin Netanyahu está a tentar pressionar por um novo ataque ao Irão. Gadi Eisenkot está tentando destituir Netanyahu antes que ele possa.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-      "published_on": "01/12/2026 12:26 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "published_on": "01/12/2026 12:59 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
