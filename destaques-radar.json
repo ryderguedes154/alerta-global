@@ -1,7 +1,7 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T01:13:59.845397Z",
+  "checked_at": "2026-12-01T01:19:05.760019Z",
   "status": "checado",
   "items": [
     {
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Guerra no Irã ao vivo: instalação de gás atingida na Arábia Saudita, houthis reivindicam ataque",
+      "summary": "Os houthis do Iêmen assumem a responsabilidade por um ataque de drones que atinge uma instalação de gás privada no sul da Arábia Saudita.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+      "published_on": "30/11/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1901907951_RC2FYOA60EX0_RTRMADP_3_IRAN-CRISIS-HORMUZ-1796087464.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 05:30 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A UE reage às propostas dos EUA de restringir as vendas de chips para a China",
-      "summary": "Na segunda-feira, a União Europeia pediu a Washington que reconsiderasse a proposta de legislação que obrigaria a fabricante holandesa de equipamentos para semicondutores ASML a restringir as vendas para a China. Os ministros do Comércio da UE discutiram a proposta com o representante comercial dos EUA, Jamieson Greer, enquanto o chefe de Comércio da UE, Mar",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china",
-      "published_on": "30/11/2026 20:18 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/bd73421c-ed1c-11f1-ba74-1991d4929b54/w:1024/p:16x9/AP26028317585468.jpg",
       "selection": "automatic"
     }
   ]
