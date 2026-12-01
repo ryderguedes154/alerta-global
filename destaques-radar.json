@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T13:30:13.502995Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T13:35:26.665764Z",
+  "status": "checado",
   "items": [
     {
       "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
@@ -26,7 +26,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published_on": "01/12/2026 08:55 (Boa Vista)",
+      "published_on": "01/12/2026 09:12 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=44701ce870bcbdeddbccbeedc8015c0a",
       "selection": "automatic"
     },
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Terremoto de magnitude 6.8 — 4 km ESE of Nueva Palestina, Mexico",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "4 km ESE of Nueva Palestina, Mexico",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "published_on": "30/11/2026 09:36 (Boa Vista)",
+      "image": "",
+      "selection": "automatic"
+    },
+    {
       "title": "Governo canadense detecta suspeita de ciberataque assistido por IA e alerta que alguns serviços podem ficar offline",
       "summary": "TORONTO (AP) — O governo canadense informou na segunda-feira que detectou atividades não autorizadas em suas redes, aparentemente envolvendo ferramentas de inteligência artificial, e alertou que alguns sites e serviços públicos podem ficar temporariamente offline. O Gabinete do Diretor de Informações disse que a atividade foi...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "30/11/2026 17:41 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
-      "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "published_on": "01/12/2026 00:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
       "selection": "automatic"
     }
   ]
