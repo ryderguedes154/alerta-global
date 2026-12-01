@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T15:41:23.558943Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T15:46:34.345765Z",
+  "status": "checado",
   "items": [
     {
       "title": "A residência do embaixador do Reino Unido em Kiev foi danificada enquanto a Rússia bombardeia a Ucrânia com drones e mísseis",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
-      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "30/11/2026 17:41 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
       "title": "Governo canadense afirma ter sido alvo de um ciberataque \"com uso de IA\"",
       "summary": "As divulgações ocorrem após um ataque assistido por IA à Comissão Europeia, destacando uma ameaça crescente às instituições públicas, já que os invasores usam a tecnologia para encontrar e explorar vulnerabilidades de segurança com mais rapidez.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
       "published_on": "01/12/2026 00:02 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/01/46/98/696x392_cmsv2_bc232d01-5d3e-52d9-aa98-aedfe9c0d010-10014698.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
+      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 17:41 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
