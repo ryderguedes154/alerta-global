@@ -1,12 +1,12 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T10:43:16.478183Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T10:48:24.597243Z",
+  "status": "checado",
   "items": [
     {
-      "title": "Rússia dispara drones contra a Ucrânia enquanto Zelenskyy alerta sobre um possível ataque com mísseis balísticos",
-      "summary": "KYIV, Ucrânia (AP) – A Rússia lançou um ataque de drones contra Kiev e outras cidades ucranianas na manhã de terça-feira, logo depois que o presidente Volodymyr Zelenskyy alertou sobre possíveis ataques com mísseis balísticos. Explosões foram ouvidas em Kiev menos de uma hora depois que ele postou o aviso no X dizendo: “Por favor, tome cuidado…",
+      "title": "Ataque aéreo russo a Kiev e outras regiões da Ucrânia mata 5 pessoas e fere mais de 20",
+      "summary": "QUIEV, Ucrânia (AP) — Um ataque russo com drones e mísseis a Kiev e outras cidades ucranianas na terça-feira matou cinco pessoas e feriu mais de 20, segundo as autoridades ucranianas. Explosões foram ouvidas em Kiev menos de uma hora depois de o presidente Volodymyr Zelenskyy ter alertado sobre possíveis...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
+      "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
+      "published_on": "01/12/2026 06:41 (Boa Vista)",
+      "image": "https://static.dw.com/image/72532268_6.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Estónia fecha fronteira terrestre com a Rússia; dois mortos em Kyiv após ataques a cidades ucranianas – Europa ao vivo",
       "summary": "Kremlin promete “medidas políticas e diplomáticas” contra a Estónia enquanto a fronteira fecha durante seis meses O secretário-geral da NATO, Mark Rutte, dá uma conferência de imprensa em Bruxelas por volta das 11h45, hora local (10h45 GMT), antes de uma reunião de ministros dos Negócios Estrangeiros, que provavelmente terá a Ucrânia e o combate às ameaças r",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -26,7 +39,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "published_on": "01/12/2026 06:23 (Boa Vista)",
+      "published_on": "01/12/2026 06:34 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/869afcd562f1df92f7a58ce66f1f8be1fbc3e1a9/617_0_5370_4299/master/5370.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1bf315b24fe1e606ce7bbe5e7873e69f",
       "selection": "automatic"
     },
@@ -93,19 +106,6 @@
       "url": "https://elpais.com/planeta-futuro/2026-12-01/el-desarrollo-humano-se-estanca-hasta-alcanzar-su-nivel-mas-bajo-de-la-historia-si-se-excluyen-los-anos-de-la-pandemia.html",
       "published_on": "01/12/2026 01:01 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/ZKJA5FIBVBFJHGEKVOJCA5JPSQ.jpg?auth=50780454e5d5ce5ed6c75a3451a3794360ffc6d789d3e7f6604ad42b417e28e2",
-      "selection": "automatic"
-    },
-    {
-      "title": "Forte terremoto de magnitude 6,8 abala o sul do México, sem grandes danos relatados",
-      "summary": "ZINACANTÁN, México (AP) — Um forte terremoto de magnitude 6,8 abalou o sul do México na manhã de segunda-feira, sacudindo cidades de toda a região e provocando tremores que chegaram até a Cidade do México e à vizinha Guatemala. Não houve relatos imediatos de mortes ou danos graves. O Serviço Geológico dos Estados Unidos […]",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "30/11/2026 17:41 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/427db4ddf16287fff7d6b1e1d029b595bc4d88dc/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
