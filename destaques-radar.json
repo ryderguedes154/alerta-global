@@ -1,8 +1,8 @@
 {
   "edition": "01/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T17:26:36.938940Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-01T17:31:45.729112Z",
+  "status": "checado",
   "items": [
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Primeiro-ministro do Reino Unido afirma que a residência do embaixador britânico em Kiev foi danificada por um \"ataque russo imprudente\" – Europa ao vivo",
+      "summary": "A Rússia lançou uma onda de ataques mortais contra cidades ucranianas. Rutte afirma que a Rússia \"não está indo bem\" em sua guerra contra a Ucrânia, dizendo que o presidente russo, Vladimir Putin, está \"sacrificando\" cerca de 50 mil soldados por mês, que são mortos ou gravemente feridos no conflito. Ele disse que a Ucrânia está \"mantendo a linha de frente\" e",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+      "published_on": "01/12/2026 13:10 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=44701ce870bcbdeddbccbeedc8015c0a",
+      "selection": "automatic"
+    },
+    {
       "title": "O campeão holandês ASML cada vez mais ameaçado pela guerra de chips entre os Estados Unidos e a China",
       "summary": "O carro-chefe europeu dos semicondutores enfrenta o risco de endurecer as restrições americanas, o que a impediria de vender máquinas de fabricação de chips na China.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
       "published_on": "01/12/2026 13:02 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/26/0/0/4500/3000/1440/960/60/0/bec421c_ftp-1-19v1fiqhqy44-2026-11-26t153928z-788298952-rc2kbkaih0rb-rtrmadp-3-europe-chips-us-netherlands.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Israel conseguirá um novo primeiro-ministro ou haverá novos ataques ao Irão?",
-      "summary": "O primeiro-ministro Benjamin Netanyahu está a tentar pressionar por um novo ataque ao Irão. Gadi Eisenkot está tentando destituir Netanyahu antes que ele possa.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-      "published_on": "01/12/2026 12:59 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
