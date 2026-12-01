@@ -1,7 +1,7 @@
 {
   "edition": "30/11/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-01T00:11:55.388712Z",
+  "checked_at": "2026-12-01T00:17:05.133550Z",
   "status": "checado",
   "items": [
     {
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra no Irã ao vivo: instalação de gás atingida na Arábia Saudita, houthis reivindicam ataque",
-      "summary": "Os houthis do Iêmen assumem a responsabilidade por um ataque de drones que atingiu uma instalação de gás privada no sul da Arábia Saudita.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-      "published_on": "30/11/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261130__D93J3KF__v1__HighRes__YemenSaudiIranUsIsraelWarDemo-1796076742.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Terremoto de magnitude 6.0 — 287 km ESE of Attu Station, Alaska",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/11/2026 05:30 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O número de mortes por Ebola no Congo ultrapassa 6 mil, enquanto profissionais de saúde sofrem ataques",
+      "summary": "BENI, Congo (AP) — O surto de Ebola no leste do Congo já matou mais de 6 mil pessoas, enquanto os profissionais de saúde sofrem ataques e desinformação, de acordo com os dados mais recentes do governo. Os números do Ministério da Saúde publicados no domingo mostraram que 12.254 pessoas contraíram Ebola desde que o surto foi...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/ebola-congo-beni-attack-deaths-disease-outbreak-65c53256ebeb80fa1156072517622a4a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/11/2026 03:47 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/9a5b7894c0449224ced1c2f6237fd51f906c6b98/_large.webp",
       "selection": "automatic"
     }
   ]
