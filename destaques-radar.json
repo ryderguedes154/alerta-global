@@ -1,9 +1,22 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T06:25:49.198989Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T06:30:57.628365Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Amianto no ar: ataques russos provocam temores de uma crise de saúde oculta na Ucrânia",
+      "summary": "A ONU estima que cerca de 70% dos telhados da Ucrânia contêm amianto, um material cancerígeno letal.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "published_on": "01/12/2026 20:23 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
       "summary": "A desigualdade entre os países do mundo se aprofundou em 2025 considerando o Índice de Desenvolvimento Humano (IDH), medido pelas Nações Unidas (ONU). A média do índice global cresceu apenas 0,001 pontos no ano passado, chegando a 0,764, em uma escala que vai de 0 a 1. Essa variação foi a menor da série histórica iniciada em 1990, excluídos os anos da pandem",
@@ -93,19 +106,6 @@
       "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
       "published_on": "01/12/2026 06:41 (Boa Vista)",
       "image": "https://static.dw.com/image/72532268_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
-      "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "01/12/2026 18:46 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
