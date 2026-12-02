@@ -1,19 +1,19 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T21:49:01.998706Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T21:54:08.965791Z",
+  "status": "checado",
   "items": [
     {
-      "title": "Embaixada da Alemanha em Kiev é danificada enquanto 24 pessoas são mortas em ataques russos em toda a Ucrânia, segundo autoridades",
-      "summary": "O presidente da Ucrânia, Volodymyr Zelensky, descreve os ataques de drones como \"terror russo absolutamente deliberado, descarado e vil\".",
+      "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
+      "summary": "O presidente da Ucrânia, Volodymyr Zelensky, descreve os ataques de drones como “terror russo absolutamente deliberado, descarado e vil”.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 17:23 (Boa Vista)",
+      "published_on": "02/12/2026 17:41 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 13:43 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra na Ucrânia: drones virais com lâmina ‘Flying Sword’ são falsificações de IA",
+      "summary": "Vídeos virais que afirmam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de “Espada Voadora”, acumularam milhões de visualizações online. Mas a filmagem é gerada por IA, proveniente de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha experimentado um dron",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
+      "published_on": "02/12/2026 17:53 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
       "published_on": "02/12/2026 17:24 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2018/04/42803dc584554322ab2fbae6be6da311_18.jpeg?resize=1200%2C675",
-      "selection": "automatic"
-    },
-    {
-      "title": "Avião de chuva artificial e clima “à la carte”: entenda a nova teoria da conspiração que relaciona os “poderosos” com os fenômenos da Região Sul",
-      "summary": "Publicações nas redes sociais relacionam rastros de aeronaves a temporais no Rio Grande do Sul; semeadura de nuvens existe, mas não permite controlar fenômenos meteorológicos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/ciencia/aviao-de-chuva-artificial-e-clima-a-la-carte-entenda-a-nova-teoria-da-conspiracao-que-relaciona-os-poderosos-com-os-fenomenos-da-regiao-sul/",
-      "published_on": "02/12/2026 14:36 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/05/paulo_guedes-15.jpg?w=200",
       "selection": "automatic"
     }
   ]
