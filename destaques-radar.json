@@ -1,9 +1,22 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T23:38:35.358803Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T23:43:51.097952Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
+      "summary": "O Secretário de Estado dos EUA discursava numa cimeira da OTAN em Bruxelas, num momento em que aumentava a preocupação entre os aliados de que ações hostis poderiam estar a espalhar-se no território da OTAN.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/12/2026 19:41 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
       "summary": "O presidente da Ucrânia, Volodymyr Zelensky, descreve os ataques de drones como “terror russo absolutamente deliberado, descarado e vil”.",
@@ -15,19 +28,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 18:23 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
-      "summary": "O Secretário de Estado dos EUA discursava numa cimeira da OTAN em Bruxelas, num momento em que aumentava a preocupação entre os aliados de que ações hostis poderiam estar a espalhar-se no território da OTAN.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 13:43 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
       "selection": "automatic"
     },
     {
