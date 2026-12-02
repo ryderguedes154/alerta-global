@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T11:12:15.443409Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T11:17:46.980666Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Polónia insta a NATO a considerar a destruição de mísseis e drones russos antes que aterrem na Europa",
@@ -39,7 +39,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-      "published_on": "02/12/2026 06:54 (Boa Vista)",
+      "published_on": "02/12/2026 06:58 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/e75e21eace86fbffe18b611fb91591c9b92badc3/2149_1651_5137_4109/master/5137.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=da908f00f3047ea4cd71da2a255824c7",
       "selection": "automatic"
     },
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
-      "summary": "A desigualdade entre os países do mundo se aprofundou em 2025 considerando o Índice de Desenvolvimento Humano (IDH), medido pelas Nações Unidas (ONU). A média do índice global cresceu apenas 0,001 pontos no ano passado, chegando a 0,764, em uma escala que vai de 0 a 1. Essa variação foi a menor da série histórica iniciada em 1990, excluídos os anos da pandem",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "BR",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
-      "published_on": "01/12/2026 12:22 (Boa Vista)",
-      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1710926&o=rss",
-      "selection": "automatic"
-    },
-    {
       "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
       "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
       "published_on": "02/12/2026 06:03 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
+      "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "01/12/2026 18:46 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
