@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T07:59:20.365978Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T08:04:28.575673Z",
+  "status": "checado",
   "items": [
     {
       "title": "Amianto no ar: ataques russos provocam temores de uma crise de saúde oculta na Ucrânia",
@@ -28,6 +28,19 @@
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
       "published_on": "01/12/2026 12:22 (Boa Vista)",
       "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1710926&o=rss",
+      "selection": "automatic"
+    },
+    {
+      "title": "Nações Unidas acusa Israel de cometer crimes de guerra no Líbano",
+      "summary": "A agência de direitos humanos das Nações Unidas afirma que tanto Israel como o grupo Hezbollah, apoiado pelo Irão, cometeram crimes de guerra durante o conflito no Líbano.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+      "published_on": "02/12/2026 04:00 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/9b9ece4b-337a-44f3-ad69-2d3b59a49291/thumbnail/1200x630/3828a09cdaf1bcbcbb357c3fe4c7591f/gettyimages-2305852710.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
       "published_on": "01/12/2026 23:34 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Missão inédita e mísseis no espaço: o que se sabe sobre a nova arma espacial testada pela China",
-      "summary": "Xi Jinping diz que China, EUA e Rússia devem 'salvaguardar, em conjunto, a paz' A China testou uma arma espacial na órbita da Terra na últimas semanas, segundo reportagem da agência Reuters publicada na terça-feira (1º). A missão alarmou autoridades dos Estados Unidos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O teste foi feito no fim de ou",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/02/missao-inedita-e-misseis-no-espaco-o-que-se-sabe-sobre-a-nova-arma-espacial-testada-pela-china.ghtml",
-      "published_on": "01/12/2026 23:00 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/MaJJbDKZXC1j5lmiEgOAi4MuBd0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/S/1wzI2mQTeRkPI1HSNm4w/2026-11-17t101905z-1168555483-rc2lpoazjwnk-rtrmadp-3-apec-summit-china-chile.jpg",
       "selection": "automatic"
     },
     {
