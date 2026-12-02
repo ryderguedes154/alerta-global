@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T19:00:29.266934Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T19:05:45.793553Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e oito mortos em ataques de drones russos, diz Ucrânia",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 12:31 (Boa Vista)",
+      "published_on": "02/12/2026 15:01 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
@@ -39,7 +39,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-      "published_on": "02/12/2026 13:55 (Boa Vista)",
+      "published_on": "02/12/2026 15:00 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
       "selection": "automatic"
     },
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump reitera que empresas que produzirem nos EUA ficarão livres de tarifas",
-      "summary": "Presidente americano afirma que empresas estrangeiras estão instalando fábricas no país para evitar taxas sobre importações",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-reitera-que-empresas-que-produzirem-nos-eua-ficarao-livres-de-tarifas/",
-      "published_on": "02/12/2026 11:17 (Boa Vista)",
-      "image": "https://admin.develop.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL5C0QA-BASEIMAGE-e1751075774516.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
       "summary": "WASHINGTON (AP) – O presidente Donald Trump decidiu na terça-feira suspender permanentemente as restrições impostas ao Azerbaijão há mais de 30 anos devido ao seu conflito de longa data com a Arménia. Durante uma visita ao presidente do Azerbaijão, Ilham Aliyev, na Casa Branca, Trump assinou uma determinação notificando…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 12:51 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d012/live/dcc12480-ee6c-11f1-99b6-a35a62fa4264.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
+      "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "01/12/2026 18:46 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
