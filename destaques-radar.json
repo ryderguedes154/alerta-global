@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T20:46:24.151217Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T20:51:32.039176Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e oito mortos em ataques de drones russos, diz Ucrânia",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Governo Trump autoriza a Síria a receber assistência militar",
-      "summary": "A iniciativa é o mais recente sinal de melhora nas relações entre os Estados Unidos e a Síria, quase dois anos após a queda de Bashar al-Assad.",
+      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
+      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
-      "published_on": "02/12/2026 16:22 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b10762417-1796240932.jpg?resize=1920%2C1440",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+      "published_on": "02/12/2026 16:48 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
       "selection": "automatic"
     },
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
-      "summary": "WASHINGTON (AP) – O presidente Donald Trump decidiu na terça-feira suspender permanentemente as restrições impostas ao Azerbaijão há mais de 30 anos devido ao seu conflito de longa data com a Arménia. Durante uma visita ao presidente do Azerbaijão, Ilham Aliyev, na Casa Branca, Trump assinou uma determinação notificando…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/trump-azerbaijan-sanctions-waiver-armenia-282d707c04ea7499829ec9a11a18fb62?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "01/12/2026 14:03 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/fb28daab494f6200111cf599a4c9e6056861b936/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
       "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
       "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-all-1573-rdf",
       "published_on": "02/12/2026 16:23 (Boa Vista)",
       "image": "https://static.dw.com/image/80123999_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Avião de chuva artificial e clima “à la carte”: entenda a nova teoria da conspiração que relaciona os “poderosos” com os fenômenos da Região Sul",
+      "summary": "Publicações nas redes sociais relacionam rastros de aeronaves a temporais no Rio Grande do Sul; semeadura de nuvens existe, mas não permite controlar fenômenos meteorológicos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/ciencia/aviao-de-chuva-artificial-e-clima-a-la-carte-entenda-a-nova-teoria-da-conspiracao-que-relaciona-os-poderosos-com-os-fenomenos-da-regiao-sul/",
+      "published_on": "02/12/2026 14:36 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/05/paulo_guedes-15.jpg?w=200",
       "selection": "automatic"
     }
   ]
