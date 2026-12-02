@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T04:37:10.845100Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T04:42:19.558840Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
-      "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
-      "published_on": "01/12/2026 06:41 (Boa Vista)",
-      "image": "https://static.dw.com/image/72532268_6.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
       "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "01/12/2026 18:46 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
+      "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
+      "published_on": "01/12/2026 06:41 (Boa Vista)",
+      "image": "https://static.dw.com/image/72532268_6.jpg",
       "selection": "automatic"
     }
   ]
