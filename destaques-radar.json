@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T04:57:58.218406Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T05:03:21.648917Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A jornada secreta das sementes da Ucrânia para se salvarem da guerra",
+      "summary": "Mais de 50 mil amostras de plantas conseguiram deixar o país em guerra para acabar sendo depositadas no Cofre Global de Svalbard, que armazena espécies de todo o planeta e que, este ano, recebeu o Prêmio Princesa das Astúrias de Cooperação.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/videos/2026-12-02/el-viaje-secreto-de-las-semillas-de-ucrania-para-salvarse-de-la-guerra.html",
+      "published_on": "02/12/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/RMP42JWIJVDTNGBYI5EJYPAAPE.jpg?auth=f4b2d4cb94aec7dab1b144f74b5bfe16fabdfd3a24efaf9bae615223187f708a",
+      "selection": "automatic"
+    },
+    {
       "title": "Israel provavelmente cometeu crimes de guerra no Líbano durante a guerra com o Hezbollah, afirma investigação da ONU",
       "summary": "Um relatório das Nações Unidas sugere que no conflito de Israel com o grupo militante Hezbollah, ambos os lados podem ter agido ilegalmente. Israel denunciou as reivindicações contra ele.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,29 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Missão inédita e mísseis no espaço: o que se sabe sobre a nova arma espacial testada pela China",
-      "summary": "Xi Jinping diz que China, EUA e Rússia devem 'salvaguardar, em conjunto, a paz' A China testou uma arma espacial na órbita da Terra na últimas semanas, segundo reportagem da agência Reuters publicada na terça-feira (1º). A missão alarmou autoridades dos Estados Unidos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O teste foi feito no fim de ou",
+      "title": "O Irã ameaça as exportações de petróleo do Golfo, enquanto Trump afirma que não está buscando um acordo",
+      "summary": "O presidente do Parlamento iraniano alerta para retaliações, a menos que os EUA retirem seu bloqueio aos portos iranianos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
+      "category": "Economia",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/02/missao-inedita-e-misseis-no-espaco-o-que-se-sabe-sobre-a-nova-arma-espacial-testada-pela-china.ghtml",
-      "published_on": "01/12/2026 23:00 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/MaJJbDKZXC1j5lmiEgOAi4MuBd0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/S/1wzI2mQTeRkPI1HSNm4w/2026-11-17t101905z-1168555483-rc2lpoazjwnk-rtrmadp-3-apec-summit-china-chile.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O campeão holandês ASML cada vez mais ameaçado pela guerra de chips entre os Estados Unidos e a China",
-      "summary": "O carro-chefe europeu dos semicondutores enfrenta o risco de endurecer as restrições americanas, o que a impediria de vender máquinas de fabricação de chips na China.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
-      "published_on": "01/12/2026 13:02 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/26/0/0/4500/3000/1440/960/60/0/bec421c_ftp-1-19v1fiqhqy44-2026-11-26t153928z-788298952-rc2kbkaih0rb-rtrmadp-3-europe-chips-us-netherlands.JPG",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
+      "published_on": "02/12/2026 00:44 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
