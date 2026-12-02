@@ -1,7 +1,7 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T22:30:22.759382Z",
+  "checked_at": "2026-12-02T22:35:30.791990Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
+      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+      "published_on": "02/12/2026 18:33 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Guerra na Ucrânia: drones virais com lâmina ‘Flying Sword’ são falsificações de IA",
       "summary": "Vídeos virais que afirmam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de “Espada Voadora”, acumularam milhões de visualizações online. Mas a filmagem é gerada por IA, proveniente de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha experimentado um dron",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
       "published_on": "02/12/2026 17:53 (Boa Vista)",
       "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia ajuda Irã a construir mísseis que poderiam atingir EUA, diz jornal",
-      "summary": "Segundo o Wall Street Journal, engenheiros da principal empresa espacial estatal russa trabalham com autoridades iranianas para produzir foguetes intercontinentais",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-ajuda-ira-a-construir-misseis-que-poderiam-atingir-eua-diz-jornal/",
-      "published_on": "02/12/2026 17:42 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Donald-Trump-e1790874404957.jpg?w=200",
       "selection": "automatic"
     },
     {
