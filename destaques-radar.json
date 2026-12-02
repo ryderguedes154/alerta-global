@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T05:08:37.772987Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T05:13:47.891109Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump toma medidas para acabar com as restrições de décadas ao Azerbaijão devido ao seu longo conflito com a Arménia",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O Irã ameaça as exportações de petróleo do Golfo, enquanto Trump afirma que não está buscando um acordo",
-      "summary": "O presidente do Parlamento iraniano alerta para retaliações, a menos que os EUA retirem seu bloqueio aos portos iranianos.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-      "published_on": "02/12/2026 00:44 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
       "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "01/12/2026 18:46 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "MPF recomenda comissão da verdade sobre a pandemia de covid",
+      "summary": "Órgão cobra do governo federal medidas de reparação e memória para investigar graves violações de direitos humanos ocorridas na crise sanitária",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/brasil/mpf-recomenda-comissao-da-verdade-sobre-a-pandemia-de-covid/",
+      "published_on": "01/12/2026 19:20 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/08/eczema-mpox.jpg?w=200",
       "selection": "automatic"
     }
   ]
