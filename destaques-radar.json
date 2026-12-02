@@ -1,7 +1,7 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T10:04:21.645806Z",
+  "checked_at": "2026-12-02T10:09:30.259273Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
+      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+      "published_on": "02/12/2026 06:06 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "O Marrocos quer produzir equipamentos militares em grande escala com o apoio de Israel",
       "summary": "Principal importador de armas na África entre 2021 e 2025, o reino entrou para a indústria de defesa. O país pretende gerar quase 4,5 bilhões de euros em receita com a produção local de armamentos até 2035. A Israel Aerospace Industries e a Elbit Systems, duas gigantes israelenses do setor de armamentos, anunciaram que apoiam essa estratégia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
       "published_on": "02/12/2026 06:00 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/01/0/1/2998/1999/1440/960/60/0/df52dbe_upload-1-wezgwgyrprnx-afp-20261118-d7wc7c9-v2-highres-moroccodefence.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
-      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-      "published_on": "02/12/2026 05:58 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "O Irã ameaça as exportações de petróleo do Golfo enquanto Trump diz que não está procurando um acordo",
-      "summary": "O presidente do parlamento iraniano alerta para retaliação, a menos que os EUA levantem o bloqueio aos portos iranianos.",
+      "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
+      "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-      "published_on": "02/12/2026 00:44 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+      "published_on": "02/12/2026 06:03 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
