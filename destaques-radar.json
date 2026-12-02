@@ -1,7 +1,7 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T16:26:12.781282Z",
+  "checked_at": "2026-12-02T16:31:23.681283Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
+      "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+      "published_on": "02/12/2026 12:28 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Trump reitera que empresas que produzirem nos EUA ficarão livres de tarifas",
       "summary": "Presidente americano afirma que empresas estrangeiras estão instalando fábricas no país para evitar taxas sobre importações",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-reitera-que-empresas-que-produzirem-nos-eua-ficarao-livres-de-tarifas/",
       "published_on": "02/12/2026 11:17 (Boa Vista)",
       "image": "https://admin.develop.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL5C0QA-BASEIMAGE-e1751075774516.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
-      "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "published_on": "02/12/2026 06:03 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
