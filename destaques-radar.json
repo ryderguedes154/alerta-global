@@ -1,7 +1,7 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T15:18:05.724651Z",
+  "checked_at": "2026-12-02T15:23:16.776677Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump reitera que empresas que produzirem nos EUA ficarão livres de tarifas",
+      "summary": "Presidente americano afirma que empresas estrangeiras estão instalando fábricas no país para evitar taxas sobre importações",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-reitera-que-empresas-que-produzirem-nos-eua-ficarao-livres-de-tarifas/",
+      "published_on": "02/12/2026 11:17 (Boa Vista)",
+      "image": "https://admin.develop.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXMPEL5C0QA-BASEIMAGE-e1751075774516.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
       "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
       "published_on": "02/12/2026 06:03 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
-      "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "01/12/2026 18:46 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
