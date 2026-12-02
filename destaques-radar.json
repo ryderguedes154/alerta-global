@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T06:56:57.409198Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T07:02:08.027504Z",
+  "status": "checado",
   "items": [
     {
       "title": "Amianto no ar: ataques russos provocam temores de uma crise de saúde oculta na Ucrânia",
@@ -28,6 +28,19 @@
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
       "published_on": "01/12/2026 12:22 (Boa Vista)",
       "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1710926&o=rss",
+      "selection": "automatic"
+    },
+    {
+      "title": "A Inditex supera os efeitos do conflito no Irã com vendas e lucros recordes até o terceiro trimestre",
+      "summary": "O grupo têxtil aumenta suas vendas em mais de 8% e se aproxima dos 5 bilhões de lucro até outubro",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html",
+      "published_on": "02/12/2026 02:34 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/DOWSZTZHAVH3BKM54K6LEQZDUY.jpg?auth=315147ec601cf4038a9cda73b11f356d555eb11ec5a5396fadae990847b27770",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
       "published_on": "02/12/2026 00:44 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T165857Z_1882300413_RC2GYOA4LJOM_RTRMADP_3_IRAN-CRISIS-HORMUZ-1-1796186006.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "A energia verde dos EUA floresce, desafiando os retrocessos de Trump",
-      "summary": "Apesar dos esforços do governo Trump para reduzir a energia solar e eólica, uma crise do petróleo e a corrida para aproveitar os créditos fiscais ajudaram as energias renováveis a superar os combustíveis fósseis — por enquanto.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
-      "published_on": "01/12/2026 06:41 (Boa Vista)",
-      "image": "https://static.dw.com/image/72532268_6.jpg",
       "selection": "automatic"
     }
   ]
