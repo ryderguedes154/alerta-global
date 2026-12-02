@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-02T22:25:14.118603Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-02T22:30:22.759382Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 17:41 (Boa Vista)",
+      "published_on": "02/12/2026 18:23 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
@@ -53,20 +53,7 @@
       "source": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/internacional/russia-ajuda-ira-a-construir-misseis-que-poderiam-atingir-eua-diz-jornal/",
       "published_on": "02/12/2026 17:42 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Eisenkot-Netanyahu.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Amianto no ar: ataques russos provocam temores de uma crise de saúde oculta na Ucrânia",
-      "summary": "A ONU estima que cerca de 70% dos telhados da Ucrânia contêm amianto, um material cancerígeno letal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "published_on": "01/12/2026 20:23 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Donald-Trump-e1790874404957.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -80,6 +67,19 @@
       "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
       "published_on": "02/12/2026 12:28 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Preditor de ataque cardíaco AI aprovado para uso no NHS",
+      "summary": "A British Heart Foundation espera que a tecnologia salve milhares de vidas todos os anos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/12/2026 12:51 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d012/live/dcc12480-ee6c-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
     {
