@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T06:04:15.693796Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T06:09:56.314215Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Huang se compromete perante o Senado a fortalecer o controle interno da Nvidia para evitar o contrabando de chips para a China",
-      "summary": "O CEO da Nvidia, manchado pelo escândalo de seu relacionamento com um suposto espião chinês, aparece no Congresso na quinta-feira pela segunda vez esta semana",
+      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
+      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/us/2026-12-03/huang-se-compromete-ante-el-senado-a-reforzar-el-control-interno-en-nvidia-para-evitar-el-contrabando-de-chips-a-china.html",
-      "published_on": "03/12/2026 00:43 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/ZWP2GAYLOZJJ3CWLBWFL5J7A7U.jpg?auth=cd035ed10c40c39e333d862608eda1deedf9ed478cfb6ab514ec1518967b83ec",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
+      "published_on": "03/12/2026 02:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
