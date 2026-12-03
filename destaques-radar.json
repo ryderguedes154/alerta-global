@@ -1,7 +1,7 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T18:32:14.863227Z",
+  "checked_at": "2026-12-03T18:37:49.015777Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
-      "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "published_on": "02/12/2026 12:28 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Como o El Niño está impactando o clima global?",
       "summary": "O fenómeno climático trará mais inundações e calor extremo, de acordo com o órgão meteorológico e climático da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
       "published_on": "03/12/2026 09:34 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/12/0/0/4288/2859/1440/960/60/0/da805fb_ftp-1-ub7te0aoaf4u-2026-11-12t154422z-1098410259-rc2bmoahk6pq-rtrmadp-3-ghana-economy-currency.JPG",
+      "selection": "automatic"
+    },
+    {
+      "title": "Hospitais, escolas e usinas de energia serão proibidos de pagar resgates a hackers",
+      "summary": "Organizações e empresas financiadas publicamente por trás de infra-estruturas nacionais poderão ser multadas se pagarem a hackers.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/12/2026 20:52 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
       "selection": "automatic"
     }
   ]
