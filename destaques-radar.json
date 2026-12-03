@@ -1,9 +1,22 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T11:09:53.572627Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T11:15:09.311332Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Terremoto de magnitude 6.0 — 262 km WSW of Adak, Alaska",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "262 km WSW of Adak, Alaska",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xxljau",
+      "published_on": "03/12/2026 06:59 (Boa Vista)",
+      "image": "",
+      "selection": "automatic"
+    },
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
       "summary": "O Secretário de Estado dos EUA discursava numa cimeira da OTAN em Bruxelas, num momento em que aumentava a preocupação entre os aliados de que ações hostis poderiam estar a espalhar-se no território da OTAN.",
@@ -79,7 +92,7 @@
       "source": "Associated Press",
       "url": "https://apnews.com/article/elnino-weather-un-wmo-forecast-climate-pacific-61710070bc0a95cc7d2c08d31334972f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "03/12/2026 04:23 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/f39c0f3cc7e89cb02e5149b8dc9461ee7cbf0a86/_xlarge.jpeg",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/319a32be0d3be59fa1548b647e5d14796b21e104/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 20:52 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
-      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
-      "published_on": "03/12/2026 02:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
