@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T11:31:34.766707Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T11:36:48.042840Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
-      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
+      "title": "CEO da Nvidia reconhece ameaça da China à segurança dos EUA em nova fala",
+      "summary": "Jensen Huang altera depoimento ao Senado americano após críticas de parlamentares sobre contrabando de chips de inteligência artificial",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
-      "published_on": "03/12/2026 02:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-reconhece-ameaca-da-china-a-seguranca-dos-eua-em-nova-fala/",
+      "published_on": "03/12/2026 07:28 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Colagem-Editorial_-IA-Mercados-e-Poder.png?w=200",
       "selection": "automatic"
     }
   ]
