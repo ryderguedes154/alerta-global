@@ -1,22 +1,9 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T11:42:01.230223Z",
+  "checked_at": "2026-12-03T11:47:15.216541Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
-      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-      "published_on": "03/12/2026 05:08 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
       "summary": "O Secretário de Estado dos EUA discursava numa cimeira da OTAN em Bruxelas, num momento em que aumentava a preocupação entre os aliados de que ações hostis poderiam estar a espalhar-se no território da OTAN.",
@@ -54,6 +41,19 @@
       "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/03/ofensiva-de-trump-contra-imigrantes-encolhe-a-populacao-dos-eua.ghtml",
       "published_on": "03/12/2026 04:00 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/skHVG9-FQvI7lwbHTGSkalX-cFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/v/hKEJghTJu9IBK1bdeMnA/2026-10-15t001322z-901335509-rc29jlaw7ubg-rtrmadp-3-usa-migration-bodycams.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "BBC lançará revisão de sua cobertura do conflito Israel-Palestina",
+      "summary": "Corporation afirma que um escrutínio “independente” e “completo” será aplicado às suas reportagens sobre Israel, Gaza, Cisjordânia e sul do Líbano",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+      "published_on": "02/12/2026 14:06 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/2717d6267fa8ba6a91a4359a94135b9dfecdeb0f/607_0_4464_3570/master/4464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0228d366f92a040489ee121948f75fa3",
       "selection": "automatic"
     },
     {
