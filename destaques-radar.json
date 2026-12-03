@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T20:11:34.120323Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T20:17:16.261087Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
@@ -26,7 +26,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 12:49 (Boa Vista)",
+      "published_on": "03/12/2026 16:08 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
       "selection": "automatic"
     },
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra na Ucrânia: drones virais com lâmina 'Flying Sword' são falsificações de IA",
-      "summary": "Vídeos virais que afirmam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de “Espada Voadora”, acumularam milhões de visualizações online. Mas a filmagem é gerada por IA, proveniente de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha experimentado um dron",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
-      "published_on": "02/12/2026 17:53 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Terremoto de 5,4 atinge a Turquia",
       "summary": "Um terremoto de magnitude 5,4 atingiu a parte central da Turquia nesta quinta-feira (3), informou o Centro Alemão de Pesquisa em Geociências (GFZ). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A agência francesa de sismologia EMSC, que também registrou o tremor, informou preliminarmente que o abalo ocorreu próximo à cidade de İskilip, teve 12",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -70,29 +57,42 @@
       "selection": "automatic"
     },
     {
-      "title": "Como o El Niño está impactando o clima global?",
-      "summary": "O fenómeno climático trará mais inundações e calor extremo, de acordo com o órgão meteorológico e climático da ONU.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 14:02 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Nvidia: CEO defende regras de exportação, mas sabe sobre desvios à China",
-      "summary": "Jensen Huang afirmou que cumprir restrições protege a segurança nacional e defendeu a liderança norte-americana na inteligência artificial",
+      "title": "Jensen Huang afirma que chips de IA provavelmente foram contrabandeados para a China em uma dura audiência no Senado",
+      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos EUA sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china/",
-      "published_on": "03/12/2026 15:10 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307681470.jpg?w=200",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 16:11 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China busca regular relações entre humanos e robôs",
+      "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 14:53 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A agência meteorológica da ONU prevê que o El Niño dure até março, à medida que seus efeitos provocam secas e inundações",
+      "summary": "GENEBRA (AP) — Na quinta-feira, a agência meteorológica das Nações Unidas previu que os efeitos do El Niño mais forte já registrado, que intensificou alguns efeitos do aquecimento global, estão se aproximando de um pico, mas devem durar até bem no ano que vem. A Organização Meteorológica Mundial prevê que as condições climáticas […]",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/elnino-weather-un-wmo-forecast-climate-pacific-61710070bc0a95cc7d2c08d31334972f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "03/12/2026 04:23 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/319a32be0d3be59fa1548b647e5d14796b21e104/_large.jpeg",
       "selection": "automatic"
     },
     {
