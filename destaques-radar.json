@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T00:10:43.496325Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T00:15:58.751553Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O Canadá confirma o roubo de dados governamentais em um ciberataque, enquanto Carney alerta sobre a ameaça da IA",
-      "summary": "TORONTO (AP) — O ministro da Defesa do Canadá disse na terça-feira que dados foram roubados em um ciberataque às redes governamentais, enquanto o primeiro-ministro Mark Carney alertou que os avanços na inteligência artificial representam uma ameaça crescente à segurança nacional e pediu cooperação internacional. Ministério das Relações Exteriores...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "01/12/2026 18:46 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/9cf27ec9c3d2e4f5c06ac5766c9c80df2d3edb5b/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
       "title": "Líbano extradita general sírio para França por causa de ataques químicos em 2013",
       "summary": "O Líbano extraditou Bassam al-Hassan por alegada cumplicidade nos ataques com gás sarin que mataram 1.400 pessoas em agosto de 2013.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
       "published_on": "02/12/2026 17:24 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2018/04/42803dc584554322ab2fbae6be6da311_18.jpeg?resize=1200%2C675",
+      "selection": "automatic"
+    },
+    {
+      "title": "O Exército da Etiópia se aproxima da fronteira com a Eritreia em um clima pré-bélico",
+      "summary": "Adis Abeba acusa seu país vizinho de lutar ao lado dos rebeldes de Tigré, e Assunção reforça sua presença militar na região.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/internacional/2026-12-02/el-ejercito-de-etiopia-se-acerca-a-la-frontera-con-eritrea-en-un-clima-prebelico.html",
+      "published_on": "02/12/2026 09:26 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/E64DVFHSFFGMPBSX5ARTKURUUA.jpg?auth=a794dc955a96722cb661b36b52afc6866923712d042a4d2c3ae16727aaeb6eb6",
       "selection": "automatic"
     }
   ]
