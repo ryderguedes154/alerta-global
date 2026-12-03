@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T07:58:54.305660Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T08:04:02.551788Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Ucrânia: ataques diurnos de drones russos matam 10 e ferem dezenas em Kiev Meta description",
-      "summary": "Pelo menos 10 pessoas morreram e mais de 50 ficaram feridas num ataque diurno de drones russos em grande escala em Kiev. Equipes de emergência combateram incêndios e trataram vítimas em toda a capital ucraniana.",
+      "title": "Guerra na Ucrânia: ao semear o terror no bairro das embaixadas em Kiev, Moscou provoca os aliados de Zelensky",
+      "summary": "Um ataque russo incendiou o bairro da Ópera na tarde de quarta-feira, danificando a representação da Alemanha, a terceira atingida em quinze dias. Putin busca desencorajar o apoio à Ucrânia, enquanto o debate sobre seu custo se intensifica na Europa.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
-      "published_on": "03/12/2026 02:48 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/81/52/696x392_cmsv2_5e638a34-7d5c-5edd-b38c-39069accc748-10018152.jpg",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
+      "published_on": "03/12/2026 00:30 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/2953/1968/1440/960/60/0/f16c849_upload-1-a6ots5sn7pt4-2026-12-02-heg-ukraine-0166.JPG",
       "selection": "automatic"
     },
     {
@@ -54,6 +54,19 @@
       "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
       "published_on": "02/12/2026 17:53 (Boa Vista)",
       "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ofensiva de Trump contra imigrantes encolhe a população dos EUA",
+      "summary": "Agente do ICE Eduardo Munoz/Reuters As consequências da campanha repressiva do governo Trump aos imigrantes já podem ser medidas e indicam que a população dos EUA diminuirá este ano, pela primeira vez em sua História. A projeção é da Brookings Institution e do American Enterprise Institute, num estudo detalhado sobre fluxos migratórios que prevê uma redução",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/03/ofensiva-de-trump-contra-imigrantes-encolhe-a-populacao-dos-eua.ghtml",
+      "published_on": "03/12/2026 04:00 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/skHVG9-FQvI7lwbHTGSkalX-cFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/v/hKEJghTJu9IBK1bdeMnA/2026-10-15t001322z-901335509-rc29jlaw7ubg-rtrmadp-3-usa-migration-bodycams.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 20:52 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
-      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
-      "published_on": "03/12/2026 02:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
