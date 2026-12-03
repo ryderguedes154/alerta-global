@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T08:25:02.064859Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T08:30:15.742143Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra na Ucrânia: ao semear o terror no bairro das embaixadas em Kiev, Moscou provoca os aliados de Zelensky",
-      "summary": "Um ataque russo incendiou o bairro da Ópera na tarde de quarta-feira, danificando a representação da Alemanha, a terceira atingida em quinze dias. Putin busca desencorajar o apoio à Ucrânia, enquanto o debate sobre seu custo se intensifica na Europa.",
+      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
+      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
-      "published_on": "03/12/2026 00:30 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/03/0/0/2953/1968/1440/960/60/0/f16c849_upload-1-a6ots5sn7pt4-2026-12-02-heg-ukraine-0166.JPG",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+      "published_on": "03/12/2026 04:24 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
       "selection": "automatic"
     },
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A revisão do asilo de Shabana Mahmood irá incorporar ‘caos e miséria’, alerta instituição de caridade para refugiados",
-      "summary": "O Conselho de Refugiados diz que o novo sistema deixará os requerentes enfrentando repetidas verificações de status e custará ao contribuinte quase £ 1 bilhão na próxima década. Os mais recentes planos de asilo de Shabana Mahmood irão incorporar “caos e miséria” no sistema e poderão custar ao contribuinte quase £ 1 bilhão em 10 anos, disse a maior instituiçã",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
-      "published_on": "02/12/2026 20:01 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/2f731a6a3ceaa6b201803dbad3cc334b79488410/242_0_2312_1849/master/2312.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60497410a53a9231519c2c0af76788dc",
-      "selection": "automatic"
-    },
-    {
       "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
       "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
       "published_on": "02/12/2026 20:52 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
+      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
+      "published_on": "03/12/2026 02:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
