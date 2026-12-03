@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T17:02:36.684846Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T17:07:51.531621Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
@@ -31,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Líbano: a ONU acusa Israel de crimes de guerra, sem poupar o Hezbollah",
-      "summary": "Num relatório publicado em 1 de dezembro, o Alto Comissariado das Nações Unidas para os Direitos Humanos denuncia a “destruição sistemática de aldeias inteiras” e o “deslocamento forçado” de populações. O Hezbollah também é culpado.",
+      "title": "Guerra na Ucrânia: uma campanha de mobilização para salvar os milhares de civis ucranianos detidos pela Rússia",
+      "summary": "Organizações ucranianas e francesas reunidas quarta-feira em Paris apelaram à criação de uma coligação internacional para libertar os ucranianos dos territórios ocupados ilegalmente encarcerados por Moscovo.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "FR",
       "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/03/liban-l-onu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah_6817915_3210.html",
-      "published_on": "03/12/2026 12:30 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/27/0/0/5500/3666/1440/960/60/0/2e75490_ftp-1-0c6co4fnarjz-2026-11-27t145742z-1160680466-rc2emma7fioh-rtrmadp-3-usa-rights-un.JPG",
+      "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-une-campagne-de-mobilisation-pour-sauver-les-milliers-de-civils-ukrainiens-detenus-par-la-russie_6817924_3210.html",
+      "published_on": "03/12/2026 13:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/8256/5504/1440/960/60/0/887958b_upload-1-gl8vy5fxgwrg-afp-20260221-98g36kf-v1-highres-franceukrainerussiaconflictwardemo.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra na Ucrânia: drones virais com lâmina 'Flying Sword' são falsificações de IA",
+      "summary": "Vídeos virais que afirmam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de “Espada Voadora”, acumularam milhões de visualizações online. Mas a filmagem é gerada por IA, proveniente de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha experimentado um dron",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
+      "published_on": "02/12/2026 17:53 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/elnino-weather-un-wmo-forecast-climate-pacific-61710070bc0a95cc7d2c08d31334972f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "03/12/2026 04:23 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/319a32be0d3be59fa1548b647e5d14796b21e104/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Hospitais, escolas e usinas de energia serão proibidos de pagar resgates a hackers",
-      "summary": "Organizações e empresas financiadas publicamente por trás de infra-estruturas nacionais poderão ser multadas se pagarem a hackers.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 20:52 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
       "selection": "automatic"
     }
   ]
