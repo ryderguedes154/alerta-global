@@ -1,7 +1,7 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T19:30:32.347344Z",
+  "checked_at": "2026-12-03T19:35:40.166406Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "China busca regular relações entre humanos e robôs",
+      "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 14:53 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Como o El Niño está impactando o clima global?",
       "summary": "O fenómeno climático trará mais inundações e calor extremo, de acordo com o órgão meteorológico e climático da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -83,29 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "No Gana, um ataque cibernético paralisa o sistema financeiro do país",
-      "summary": "Durante uma semana, as aplicações bancárias e os serviços de dinheiro móvel foram interrompidos no Gana. O Banco Central acabou reconhecendo um ataque cibernético, que atribui a “enxames de agentes de inteligência artificial”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
-      "published_on": "03/12/2026 09:34 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/12/0/0/4288/2859/1440/960/60/0/da805fb_ftp-1-ub7te0aoaf4u-2026-11-12t154422z-1098410259-rc2bmoahk6pq-rtrmadp-3-ghana-economy-currency.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Jensen Huang reconhece que chips Nvidia foram contrabandeados para a China",
-      "summary": "O CEO da maior fabricante mundial de semicondutores garantiu em dura audiência no Senado que não tinha conhecimento das irregularidades. Senadores o chamam de “mentiroso” e questionam sua credibilidade",
+      "title": "Nvidia: CEO defende regras de exportação, mas sabe sobre desvios à China",
+      "summary": "Jensen Huang afirmou que cumprir restrições protege a segurança nacional e defendeu a liderança norte-americana na inteligência artificial",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
-      "published_on": "03/12/2026 14:49 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/FRWN3E3ATRMZFAZQUF7RZIYRO4.jpg?auth=d07bd1fdad0cfe2b566153730c6e8c52cd8f7c9255346b0b379cf29ff786cb32",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china/",
+      "published_on": "03/12/2026 15:10 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307681470.jpg?w=200",
       "selection": "automatic"
     }
   ]
