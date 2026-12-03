@@ -1,7 +1,7 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T19:14:25.736470Z",
+  "checked_at": "2026-12-03T19:19:34.119567Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "China busca regular relações entre humanos e robôs",
+      "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 14:53 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Como o El Niño está impactando o clima global?",
       "summary": "O fenómeno climático trará mais inundações e calor extremo, de acordo com o órgão meteorológico e climático da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
       "published_on": "03/12/2026 09:34 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/12/0/0/4288/2859/1440/960/60/0/da805fb_ftp-1-ub7te0aoaf4u-2026-11-12t154422z-1098410259-rc2bmoahk6pq-rtrmadp-3-ghana-economy-currency.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "CEO da Nvidia lamenta uso de chips para treinar satélite do Irã: “Terrível”",
-      "summary": "Chips mais antigos estão disponíveis em todo o mundo, disse Jensen Huang, acrescentando que a empresa investigaria o ocorrido",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-lamenta-uso-de-chips-para-treinar-satelite-do-ira-terrivel/",
-      "published_on": "03/12/2026 15:01 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB110M-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
