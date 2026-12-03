@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T10:48:32.357891Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T10:53:48.205073Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Preditor de ataque cardíaco AI aprovado para uso no NHS",
-      "summary": "A British Heart Foundation espera que a tecnologia salve milhares de vidas todos os anos.",
+      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
+      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 12:51 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d012/live/dcc12480-ee6c-11f1-99b6-a35a62fa4264.jpg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
+      "published_on": "03/12/2026 02:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
