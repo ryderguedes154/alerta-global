@@ -1,9 +1,22 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T15:47:10.624461Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T15:53:05.446559Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
+      "summary": "A propaganda russa publica de forma sincronizada uma suposta conversa entre Macron e Burnham",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
+      "published_on": "03/12/2026 11:42 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/KE35OXHQNVNDTD4RPEXX5GZPUA.jpg?auth=97a44dcb97d93bd409f50f1de8022554a78dfd7a7b2e93f95d02bb2f5c82ee10",
+      "selection": "automatic"
+    },
     {
       "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
       "summary": "O volume de drones e mísseis sobrecarregou as defesas aéreas e causou derramamento de sangue em Kiev.",
@@ -28,19 +41,6 @@
       "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
       "published_on": "03/12/2026 11:21 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=8067533bba538b83aa20b68de5666e65",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia: CCTV captura momento em que ataque russo atinge shopping center de Kyiv",
-      "summary": "Pelo menos quatro pessoas morreram e sete ficaram feridas num ataque russo a um centro comercial em Kiev. Imagens de CCTV capturam a explosão quebrando janelas e danificando uma loja.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/03/ukraine-cctv-captures-moment-russian-strike-hits-kyiv-shopping-mall",
-      "published_on": "03/12/2026 11:03 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/92/93/696x392_cmsv2_508bdd12-7ee4-5fbc-8090-0711c0ad7600-10019293.jpg",
       "selection": "automatic"
     },
     {
