@@ -1,7 +1,7 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T20:01:17.835246Z",
+  "checked_at": "2026-12-03T20:06:26.457373Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "China busca regular relações entre humanos e robôs",
-      "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 14:53 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Como o El Niño está impactando o clima global?",
       "summary": "O fenómeno climático trará mais inundações e calor extremo, de acordo com o órgão meteorológico e climático da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china/",
       "published_on": "03/12/2026 15:10 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307681470.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Do Paquistão aos Emirados Árabes Unidos: Qual é a rede de ‘bancos paralelos’ do Irã que os EUA têm como alvo?",
+      "summary": "Os EUA restringem as sucursais do UBL do Paquistão nos Emirados Árabes Unidos, alegando facilitação de 775 milhões de dólares em transações ligadas ao sistema bancário paralelo do Irão.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
+      "published_on": "03/12/2026 12:14 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9CD8NQ__v1__HighRes__PakistanUsBankingSanctions-1796298651.jpg?resize=1920%2C1440",
       "selection": "automatic"
     }
   ]
