@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T21:25:13.865775Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T21:30:27.711720Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
@@ -32,7 +32,7 @@
     },
     {
       "title": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
-      "summary": "Rússia ataca três importantes cidades na Ucrânia e mata civis A Rússia convocou nesta quinta-feira (3) os embaixadores da França e do Reino Unido por causa de uma suposta transcrição de uma conversa entre o presidente francês, Emmanuel Macron, e o primeiro-ministro britânico, Andy Burnham. Paris e Londres afirmam que o documento é falso. O ministro das Relaç",
+      "summary": "Rússia ataca três importantes cidades na Ucrânia e mata civis A Rússia convocou nesta quinta-feira (3) os embaixadores da França e do Reino Unido por causa de uma suposta transcrição de uma conversa entre o presidente francês, Emmanuel Macron, e o primeiro-ministro britânico, Andy Burnham. Paris e Londres afirmam que o documento é falso. ✅ Siga o canal de no",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -57,32 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O comércio do Iraque com o Irã está cada vez mais ameaçado",
-      "summary": "A economia iraquiana está sofrendo com a paralisação quase total de suas exportações de petróleo pelo Estreito de Ormuz nos últimos nove meses. Apesar de uma recuperação gradual, o ministro das Relações Exteriores do Iraque estima perdas de US$ 60 bilhões para 2026. A isso se soma a pressão dos Estados Unidos sobre o Iraque para que feche suas fronteiras ao ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/focus/20261203-iraq-s-trade-with-iran-increasingly-under-threat",
-      "published_on": "03/12/2026 10:08 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/fc2cd6ac-ee7b-11f1-9138-3d6b480227b1/w:1024/p:16x9/FR-NW-OOV-ECRAN-IRAK-IRAN-BORDER-GOUGEON-Guillaume.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra na Ucrânia: os drones com lâminas \"Espada Voadora\" que viralizaram são falsificações feitas por IA",
-      "summary": "Vídeos virais que alegam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de \"Espada Voadora\", acumularam milhões de visualizações online. Mas as imagens foram geradas por IA e são provenientes de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha testado um ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
-      "published_on": "02/12/2026 17:53 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Terremoto de 5,4 atinge a Turquia",
       "summary": "Um terremoto de magnitude 5,4 atingiu a parte central da Turquia nesta quinta-feira (3), informou o Centro Alemão de Pesquisa em Geociências (GFZ). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A agência francesa de sismologia EMSC, que também registrou o tremor, informou preliminarmente que o abalo ocorreu próximo à cidade de İskilip, teve 12",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -96,16 +70,42 @@
       "selection": "automatic"
     },
     {
-      "title": "Jensen Huang afirma que chips de IA provavelmente foram contrabandeados para a China em uma dura audiência no Senado",
-      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos EUA sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
+      "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
+      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 16:11 (Boa Vista)",
+      "published_on": "03/12/2026 17:15 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China busca regular relações entre humanos e robôs",
+      "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 14:53 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Nvidia: CEO defende regras de exportação, mas sabe sobre desvios à China",
+      "summary": "Jensen Huang afirmou que cumprir restrições protege a segurança nacional e defendeu a liderança norte-americana na inteligência artificial",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ceo-da-nvidia-defende-controles-de-exportacao-mas-admite-saber-de-desvio-de-tecnologia-a-china/",
+      "published_on": "03/12/2026 15:10 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2307681470.jpg?w=200",
       "selection": "automatic"
     }
   ]
