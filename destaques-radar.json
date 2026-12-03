@@ -1,22 +1,9 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T09:23:16.462376Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T09:28:32.147363Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
-      "summary": "O presidente da Ucrânia, Volodymyr Zelensky, descreve os ataques de drones como “terror russo absolutamente deliberado, descarado e vil”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 20:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Rubio alerta que a guerra na Ucrânia corre o risco de se espalhar para outros países",
       "summary": "O Secretário de Estado dos EUA discursava numa cimeira da OTAN em Bruxelas, num momento em que aumentava a preocupação entre os aliados de que ações hostis poderiam estar a espalhar-se no território da OTAN.",
@@ -39,8 +26,21 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-      "published_on": "03/12/2026 04:24 (Boa Vista)",
+      "published_on": "03/12/2026 05:08 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Assassino em massa de Fort Hood será executado no sábado por um método não usado desde a Segunda Guerra Mundial",
+      "summary": "A execução por fuzilamento planejada de um ex-psiquiatra que matou 13 pessoas em uma base militar agora ocorrerá no sábado, informou o Exército dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "Sky News",
+      "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
+      "published_on": "03/12/2026 00:14 (Boa Vista)",
+      "image": "https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261009002435",
       "selection": "automatic"
     },
     {
