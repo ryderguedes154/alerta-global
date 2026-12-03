@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T01:24:17.192568Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T01:29:33.595748Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump diz que os EUA não precisam de um acordo com o Irã para acabar com a guerra",
-      "summary": "O presidente Trump afirma que não está mais buscando fazer um acordo com o Irã para acabar com a guerra, mas Teerã diz que \"não permanecerá na mesma posição\".",
+      "title": "Trump autoriza Síria a receber assistência militar dos EUA",
+      "summary": "Medida reforça a normalização das relações militares entre Washington e Damasco; governo americano vem tomando medidas para desmantelar as restrições contra o país",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-      "published_on": "02/12/2026 18:33 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/02/bd27f94e-02f7-45e3-ac57-27346fd1ef84/thumbnail/1200x630/0f96f2179e190a94e057c9ca9012c5f9/growlers.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-autoriza-siria-a-receber-assistencia-militar-dos-eua/",
+      "published_on": "02/12/2026 21:08 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Donald-Trump-e1790874404957.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A revisão do asilo de Shabana Mahmood irá incorporar ‘caos e miséria’, alerta instituição de caridade para refugiados",
+      "summary": "O Conselho de Refugiados diz que o novo sistema deixará os requerentes enfrentando repetidas verificações de status e custará ao contribuinte quase £ 1 bilhão na próxima década. Os mais recentes planos de asilo de Shabana Mahmood irão incorporar “caos e miséria” no sistema e poderão custar ao contribuinte quase £ 1 bilhão em 10 anos, disse a maior instituiçã",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
+      "published_on": "02/12/2026 20:01 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/2f731a6a3ceaa6b201803dbad3cc334b79488410/242_0_2312_1849/master/2312.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=60497410a53a9231519c2c0af76788dc",
+      "selection": "automatic"
+    },
+    {
       "title": "Com Trump ameaçando impor mais tarifas, o Canadá tenta salvar uma fábrica de automóveis",
       "summary": "O Canadá, a província de Ontário e um sindicato estão em negociações com a montadora Stellantis para reverter a venda da fábrica e retomar a produção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -70,42 +83,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Preditor de ataque cardíaco AI aprovado para uso no NHS",
-      "summary": "A British Heart Foundation espera que a tecnologia salve milhares de vidas todos os anos.",
+      "title": "Hospitais, escolas e usinas de energia serão proibidos de pagar resgates a hackers",
+      "summary": "Organizações e empresas financiadas publicamente por trás de infra-estruturas nacionais poderão ser multadas se pagarem a hackers.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Segurança cibernética",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/12/2026 12:51 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d012/live/dcc12480-ee6c-11f1-99b6-a35a62fa4264.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/12/2026 20:52 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Líbano extradita general sírio para França por causa de ataques químicos em 2013",
-      "summary": "O Líbano extraditou Bassam al-Hassan por alegada cumplicidade nos ataques com gás sarin que mataram 1.400 pessoas em agosto de 2013.",
+      "title": "Polícia Militar do Rio recebe nova tecnologia de drones",
+      "summary": "Equipamento doado pelo Ministério da Justiça custa R$ 3,6 milhões e neutraliza aeronaves não autorizadas com precisão",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
-      "published_on": "02/12/2026 17:24 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2018/04/42803dc584554322ab2fbae6be6da311_18.jpeg?resize=1200%2C675",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Exército da Etiópia se aproxima da fronteira com a Eritreia em um clima pré-bélico",
-      "summary": "Adis Abeba acusa seu país vizinho de lutar ao lado dos rebeldes de Tigré, e Assunção reforça sua presença militar na região.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-02/el-ejercito-de-etiopia-se-acerca-a-la-frontera-con-eritrea-en-un-clima-prebelico.html",
-      "published_on": "02/12/2026 09:26 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/E64DVFHSFFGMPBSX5ARTKURUUA.jpg?auth=a794dc955a96722cb661b36b52afc6866923712d042a4d2c3ae16727aaeb6eb6",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-militar-do-rio-recebe-nova-tecnologia-de-drones/",
+      "published_on": "02/12/2026 18:45 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/3102_FF925BA056A97D1F-1.jpg?w=200",
       "selection": "automatic"
     }
   ]
