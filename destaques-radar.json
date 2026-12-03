@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T20:43:07.809619Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T20:48:23.328484Z",
+  "status": "checado",
   "items": [
     {
       "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 16:08 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump assina projeto de lei de permissão de energia de Baaja, apesar das preocupações ambientais",
+      "summary": "A lei aceleraria os projetos de datacenter e fracking dos EUA, minando a soberania tribal, os críticos dizem que Donald Trump sancionou um projeto de lei abrangente que reescreve as regras de licenciamento federais, com o objetivo de acelerar o processo de construção de infraestrutura federal e projetos de energia nos Estados Unidos, mas que os críticos estã",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
+      "published_on": "03/12/2026 16:33 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/fcb57584f831f661b053972f69372368846f94b7/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b8eecf2e23cf7815130924cd37346b7",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 14:02 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Do Paquistão aos Emirados Árabes Unidos: Qual é a rede de ‘bancos paralelos’ do Irã que os EUA têm como alvo?",
-      "summary": "Os EUA restringem as sucursais do UBL do Paquistão nos Emirados Árabes Unidos, alegando facilitação de 775 milhões de dólares em transações ligadas ao sistema bancário paralelo do Irão.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
-      "published_on": "03/12/2026 12:14 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9CD8NQ__v1__HighRes__PakistanUsBankingSanctions-1796298651.jpg?resize=1920%2C1440",
       "selection": "automatic"
     }
   ]
