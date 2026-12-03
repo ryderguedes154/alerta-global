@@ -1,8 +1,8 @@
 {
   "edition": "02/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T03:39:09.703706Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T03:44:16.455558Z",
+  "status": "checado",
   "items": [
     {
       "title": "Embaixada alemã em Kiev danificada e 25 mortos em ataques russos em toda a Ucrânia, dizem autoridades",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Polícia Militar do Rio recebe nova tecnologia de drones",
-      "summary": "Equipamento doado pelo Ministério da Justiça custa R$ 3,6 milhões e neutraliza aeronaves não autorizadas com precisão",
+      "title": "China reprime a enxurrada de microdramas de IA \"vulgares\" e \"homogêneos\"",
+      "summary": "O órgão regulador introduz medidas para melhorar a qualidade, à medida que a inteligência artificial observa centenas de milhares de microdramas lançados em menos de um ano. Os dias dos \"CEOs dominadores\", das \"reviravoltas dos azarões\", dos viajantes no tempo e dos heróis reencarnados podem estar contados nas plataformas de microdramas da China, depois que ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-militar-do-rio-recebe-nova-tecnologia-de-drones/",
-      "published_on": "02/12/2026 18:45 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/3102_FF925BA056A97D1F-1.jpg?w=200",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "published_on": "02/12/2026 23:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b685e9f756592b3e8d1c47752dc08668",
       "selection": "automatic"
     }
   ]
