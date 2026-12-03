@@ -1,8 +1,8 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-03T12:13:25.910756Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-03T12:19:22.121902Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
@@ -41,6 +41,19 @@
       "url": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
       "published_on": "03/12/2026 00:14 (Boa Vista)",
       "image": "https://e3.365dm.com/26/10/1920x1080/skynews-nidal-hasan-donald-trump_7369383.jpg?20261009002435",
+      "selection": "automatic"
+    },
+    {
+      "title": "Terremoto atinge Turquia",
+      "summary": "Um terremoto de magnitude 5,4 atingiu a Turquia nesta quinta-feira (3), informou o Centro Alemão de Pesquisa em Geociências (GFZ). Segundo a agência francesa de sismologia \"EMSC\", o tremor teve 12 km de profundidade e foi sentido próximo da capital da Turquia, Ancara, estendendo-se por um raio de 200 km. *Esta reportagem está em atualização",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/03/terremoto-atinge-turquia.ghtml",
+      "published_on": "03/12/2026 08:11 (Boa Vista)",
+      "image": "https://g1.globo.com/mundo/noticia/2026/12/03/None",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/ceo-da-nvidia-reconhece-ameaca-da-china-a-seguranca-dos-eua-em-nova-fala/",
       "published_on": "03/12/2026 07:28 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Colagem-Editorial_-IA-Mercados-e-Poder.png?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zona de exclusão aérea: a maior coruja da Europa obriga a Noruega a interromper a construção de um novo data center",
-      "summary": "O projeto havia sido aprovado anteriormente sem verificar qual seria o impacto sobre a vida selvagem local.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/no-fly-zone-europes-largest-owl-forces-norway-to-pause-new-data-centre",
-      "published_on": "03/12/2026 02:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/58/80/696x392_cmsv2_c32bbcea-3dc4-5e8e-b30e-83d6b3912e6c-10015880.jpg",
       "selection": "automatic"
     }
   ]
