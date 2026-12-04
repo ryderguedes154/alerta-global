@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T12:29:18.642142Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T12:34:37.872092Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Mapeando 150 ataques de navios no Estreito de Ormuz e além em meio à guerra Irã-EUA",
-      "summary": "Os incidentes marítimos foram confirmados dentro e ao redor do Estreito de Ormuz, interrompendo o fluxo de petróleo.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "published_on": "04/12/2026 01:22 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12635955851-1796367193.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
       "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 20:56 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ucrânia: Conferência de Paris para aumentar pressão sobre a “frota sombra” da Rússia",
+      "summary": "Os aliados ocidentais reúnem-se em Paris para apertar o cerco à economia de guerra da Rússia. A Comissão Europeia desembolsou quase 1,8 mil milhões de euros à Ucrânia. Siga DW.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-rdf",
+      "published_on": "04/12/2026 08:21 (Boa Vista)",
+      "image": "https://static.dw.com/image/80140337_6.jpg",
       "selection": "automatic"
     }
   ]
