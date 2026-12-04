@@ -1,9 +1,22 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T05:49:05.278402Z",
+  "checked_at": "2026-12-04T05:55:38.844726Z",
   "status": "checado",
   "items": [
+    {
+      "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
+      "summary": "TEERÃ, Irã (AP) — O Irã sediou uma cúpula de seus vizinhos da Eurásia na sexta-feira, na esperança de mostrar os limites das amplas sanções dos EUA. O comércio com os outros nove membros da Organização de Cooperação Econômica tem assumido uma importância cada vez maior, à medida que um bloqueio naval dos EUA sufoca o setor vital do petróleo iraniano...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "04/12/2026 01:08 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/f60a27aebb6e93439ca817a6065bba18b6c9020b/_large.jpeg",
+      "selection": "automatic"
+    },
     {
       "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
       "summary": "O volume de drones e mísseis sobrecarregou as defesas aéreas e causou derramamento de sangue em Kiev.",
@@ -83,29 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "China revela “soldado robô” que poderá atuar em combates; veja vídeo",
-      "summary": "País afirma que humanoide eventualmente pode ser usado em missões coordenadas ao lado de cães e lobos robóticos; competição global pela tecnologia militar se intensifica",
+      "title": "“Deveria ter sido mais cuidadoso”: pressionado por senadores americanos, Jensen Huang admite que chips Nvidia foram traficados para a China",
+      "summary": "Ouvido pela comissão bancária do Senado enquanto o escândalo de adultério e espionagem que abala a empresa está prestes a se tornar uma questão de segurança estatal e nacional, o CEO admitiu a existência de contrabando, mas negou ter sido informado de qualquer risco.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/china-revela-soldado-robo-que-podera-atuar-em-combates-veja-video/",
-      "published_on": "03/12/2026 20:19 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMAT18Q-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os habitantes de Gaza enfrentam um inverno rigoroso enquanto as tendas inundam e o plano de paz de Trump é paralisado",
-      "summary": "Enquanto o plano de paz do Presidente Trump para Gaza definha, mais de 1 milhão de palestinos permanecem presos em condições terríveis enquanto os acampamentos de tendas inundam.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
-      "published_on": "03/12/2026 10:31 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/f93bf342-753a-4b3f-b6c8-c4f4b0ed90dd/thumbnail/1200x630/a51f3c795e1277e8d2944cf1567e2a82/gaza-tents-2307353825.jpg",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+      "published_on": "04/12/2026 00:28 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/4476/2984/1440/960/60/0/99a1225_ftp-1-o2p5u6c2qqok-afp-d9e837e.jpg",
       "selection": "automatic"
     }
   ]
