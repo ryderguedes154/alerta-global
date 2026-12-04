@@ -1,7 +1,7 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T05:55:38.844726Z",
+  "checked_at": "2026-12-04T06:01:12.231238Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Terremoto de 5,4 atinge a Turquia",
+      "summary": "Um terremoto de magnitude 5,4 atingiu a parte central da Turquia nesta quinta-feira (3), informou o Centro Alemão de Pesquisa em Geociências (GFZ). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A agência francesa de sismologia EMSC, que também registrou o tremor, informou preliminarmente que o abalo ocorreu próximo à cidade de İskilip, teve 12",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/03/terremoto-atinge-turquia.ghtml",
+      "published_on": "03/12/2026 08:11 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/gKL3FkW8qXtcs7BT8lRAcLnno0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/p/7B84PBSdAhqOeJUm5wPg/captura-de-tela-2026-12-03-110226.png",
+      "selection": "automatic"
+    },
+    {
       "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
       "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 19:02 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "“Deveria ter sido mais cuidadoso”: pressionado por senadores americanos, Jensen Huang admite que chips Nvidia foram traficados para a China",
-      "summary": "Ouvido pela comissão bancária do Senado enquanto o escândalo de adultério e espionagem que abala a empresa está prestes a se tornar uma questão de segurança estatal e nacional, o CEO admitiu a existência de contrabando, mas negou ter sido informado de qualquer risco.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-      "published_on": "04/12/2026 00:28 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/03/0/0/4476/2984/1440/960/60/0/99a1225_ftp-1-o2p5u6c2qqok-afp-d9e837e.jpg",
       "selection": "automatic"
     }
   ]
