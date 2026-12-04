@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T07:41:06.298151Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T07:46:14.897282Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 18:21 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O diplomata dos Emirados Árabes Unidos, acusado de negar crimes de guerra, será o próximo chefe da ONU?",
+      "summary": "Uma diplomata dos Emirados Árabes Unidos, que negou os relatórios da ONU sobre os vínculos dos EAU com crimes de guerra no Sudão, está na disputa para se tornar a próxima Secretária-Geral da ONU. Se ela conseguir o cargo, Lana Nusseibeh trabalhará para os Emirados Árabes Unidos ou para o mundo?",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-all-1573-rdf",
+      "published_on": "04/12/2026 03:40 (Boa Vista)",
+      "image": "https://static.dw.com/image/80133328_6.jpg",
       "selection": "automatic"
     },
     {
@@ -57,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A Rússia mata civis ucranianos em ataques a um shopping center e a um teatro de ópera",
-      "summary": "Os combates entre a Rússia e a Ucrânia se agravaram nas duas semanas desde que o presidente Trump se reuniu com o presidente russo, Vladimir Putin, e o chamou de amigo. A Rússia matou dezenas de civis ucranianos nos últimos dias. Imtiaz Tyab informa.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/russia-kills-ukrainian-civilians-shopping-mall-opera-attacks/",
-      "published_on": "03/12/2026 20:26 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/9f13ba2b-a78b-4eb6-b9de-f075cadf1624/thumbnail/1200x630/3431c9a01396c6479cadf386475effd7/cbsn-fusion-russia-kills-ukrainian-civilians-shopping-mall-opera-attacks-thumbnail.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
       "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -79,7 +79,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "published_on": "04/12/2026 03:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     },
     {
