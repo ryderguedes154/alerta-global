@@ -1,7 +1,7 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T12:13:53.085911Z",
+  "checked_at": "2026-12-04T12:19:00.207894Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos em ataque hacker",
+      "summary": "Gastos com cibersegurança devem subir 49% até 2029 A rede australiana de supermercados Woolworths informou nesta sexta-feira (4) que criminosos virtuais tiveram acesso não autorizado a uma base de dados com cerca de 14 milhões de registros de clientes e associados. A empresa afirmou que ainda está investigando quantas pessoas foram efetivamente afetadas. Seg",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml",
+      "published_on": "04/12/2026 08:17 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/6Fzf0I2-uZFWNi1qWFzeqr9foGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/ONP9buQVqQnBgAeXj2xw/afp-20160825-fl557-v1-mockup-australiaretailearningswoolworths.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Como 2026 se tornou um dos anos com o clima mais extraordinário já registrado",
       "summary": "De tempestades severas, secas, incêndios florestais e ondas de calor extremas no verão, 2026 registrou algumas condições climáticas notáveis, como explica Simon King.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 20:56 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os habitantes de Gaza enfrentam um inverno rigoroso enquanto as tendas inundam e o plano de paz de Trump é paralisado",
-      "summary": "Enquanto o plano de paz do Presidente Trump para Gaza definha, mais de 1 milhão de palestinos permanecem presos em condições terríveis enquanto os acampamentos de tendas inundam.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
-      "published_on": "04/12/2026 07:50 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/f93bf342-753a-4b3f-b6c8-c4f4b0ed90dd/thumbnail/1200x630/a51f3c795e1277e8d2944cf1567e2a82/gaza-tents-2307353825.jpg",
       "selection": "automatic"
     }
   ]
