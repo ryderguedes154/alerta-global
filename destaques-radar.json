@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T11:16:33.928134Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T11:21:46.701679Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "04/12/2026 01:08 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/f60a27aebb6e93439ca817a6065bba18b6c9020b/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques à navegação no Mar Negro ameaçam o abastecimento global de alimentos",
+      "summary": "A Rússia e a Ucrânia tiveram boas colheitas este ano, mas os alimentos de que o mundo precisa não conseguem sair, já que os navios comerciais se mantêm afastados do Mar Negro, agora a via navegável mais perigosa do mundo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "published_on": "04/12/2026 07:19 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
       "published_on": "04/12/2026 06:00 (Boa Vista)",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O diplomata dos Emirados Árabes Unidos, acusado de negar crimes de guerra, será o próximo chefe da ONU?",
-      "summary": "Uma diplomata dos Emirados Árabes Unidos, que negou os relatórios da ONU sobre os vínculos dos EAU com crimes de guerra no Sudão, está na disputa para se tornar a próxima Secretária-Geral da ONU. Se ela conseguir o cargo, Lana Nusseibeh trabalhará para os Emirados Árabes Unidos ou para o mundo?",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-all-1573-rdf",
-      "published_on": "04/12/2026 03:40 (Boa Vista)",
-      "image": "https://static.dw.com/image/80133328_6.jpg",
       "selection": "automatic"
     },
     {
