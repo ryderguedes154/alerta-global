@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T19:17:15.158494Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T19:22:24.639463Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã intensifica as exigências para pôr fim à guerra e reabrir o Estreito de Ormuz",
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Sites de pensão do governo e de pensão alimentícia voltam a ficar online após ciberataque",
+      "summary": "Milhões de pessoas foram afetadas pela interrupção dos serviços online, e as autoridades estão restaurando os sistemas lentamente.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "04/12/2026 15:15 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
       "summary": "O presidente dos Estados Unidos chamou os chips de \"a arma mais poderosa do mundo\" e disse que Huang deve ser protegido.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "published_on": "04/12/2026 08:41 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Pecuária terá cenários distintos em 2027, com clima e sanidade no radar",
-      "summary": "Oferta restrita deve sustentar preços do boi gordo, enquanto produção de frango, tilápia e ovos deve crescer; El Niño e custos estão entre os principais pontos de atenção",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/agro/pecuaria-tera-cenarios-distintos-em-2027-com-clima-e-sanidade-no-radar/",
-      "published_on": "04/12/2026 14:25 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/ChatGPT-Image-31-de-mar.-de-2026-11_37_49-e1787919528890.png?w=200",
       "selection": "automatic"
     }
   ]
