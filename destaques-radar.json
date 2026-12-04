@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T16:17:21.812260Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T16:22:35.772515Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
-      "summary": "O volume de drones e mísseis sobrecarregou as defesas aéreas e causou derramamento de sangue em Kiev.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 18:21 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Eles deixaram o Iraque em busca de uma vida melhor. Eles morreram nas linhas de frente da guerra da Rússia",
       "summary": "Atraídos pela promessa de salários altos ou enganados por recrutadores, iraquianos que buscam uma vida melhor no exterior acabam lutando e morrendo nas linhas de frente da guerra da Rússia contra a Ucrânia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
       "published_on": "04/12/2026 06:00 (Boa Vista)",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Incêndio em centro secreto de armas nucleares da Rússia deixa cinco mortos; Ucrânia fez ataques na região",
+      "summary": "Esta foto, fornecida pela Corporação Estatal de Energia Atômica Rosatom, mostra equipamentos de pesquisa do Centro Nuclear Federal Russo - Instituto de Pesquisa Científica de Física Experimental de Toda a Rússia (RFNC-VNIIEF), em Sarov, região de Nizhny Novgorod, Rússia, em 23 de janeiro de 2009 Rosatom State Atomic Energy Corp Cinco funcionários de um centr",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/incidente-em-centro-de-pesquisa-de-armas-nucleares-na-russia-deixa-mortos.ghtml",
+      "published_on": "04/12/2026 05:43 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/XgzXC2-Ba8tic33OuGQGyj02oiM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/Q/Cl5Qw7Rdmgbc3BvBcwNA/ap26338365260177.jpg",
       "selection": "automatic"
     },
     {
