@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T11:00:26.144570Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T11:05:45.291054Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "04/12/2026 01:08 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/f60a27aebb6e93439ca817a6065bba18b6c9020b/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Enquanto a França lembra as vítimas de Trappes, os ataques de extrema direita aumentam em toda a Europa",
+      "summary": "A França realizou na sexta-feira uma cerimónia para homenagear as vítimas de um ataque racista ocorrido no subúrbio parisiense de Trappes no início deste ano, no qual o agressor disse ter como alvo indivíduos que pareciam ser muçulmanos, africanos ou norte-africanos. Isto ocorre no meio de um aumento nos ataques terroristas de extrema direita em França e em ",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261204-as-france-remembers-trappes-victims-far-right-attacks-on-the-rise-across-europe",
+      "published_on": "04/12/2026 06:51 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/fb861d22-efce-11f1-8bb6-7347ce762d59/w:1024/p:16x9/EN-20261204-104352-104950-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
       "published_on": "04/12/2026 01:22 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12635955851-1796367193.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
-      "summary": "O volume de drones e mísseis sobrecarregou as defesas aéreas e causou derramamento de sangue em Kiev.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 18:21 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
       "selection": "automatic"
     },
     {
