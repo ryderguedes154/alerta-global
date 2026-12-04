@@ -1,22 +1,9 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T05:00:43.936765Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T05:06:01.697241Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "A Rússia acusa a Europa, sem provas, de planejar uma \"guerra nuclear\" e de querer tomar Kaliningrado",
-      "summary": "A propaganda russa publica de forma sincronizada uma suposta conversa entre Macron e Burnham",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
-      "published_on": "03/12/2026 14:28 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/KE35OXHQNVNDTD4RPEXX5GZPUA.jpg?auth=97a44dcb97d93bd409f50f1de8022554a78dfd7a7b2e93f95d02bb2f5c82ee10",
-      "selection": "automatic"
-    },
     {
       "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
       "summary": "O volume de drones e mísseis sobrecarregou as defesas aéreas e causou derramamento de sangue em Kiev.",
@@ -44,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A Rússia mata civis ucranianos em ataques a um shopping center e a um teatro de ópera",
+      "summary": "Os combates entre a Rússia e a Ucrânia se agravaram nas duas semanas desde que o presidente Trump se reuniu com o presidente russo, Vladimir Putin, e o chamou de amigo. A Rússia matou dezenas de civis ucranianos nos últimos dias. Imtiaz Tyab informa.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/russia-kills-ukrainian-civilians-shopping-mall-opera-attacks/",
+      "published_on": "03/12/2026 20:26 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/9f13ba2b-a78b-4eb6-b9de-f075cadf1624/thumbnail/1200x630/3431c9a01396c6479cadf386475effd7/cbsn-fusion-russia-kills-ukrainian-civilians-shopping-mall-opera-attacks-thumbnail.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Como 2026 se tornou um dos anos com o clima mais extraordinário já registrado",
       "summary": "De tempestades severas, secas, incêndios florestais e ondas de calor extremas no verão, 2026 registrou algumas condições climáticas notáveis, como explica Simon King.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +54,6 @@
       "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 20:56 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
-      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "03/12/2026 19:02 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     },
     {
@@ -83,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
+      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "03/12/2026 19:02 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "China revela “soldado robô” que poderá atuar em combates; veja vídeo",
       "summary": "País afirma que humanoide eventualmente pode ser usado em missões coordenadas ao lado de cães e lobos robóticos; competição global pela tecnologia militar se intensifica",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +93,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/china-revela-soldado-robo-que-podera-atuar-em-combates-veja-video/",
       "published_on": "03/12/2026 20:19 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMAT18Q-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Hong Kong, terceira capital mundial do vinho ao lado de Londres e Nova Iorque",
-      "summary": "Entre jovens entusiastas ávidos pela descoberta, colecionadores ricos e profissionais de todo o mundo, a ex-colónia britânica estabeleceu-se como uma encruzilhada essencial no mercado global de vinhos, tanto para grandes colheitas como para garrafas mais acessíveis.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/m-styles/article/2026/12/03/hongkong-troisieme-capitale-mondiale-du-vin-aux-cotes-de-londres-et-de-new-york_6817903_4497319.html",
-      "published_on": "03/12/2026 12:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/30/0/0/6967/4645/1440/960/60/0/92ce312_upload-1-eud4ow8mkp3k-sipa-sipahub60240339-000001.jpg",
       "selection": "automatic"
     }
   ]
