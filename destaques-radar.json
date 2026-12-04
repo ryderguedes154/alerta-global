@@ -1,7 +1,7 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T04:02:51.381622Z",
+  "checked_at": "2026-12-04T04:08:27.944447Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "A Rússia mata civis ucranianos em ataques a um shopping center e a um teatro de ópera",
-      "summary": "Os combates entre a Rússia e a Ucrânia se agravaram nas duas semanas desde que o presidente Trump se reuniu com o presidente russo, Vladimir Putin, e o chamou de amigo. A Rússia matou dezenas de civis ucranianos nos últimos dias. Imtiaz Tyab informa.",
+      "title": "Guerra na Ucrânia: aliados buscam formar um bloco com Kiev para sufocar as rotas marítimas russas",
+      "summary": "Por iniciativa do Reino Unido e da França, uma conferência internacional sobre a \"frota fantasma\" russa deve ocorrer em Paris na sexta-feira, 4 de dezembro. A Ucrânia e seus apoiadores buscam fortalecer sua coordenação contra os navios sancionados, especialmente no que diz respeito às informações de inteligência.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/russia-kills-ukrainian-civilians-shopping-mall-opera-attacks/",
-      "published_on": "03/12/2026 20:26 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/9f13ba2b-a78b-4eb6-b9de-f075cadf1624/thumbnail/1200x630/3431c9a01396c6479cadf386475effd7/cbsn-fusion-russia-kills-ukrainian-civilians-shopping-mall-opera-attacks-thumbnail.jpg",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+      "published_on": "04/12/2026 00:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/01/23/1/0/2048/1365/1440/960/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra na Ucrânia: os drones com lâminas \"Espada Voadora\" que viralizaram são fakes gerados por IA",
+      "summary": "Vídeos virais que alegam mostrar a Ucrânia testando uma nova geração de drones de combate equipados com lâminas, apelidados de \"Espada Voadora\", acumularam milhões de visualizações online. Mas as imagens foram geradas por IA e são provenientes de um canal polonês do YouTube especializado em tecnologia militar fictícia. Embora uma empresa já tenha testado ant",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
+      "published_on": "02/12/2026 17:53 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/4887e93e-ee99-11f1-b9c2-bb901a9e300d/w:1024/p:16x9/capture-51817ee3.jpg",
       "selection": "automatic"
     },
     {
@@ -80,19 +93,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/03/terremoto-atinge-turquia.ghtml",
       "published_on": "03/12/2026 08:11 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/gKL3FkW8qXtcs7BT8lRAcLnno0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/p/7B84PBSdAhqOeJUm5wPg/captura-de-tela-2026-12-03-110226.png",
-      "selection": "automatic"
-    },
-    {
-      "title": "China revela “soldado robô” que poderá atuar em combates; veja vídeo",
-      "summary": "País afirma que humanoide eventualmente pode ser usado em missões coordenadas ao lado de cães e lobos robóticos; competição global pela tecnologia militar se intensifica",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/china-revela-soldado-robo-que-podera-atuar-em-combates-veja-video/",
-      "published_on": "03/12/2026 20:19 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMAT18Q-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
