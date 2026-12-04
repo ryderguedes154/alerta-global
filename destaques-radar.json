@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T23:31:54.781175Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T23:37:03.784829Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -26,7 +26,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-      "published_on": "04/12/2026 19:25 (Boa Vista)",
+      "published_on": "04/12/2026 19:35 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
       "selection": "automatic"
     },
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "China supera os EUA em gastos com equipamentos militares, diz relatório",
-      "summary": "Os gastos anuais da China com equipamento militar ultrapassaram os dos EUA, afirma um novo relatório de uma consultoria de defesa com sede em Washington, D.C.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
-      "published_on": "04/12/2026 13:35 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Ataques a sistemas de inteligência artificial sobem 800% em 2026",
       "summary": "Estudo da AWS revela que tentativas de exploração saltaram de 680 mil para 6,2 milhões de registros entre o primeiro e o terceiro trimestre deste ano",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026/",
       "published_on": "04/12/2026 15:48 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/10/programacao.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "China supera os EUA em gastos com equipamentos militares, diz relatório",
+      "summary": "Os gastos anuais da China com equipamento militar ultrapassaram os dos EUA, afirma um novo relatório de uma consultoria de defesa com sede em Washington, D.C.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
+      "published_on": "04/12/2026 13:35 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
       "selection": "automatic"
     },
     {
