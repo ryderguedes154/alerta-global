@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T05:43:22.100138Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T05:49:05.278402Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia ataca shopping center enquanto onda de ataques mortais causa caos em Kiev",
@@ -15,6 +15,19 @@
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "published_on": "03/12/2026 18:21 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Mapeando 150 ataques de navios no Estreito de Ormuz e além em meio à guerra Irã-EUA",
+      "summary": "Os incidentes marítimos foram confirmados dentro e ao redor do Estreito de Ormuz, interrompendo o fluxo de petróleo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "published_on": "04/12/2026 01:22 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     },
     {
@@ -83,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A agência meteorológica da ONU prevê que o El Niño dure até março, à medida que seus efeitos provocam secas e inundações",
-      "summary": "GENEBRA (AP) — Na quinta-feira, a agência meteorológica das Nações Unidas previu que os efeitos do El Niño mais forte já registrado, que intensificou alguns efeitos do aquecimento global, estão se aproximando de um pico, mas devem durar até bem no ano que vem. A Organização Meteorológica Mundial prevê que as condições climáticas […]",
+      "title": "Os habitantes de Gaza enfrentam um inverno rigoroso enquanto as tendas inundam e o plano de paz de Trump é paralisado",
+      "summary": "Enquanto o plano de paz do Presidente Trump para Gaza definha, mais de 1 milhão de palestinos permanecem presos em condições terríveis enquanto os acampamentos de tendas inundam.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
       "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/elnino-weather-un-wmo-forecast-climate-pacific-61710070bc0a95cc7d2c08d31334972f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "03/12/2026 04:23 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/319a32be0d3be59fa1548b647e5d14796b21e104/_large.jpeg",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+      "published_on": "03/12/2026 10:31 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/f93bf342-753a-4b3f-b6c8-c4f4b0ed90dd/thumbnail/1200x630/a51f3c795e1277e8d2944cf1567e2a82/gaza-tents-2307353825.jpg",
       "selection": "automatic"
     }
   ]
