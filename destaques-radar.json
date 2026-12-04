@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T14:36:17.661305Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T14:42:27.026180Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "04/12/2026 01:08 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/f60a27aebb6e93439ca817a6065bba18b6c9020b/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Irã intensifica as exigências para pôr fim à guerra e reabrir o Estreito de Ormuz",
+      "summary": "O Irã diz que não dará “nenhuma exceção” e “nenhum desconto” nas suas condições para a reabertura do Estreito de Ormuz, enquanto Trump diz que novos ataques israelenses “fariam sentido”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "published_on": "04/12/2026 10:22 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
       "selection": "automatic"
     },
     {
@@ -57,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Eles deixaram o Iraque em busca de uma vida melhor. Eles morreram nas linhas de frente da guerra da Rússia",
-      "summary": "Atraídos pela promessa de salários altos ou enganados por recrutadores, iraquianos que buscam uma vida melhor no exterior acabam lutando e morrendo nas linhas de frente da guerra da Rússia contra a Ucrânia.",
+      "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
+      "summary": "O presidente dos Estados Unidos chamou os chips de \"a arma mais poderosa do mundo\" e disse que Huang deve ser protegido.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "US",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-      "published_on": "04/12/2026 06:00 (Boa Vista)",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published_on": "04/12/2026 10:36 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml",
       "published_on": "04/12/2026 08:17 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/6Fzf0I2-uZFWNi1qWFzeqr9foGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/ONP9buQVqQnBgAeXj2xw/afp-20160825-fl557-v1-mockup-australiaretailearningswoolworths.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "BCE: Europa precisa dirigir recursos para concorrer com tecnologia chinesa",
-      "summary": "Artigo publicado pelo BCE defende abandonar a dependência das indústrias automobilística e siderúrgica para investir em inovação",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bce-europa-precisa-dirigir-recursos-para-concorrer-com-tecnologia-chinesa/",
-      "published_on": "04/12/2026 09:31 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/ChatGPT-Image-14-de-nov.-de-2025-22_02_59.png?w=200",
       "selection": "automatic"
     }
   ]
