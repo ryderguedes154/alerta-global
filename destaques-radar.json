@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T10:12:56.866077Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T10:18:57.761232Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Eles deixaram o Iraque em busca de uma vida melhor. Eles morreram nas linhas de frente da guerra da Rússia",
+      "summary": "Atraídos pela promessa de salários altos ou enganados por recrutadores, iraquianos que buscam uma vida melhor no exterior acabam lutando e morrendo nas linhas de frente da guerra da Rússia contra a Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "published_on": "04/12/2026 06:00 (Boa Vista)",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "O diplomata dos Emirados Árabes Unidos, acusado de negar crimes de guerra, será o próximo chefe da ONU?",
       "summary": "Uma diplomata dos Emirados Árabes Unidos, que negou os relatórios da ONU sobre os vínculos dos EAU com crimes de guerra no Sudão, está na disputa para se tornar a próxima Secretária-Geral da ONU. Se ela conseguir o cargo, Lana Nusseibeh trabalhará para os Emirados Árabes Unidos ou para o mundo?",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
       "published_on": "04/12/2026 01:22 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12635955851-1796367193.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra na Ucrânia: aliados buscam formar um bloco com Kiev para sufocar as rotas marítimas russas",
-      "summary": "Por iniciativa do Reino Unido e da França, uma conferência internacional sobre a \"frota fantasma\" russa deve ocorrer em Paris na sexta-feira, 4 de dezembro. A Ucrânia e seus apoiadores buscam fortalecer sua coordenação contra os navios sancionados, especialmente no que diz respeito às informações de inteligência.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
-      "published_on": "04/12/2026 00:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/01/23/1/0/2048/1365/1440/960/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg",
       "selection": "automatic"
     },
     {
