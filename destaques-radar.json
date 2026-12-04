@@ -1,7 +1,7 @@
 {
   "edition": "03/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T00:33:58.594079Z",
+  "checked_at": "2026-12-04T00:39:04.665509Z",
   "status": "checado",
   "items": [
     {
@@ -60,7 +60,7 @@
       "title": "China busca regular relações entre humanos e robôs",
       "summary": "As regras propostas visam impedir que as pessoas se apaixonem por robôs e coibir o “companheirismo emocional excessivo”.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Tecnologia",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "China revela “soldado robô” que poderá atuar em combates; veja vídeo",
-      "summary": "País afirma que humanoide eventualmente pode ser usado em missões coordenadas ao lado de cães e lobos robóticos; competição global pela tecnologia militar se intensifica",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/china-revela-soldado-robo-que-podera-atuar-em-combates-veja-video/",
-      "published_on": "03/12/2026 20:19 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMAT18Q-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "No Gana, um ataque cibernético paralisa o sistema financeiro do país",
       "summary": "Durante uma semana, as aplicações bancárias e os serviços de dinheiro móvel foram interrompidos no Gana. O Banco Central acabou reconhecendo um ataque cibernético, que atribui a “enxames de agentes de inteligência artificial”.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.lemonde.fr/afrique/article/2026/12/03/au-ghana-une-cyberattaque-paralyse-le-systeme-financier-du-pays_6817884_3212.html",
       "published_on": "03/12/2026 09:34 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/12/0/0/4288/2859/1440/960/60/0/da805fb_ftp-1-ub7te0aoaf4u-2026-11-12t154422z-1098410259-rc2bmoahk6pq-rtrmadp-3-ghana-economy-currency.JPG",
+      "selection": "automatic"
+    },
+    {
+      "title": "A agência meteorológica da ONU prevê que o El Niño dure até março, à medida que seus efeitos provocam secas e inundações",
+      "summary": "GENEBRA (AP) — Na quinta-feira, a agência meteorológica das Nações Unidas previu que os efeitos do El Niño mais forte já registrado, que intensificou alguns efeitos do aquecimento global, estão se aproximando de um pico, mas devem durar até bem no ano que vem. A Organização Meteorológica Mundial prevê que as condições climáticas […]",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/elnino-weather-un-wmo-forecast-climate-pacific-61710070bc0a95cc7d2c08d31334972f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "03/12/2026 04:23 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/319a32be0d3be59fa1548b647e5d14796b21e104/_large.jpeg",
       "selection": "automatic"
     }
   ]
