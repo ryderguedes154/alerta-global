@@ -1,9 +1,22 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T20:09:19.062600Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T20:14:27.309166Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "O Irã busca cooperação coletiva ao sediar a cúpula da OEC meses após o início da guerra",
+      "summary": "Altos funcionários de 10 países se reúnem em Teerã em meio a conflitos, sanções, inflação e um bloqueio naval por parte dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "published_on": "04/12/2026 16:05 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
     {
       "title": "Irã intensifica as exigências para pôr fim à guerra e reabrir o Estreito de Ormuz",
       "summary": "O Irã diz que não dará “nenhuma exceção” e “nenhum desconto” nas suas condições para a reabertura do Estreito de Ormuz, enquanto Trump diz que novos ataques israelenses “fariam sentido”.",
@@ -57,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Fórum de Doha de 2026 vai debater as crises mundiais enquanto a guerra no Irã remodela o Golfo e o Oriente Médio",
-      "summary": "Líderes mundiais, think tanks e formuladores de políticas de 126 países se reúnem no Fórum de Doha nos dias 5 e 6 de dezembro para discutir as guerras e crises que assolam o mundo, a diplomacia, a segurança energética, o comércio global, a ajuda humanitária e a inteligência artificial.",
+      "title": "Ataques a sistemas de inteligência artificial sobem 800% em 2026",
+      "summary": "Estudo da AWS revela que tentativas de exploração saltaram de 680 mil para 6,2 milhões de registros entre o primeiro e o terceiro trimestre deste ano",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-      "published_on": "04/12/2026 08:55 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/01/76/09/696x392_cmsv2_e7abca88-4076-53fd-b023-ba25e32ea36e-10017609.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026/",
+      "published_on": "04/12/2026 15:48 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/10/programacao.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "published_on": "04/12/2026 14:24 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Jensen Huang afirma que chips de IA foram contrabandeados para a China em tensa audiência no Senado",
-      "summary": "O chefe da Nvidia enfrenta um intenso interrogatório dos legisladores dos Estados Unidos sobre o contrabando de chips de IA, seu caso extraconjugal com uma suposta espiã chinesa e preocupações com a segurança nacional.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "04/12/2026 08:41 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     }
   ]
