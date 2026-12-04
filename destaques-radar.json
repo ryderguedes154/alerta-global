@@ -1,9 +1,22 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-04T17:31:53.239924Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-04T17:37:08.697095Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "China supera os EUA em gastos com equipamentos militares, diz relatório",
+      "summary": "Os gastos anuais da China com equipamento militar ultrapassaram os dos EUA, afirma um novo relatório de uma consultoria de defesa com sede em Washington, D.C.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
+      "published_on": "04/12/2026 13:35 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Irã intensifica as exigências para pôr fim à guerra e reabrir o Estreito de Ormuz",
       "summary": "O Irã diz que não dará “nenhuma exceção” e “nenhum desconto” nas suas condições para a reabertura do Estreito de Ormuz, enquanto Trump diz que novos ataques israelenses “fariam sentido”.",
@@ -28,19 +41,6 @@
       "url": "https://www.cbsnews.com/video/russia-slams-ukraine-with-fiery-drone-attacks/",
       "published_on": "04/12/2026 12:08 (Boa Vista)",
       "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/d7e9de0e-6db4-430e-907a-7d8349267692/thumbnail/1200x630/38e63a7094b5c36c5775d316d414beec/cbsn-fusion-russia-slams-ukraine-with-fiery-drone-attacks-thumbnail.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "China supera os EUA em gastos com equipamentos militares, diz relatório",
-      "summary": "Os gastos anuais da China com equipamento militar ultrapassaram os dos EUA, afirma um novo relatório de uma consultoria de defesa com sede em Washington, D.C.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
-      "published_on": "04/12/2026 11:57 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
       "selection": "automatic"
     },
     {
