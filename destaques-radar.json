@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T02:48:34.609874Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T02:53:59.613117Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "published_on": "04/12/2026 18:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump defende veementemente a guerra com o Irã, mesmo após a derrota nas eleições de meio de mandato",
+      "summary": "O presidente reforça a decisão de entrar em guerra, apesar da ira dos eleitores, que custou aos republicanos e impulsionou a onda azul. Donald Trump defendeu vigorosamente a guerra com o Irã durante seu discurso no Fórum Nacional de Defesa Reagan na sexta-feira, mesmo com a derrota de seu partido nas eleições de meio de mandato revelando a profunda frustraçã",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "published_on": "04/12/2026 22:37 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/af9a59095f96f667db87fb8fffa82819772b97ee/1311_0_6529_5224/master/6529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5626e6b823daed7c0d542a3259e3eff",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
       "published_on": "04/12/2026 16:05 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "China supera os EUA em gastos com equipamentos militares, diz relatório",
-      "summary": "Os gastos anuais da China com equipamento militar ultrapassaram os dos EUA, afirma um novo relatório de uma consultoria de defesa com sede em Washington, D.C.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/china-military-spending-report/",
-      "published_on": "04/12/2026 13:35 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
       "selection": "automatic"
     },
     {
