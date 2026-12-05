@@ -2,9 +2,23 @@
   "name": "Radar Mundial — Seleção do ChatGPT",
   "type": "curadoria",
   "description": "Arquivo de matérias selecionadas e resumidas no Radar Mundial do ChatGPT. O ChatGPT é o curador; a origem jornalística de cada fato aparece no campo source. Não é um RSS oficial do ChatGPT nem validação independente da imprensa.",
-  "updated_at": "2026-12-05T02:43:27.056193Z",
+  "updated_at": "2026-12-05T07:55:14.366Z",
   "timezone": "America/Boa_Vista",
   "items": [
+    {
+      "title": "OMS confirma 937 novos casos de ebola no Congo em atualização de 4 de dezembro",
+      "summary": "Boletim da OMS de 4 de dezembro registra 12.550 casos confirmados e 6.209 mortes até 2 de dezembro, com 937 casos adicionais desde o boletim de 20 de novembro. A transmissão continua elevada e a emergência internacional permanece vigente.",
+      "impact_br": "Reforça a necessidade de vigilância sanitária e preparação para casos importados; não indica transmissão sustentada no Brasil.",
+      "category": "Saúde",
+      "region": "África",
+      "country": "CD",
+      "source": "Organização Mundial da Saúde",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "published_on": "2026-12-04",
+      "curation_source": "Radar Mundial — Seleção do ChatGPT",
+      "selection": "chatgpt_editorial",
+      "saved_at": "2026-12-05T07:55:14.366Z"
+    },
     {
       "title": "OMM prevê El Niño recorde até 2027, com risco prolongado de extremos climáticos",
       "summary": "A Organização Meteorológica Mundial prevê probabilidade próxima de 100% de continuidade do El Niño até março de 2027 e de 80% entre março e maio. O fenômeno pode agravar secas, enchentes e calor extremo.",
