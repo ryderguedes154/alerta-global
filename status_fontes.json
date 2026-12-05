@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T21:01:28.557435Z",
+  "updated_at": "2026-12-05T21:06:52.410888Z",
   "total": 500,
-  "total_sources": 18,
-  "translated_titles": 500,
-  "translated_summaries": 499,
-  "with_images": 478,
+  "total_sources": 19,
+  "translated_titles": 494,
+  "translated_summaries": 493,
+  "with_images": 424,
   "sources": [
     {
       "name": "Agência Brasil",
@@ -14,7 +14,7 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-04T18:16:00Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Al Jazeera",
@@ -24,37 +24,37 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:34:40Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Associated Press",
-      "count": 24,
+      "count": 15,
       "collected": 27,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:35:43Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "BBC News",
-      "count": 55,
+      "count": 48,
       "collected": 122,
       "working_feeds": 5,
       "failed_feeds": 0,
       "status": "online",
-      "latest_article_at": "2026-12-05T20:56:26Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "latest_article_at": "2026-12-05T21:02:42Z",
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "CBS News",
-      "count": 17,
+      "count": 15,
       "collected": 28,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T19:49:19Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "CNN Brasil",
@@ -64,27 +64,27 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:30:36Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "DW Brasil",
-      "count": 8,
+      "count": 7,
       "collected": 10,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T14:10:00Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Deutsche Welle",
-      "count": 25,
+      "count": 23,
       "collected": 44,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:01:00Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "El País",
@@ -94,37 +94,37 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T21:00:53Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Euronews",
-      "count": 37,
+      "count": 26,
       "collected": 61,
       "working_feeds": 2,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:40:07Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "France 24",
-      "count": 32,
-      "collected": 51,
+      "count": 31,
+      "collected": 50,
       "working_feeds": 2,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T19:40:17Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "G1 Mundo",
-      "count": 50,
+      "count": 43,
       "collected": 65,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:39:38Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Le Monde",
@@ -134,7 +134,7 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T19:24:06Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "NHK World",
@@ -144,57 +144,57 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": null,
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "NPR",
-      "count": 9,
+      "count": 4,
       "collected": 10,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T12:00:00Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Reuters",
-      "count": 0,
-      "collected": 0,
-      "working_feeds": 0,
-      "failed_feeds": 1,
-      "status": "indisponivel",
-      "latest_article_at": null,
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "count": 55,
+      "collected": 65,
+      "working_feeds": 1,
+      "failed_feeds": 0,
+      "status": "online",
+      "latest_article_at": "2026-12-05T19:58:12Z",
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "Sky News",
-      "count": 9,
+      "count": 7,
       "collected": 10,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T11:32:00Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "The Guardian",
-      "count": 33,
+      "count": 31,
       "collected": 41,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T19:55:22Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "The New York Times",
-      "count": 29,
+      "count": 23,
       "collected": 58,
       "working_feeds": 1,
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:38:32Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     },
     {
       "name": "USGS",
@@ -204,7 +204,7 @@
       "failed_feeds": 0,
       "status": "online",
       "latest_article_at": "2026-12-05T20:28:38.763000Z",
-      "checked_at": "2026-12-05T21:01:28.557435Z"
+      "checked_at": "2026-12-05T21:06:52.410888Z"
     }
   ]
 }
