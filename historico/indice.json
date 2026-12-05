@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "total": 14007,
+  "total": 14009,
   "months": [
     {
       "month": "2026-12",
       "path": "historico/2026-12.json",
-      "count": 4638,
-      "latest_at": "2026-12-05T13:00:13Z"
+      "count": 4640,
+      "latest_at": "2026-12-05T13:09:30Z"
     },
     {
       "month": "2026-11",
@@ -17,5 +17,5 @@
   ],
   "retention_days": 15,
   "retention_policy": "rolling_window",
-  "updated_at": "2026-12-05T13:09:17.159691Z"
+  "updated_at": "2026-12-05T13:14:51.340377Z"
 }
