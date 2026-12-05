@@ -1,8 +1,8 @@
 {
   "edition": "05/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T11:56:40.129377Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T12:01:51.963612Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -15,19 +15,6 @@
       "url": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
       "published_on": "05/12/2026 06:17 (Boa Vista)",
       "image": "https://s.france24.com/media/display/f8f15a16-f08e-11f1-badc-bb901a9e300d/w:1024/p:16x9/EN-20261205-080637-080827-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Líderes no Fórum de Doha expressam frustração com a continuação da guerra entre os EUA e o Irã e dos ataques em Gaza",
-      "summary": "DOHA, Catar (AP) — Líderes regionais e internacionais expressaram preocupação com a falta de uma estratégia de saída clara na guerra entre os Estados Unidos e o Irã e criticaram Israel por seus ataques contínuos em Gaza em uma conferência realizada no sábado na capital do Catar. O primeiro-ministro e ministro das Relações Exteriores do Catar...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "05/12/2026 06:30 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/015798b7a40f80a3f29340e4402d24461041a5e4/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -65,8 +52,21 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-      "published_on": "05/12/2026 07:30 (Boa Vista)",
+      "published_on": "05/12/2026 07:56 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Chefe do MI6 alerta para os \"riscos catastróficos\" da IA e do uso da guerra cognitiva pela Rússia",
+      "summary": "Blaise Metreweli afirma que o uso da IA na guerra está trazendo a linha de frente da guerra \"mais para perto de casa\". A chefe da agência de inteligência britânica MI6 alertou sobre os \"riscos potencialmente catastróficos\" da IA, incluindo um maior uso da guerra cognitiva pela Rússia. Blaise Metreweli disse que a guerra estava \"se expandindo para novas dimen",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "published_on": "05/12/2026 07:28 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b61d89fd8f5420b87d8ec1b58ab3626",
       "selection": "automatic"
     },
     {
@@ -83,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A transição para a energia limpa na Europa corre o risco de causar \"mais apagões\", mas há uma solução de € 2,5 bilhões",
-      "summary": "Os apagões na Europa podem se tornar mais comuns à medida que o continente continua a se desvencilhar dos combustíveis fósseis poluentes.",
+      "title": "Terremoto de magnitude 6.4 — Fiji region",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
-      "published_on": "05/12/2026 02:00 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/09/97/18/77/696x392_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
+      "region": "Fiji region",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+      "published_on": "04/12/2026 18:15 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     },
     {
