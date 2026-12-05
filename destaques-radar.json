@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T03:39:59.017484Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T03:45:19.112696Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O Irã busca cooperação coletiva ao sediar a cúpula da OEC meses após o início da guerra",
-      "summary": "Altos funcionários de 10 países se reúnem em Teerã em meio a conflitos, sanções, inflação e um bloqueio naval por parte dos EUA.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "published_on": "04/12/2026 16:05 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "O Irã corteja seus vizinhos enquanto busca alívio do bloqueio e das sanções dos EUA",
       "summary": "TEERÃ, Irã (AP) — O Irã sediou uma cúpula de seus vizinhos da Eurásia na sexta-feira, na esperança de mostrar os limites das amplas sanções dos EUA. O comércio com os outros nove membros da Organização de Cooperação Econômica tem assumido uma importância cada vez maior, à medida que um bloqueio naval dos EUA sufoca o setor vital do petróleo iraniano...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,6 +67,19 @@
       "url": "https://apnews.com/article/iran-war-us-trade-sanctions-borders-72c4a0233025b1b9a42630ab5baee5fa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "04/12/2026 01:08 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/f60a27aebb6e93439ca817a6065bba18b6c9020b/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump pressiona Fed por corte de juros após dados fracos do payroll",
+      "summary": "Presidente norte-americano cita dados fracos do mercado de trabalho e defende juros menores para impulsionar o crescimento econômico do país",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-cobra-que-fed-reduza-juros-apos-payroll-e-anuncia-investimento-maior-da-tsmc-nos-eua/",
+      "published_on": "04/12/2026 22:13 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2025binary_LYNXMPEL7J0P1-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
