@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T01:46:45.166686Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T01:51:52.112848Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -31,8 +31,8 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra do Irã ao vivo: Houthis do Iêmen atacam Riad pela terceira noite consecutiva",
-      "summary": "A coligação liderada pela Arábia Saudita afirma ter interceptado um míssil balístico disparado pelos rebeldes Houthi em direção à capital saudita, Riade.",
+      "title": "Guerra do Irã ao vivo: F-16 da Força Aérea dos EUA cai perto do Estreito de Ormuz",
+      "summary": "Um jato de guerra F-16 dos EUA cai perto do Estreito de Ormuz, com o piloto resgatado e a causa atualmente sob investigação.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -54,19 +54,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
       "published_on": "04/12/2026 16:05 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataques a sistemas de inteligência artificial sobem 800% em 2026",
-      "summary": "Estudo da AWS revela que tentativas de exploração saltaram de 680 mil para 6,2 milhões de registros entre o primeiro e o terceiro trimestre deste ano",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026/",
-      "published_on": "04/12/2026 15:48 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/10/programacao.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,6 +80,19 @@
       "url": "https://apnews.com/article/el-salvador-gangs-economy-bukele-20f2074e00e73b007333d24b2dc95fdd?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "04/12/2026 04:00 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/208eaad70a2043ce017f5f5cd9ad97e25bae5e52/_large.webp",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques a sistemas de inteligência artificial sobem 800% em 2026",
+      "summary": "Estudo da AWS revela que tentativas de exploração saltaram de 680 mil para 6,2 milhões de registros entre o primeiro e o terceiro trimestre deste ano",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026/",
+      "published_on": "04/12/2026 15:48 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/10/programacao.jpg?w=200",
       "selection": "automatic"
     },
     {
