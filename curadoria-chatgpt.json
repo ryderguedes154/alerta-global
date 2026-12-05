@@ -2,9 +2,23 @@
   "name": "Radar Mundial — Seleção do ChatGPT",
   "type": "curadoria",
   "description": "Arquivo de matérias selecionadas e resumidas no Radar Mundial do ChatGPT. O ChatGPT é o curador; a origem jornalística de cada fato aparece no campo source. Não é um RSS oficial do ChatGPT nem validação independente da imprensa.",
-  "updated_at": "2026-12-05T20:27:15.000Z",
+  "updated_at": "2026-12-05T21:23:50.000Z",
   "timezone": "America/Boa_Vista",
   "items": [
+    {
+      "title": "OpenAI e Anthropic confirmam descoberta de fragilidades em parte da criptografia usada na internet",
+      "summary": "Em comunicado conjunto publicado em 5 de dezembro, OpenAI e Anthropic afirmaram que pesquisadores das duas empresas identificaram, separadamente, fragilidades matemáticas em parte da criptografia que protege serviços da internet durante testes com modelos ainda não lançados. As empresas dizem que os problemas não afetam os padrões pós-quânticos do NIST e não representam ameaça imediata ao público. As descobertas foram comunicadas ao governo dos EUA; as empresas restringiram acesso aos resultados e anteciparam para o primeiro semestre de 2027 a migração de seus próprios sistemas para criptografia pós-quântica, com sistemas críticos antes disso.",
+      "impact_br": "O tema pode acelerar a atualização de bancos, governos, empresas e serviços digitais no Brasil para criptografia resistente a futuras capacidades de IA e computação quântica. Não há indicação de comprometimento imediato de dados brasileiros.",
+      "category": "Cibersegurança e tecnologia",
+      "region": "América do Norte / Global",
+      "country": "GLOBAL",
+      "source": "OpenAI e Anthropic (com confirmação jornalística da Reuters)",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "published_on": "2026-12-05",
+      "curation_source": "Radar Mundial — Seleção do ChatGPT",
+      "selection": "chatgpt_editorial",
+      "saved_at": "2026-12-05T21:23:50.000Z"
+    },
     {
       "title": "Cerca de 40 países ampliam ação coordenada contra frota paralela de petróleo da Rússia",
       "summary": "Em conferência realizada em Paris em 4 de dezembro, França, Reino Unido e parceiros de cerca de 40 países concordaram em intensificar a pressão sobre a chamada frota paralela usada para transportar petróleo russo e contornar sanções. O comunicado conjunto prevê ampliar sanções contra navios e operadores, coordenar inspeções e abordagens em conformidade com o direito internacional, monitorar seguros e estudar restrições a serviços que facilitam importações russas de derivados. As medidas foram acordadas como linhas de ação; não representam autorização geral para apreender petroleiros nem uma nova lista automática de sanções.",
