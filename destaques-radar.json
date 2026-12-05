@@ -1,8 +1,8 @@
 {
   "edition": "05/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T05:59:15.006255Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T06:04:20.569153Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -15,6 +15,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "published_on": "04/12/2026 18:15 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "A transição para a energia limpa na Europa corre o risco de causar \"mais apagões\", mas há uma solução de € 2,5 bilhões",
+      "summary": "Os apagões na Europa podem se tornar mais comuns à medida que o continente continua a se desvencilhar dos combustíveis fósseis poluentes.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
+      "published_on": "05/12/2026 02:00 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/09/97/18/77/696x392_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
       "published_on": "04/12/2026 15:29 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "É #FAKE que vídeo de tremor em apartamento na Turquia foi gravado durante terremoto em 2026; cena ocorreu no ano anterior",
-      "summary": "É #FAKE que vídeo de terremoto em apartamento na Turquia tenha sido registrado em 2026; cenas são de 2025 Reprodução Circula nas redes sociais um vídeo que mostra móveis e luminárias balançando no interior de um apartamento. A legenda alega se trata de um registro feito durante o terremoto de magnitude 5,4 que atingiu a Turquia nesta quinta-feira (3). É #FAK",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-que-video-de-tremor-em-apartamento-na-turquia-foi-gravado-durante-terremoto-em-2026-cena-ocorreu-no-ano-anterior.ghtml",
-      "published_on": "04/12/2026 16:57 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/0wrJj2ZewtS4fqjM3Wwx5XoAaik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/4/UsdnHjQFAjBLqAAKa9RA/terremoto-turquia-2025.jpg",
       "selection": "automatic"
     }
   ]
