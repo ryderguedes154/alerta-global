@@ -1,8 +1,8 @@
 {
   "edition": "05/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T10:02:55.983693Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T10:08:05.251880Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia ataca Kiev com mísseis balísticos, matando 2 pessoas e ferindo 17",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Irã intensifica as exigências para pôr fim à guerra e reabrir o Estreito de Ormuz",
+      "summary": "O Irã diz que não dará “nenhuma exceção” e “nenhum desconto” nas suas condições para a reabertura do Estreito de Ormuz, enquanto Trump diz que novos ataques israelenses “fariam sentido”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "published_on": "05/12/2026 06:04 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Notícias da Alemanha: Wadephul pede ao Paquistão e à China que ajudem a acabar com a guerra na Ucrânia",
       "summary": "Antes de uma viagem à Ásia, o ministro das Relações Exteriores, Wadephul, pediu ao Paquistão e à China que ajudem a pôr fim à guerra da Rússia contra a Ucrânia. Ralph Siegel, que coescreveu a música que deu à Alemanha sua primeira vitória no Festival Eurovisão da Canção, faleceu. Acompanhe a DW.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf",
       "published_on": "05/12/2026 04:31 (Boa Vista)",
       "image": "https://static.dw.com/image/80067984_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A guerra no Sudão paira sobre a disputa pela liderança das Nações Unidas",
-      "summary": "A Grã-Bretanha está bloqueando a candidatura de uma diplomata dos Emirados Árabes Unidos para liderar as Nações Unidas devido ao papel de seu país na guerra no Sudão, colocando à prova as relações com um poderoso aliado do Golfo.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-      "published_on": "05/12/2026 01:01 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
