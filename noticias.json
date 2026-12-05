@@ -84,6 +84,22 @@
     "summary_pt": "O presidente dos EUA, Trump, confirmou que um piloto de F-16 foi resgatado em segurança após o caça ter caído na costa de Omã."
   },
   {
+    "title": "Terremoto de magnitude 4.9 — 77 km ESE of Pangai, Tonga",
+    "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+    "category": "Clima e desastres",
+    "region": "77 km ESE of Pangai, Tonga",
+    "country": "GLOBAL",
+    "source": "USGS",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+    "date": "2026-12-05T04:15:42.745000Z",
+    "lat": -20.1677,
+    "lon": -173.7192,
+    "depth_km": 10.0,
+    "forcedSev": "low",
+    "title_pt": "Terremoto de magnitude 4.9 — 77 km ESE of Pangai, Tonga",
+    "summary_pt": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações."
+  },
+  {
     "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
     "summary": "At least two Australians are among the hostages seized at a Canadian-run mining project in Pakistan, while two other captives appear to be South African.",
     "category": "Geral",
@@ -580,7 +596,7 @@
   {
     "title": "The biggest revelations of Jensen Huang's week in Washington",
     "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -2052,7 +2068,7 @@
   {
     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -5150,7 +5166,7 @@
   {
     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -5670,7 +5686,7 @@
   {
     "title": "Bitcoin hits two-year low over AI encryption fears",
     "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -6652,7 +6668,7 @@
   {
     "title": "Why people see totally different social media comments",
     "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -6998,19 +7014,5 @@
     "image": "https://static01.nyt.com/images/2026/12/03/climate/oakImage-1796313482355/oakImage-1796313482355-mediumSquareAt3X.png",
     "title_pt": "Quão quente poderia ficar?",
     "summary_pt": "As temperaturas médias globais bateram um recorde sinistro nas últimas duas semanas. Aqui está o que esperar no próximo ano ou depois."
-  },
-  {
-    "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-    "summary": "Jensen Huang pledged to strengthen Nvidia's security measures as lawmakers questioned him over alleged espionage, export violations and ties to the Trump administration.",
-    "category": "Geral",
-    "region": "Global",
-    "country": "EU",
-    "source": "Euronews",
-    "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
-    "date": "2026-12-03T18:26:41Z",
-    "lang": "en",
-    "image": "https://images.euronews.com/articles/stories/10/01/94/70/696x392_cmsv2_dfef898b-ae4e-5591-9db2-a832c1cec492-10019470.jpg",
-    "title_pt": "CEO da Nvidia admite contrabando de chips para o exterior durante audiência no Senado dos EUA",
-    "summary_pt": "Jensen Huang prometeu fortalecer as medidas de segurança da Nvidia, enquanto os legisladores o questionavam sobre suposta espionagem, violações de exportação e vínculos com o governo Trump."
   }
 ]
