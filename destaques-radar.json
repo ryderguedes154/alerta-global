@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T03:14:26.076390Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T03:19:30.587861Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataques a sistemas de inteligência artificial sobem 800% em 2026",
-      "summary": "Estudo da AWS revela que tentativas de exploração saltaram de 680 mil para 6,2 milhões de registros entre o primeiro e o terceiro trimestre deste ano",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-a-sistemas-de-inteligencia-artificial-sobem-800-em-2026/",
-      "published_on": "04/12/2026 15:48 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/10/programacao.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Sites de pensão do governo e de pensão alimentícia voltam a ficar online após ciberataque",
       "summary": "Milhões de pessoas foram afetadas pela interrupção dos serviços online, e as autoridades estão restaurando os sistemas lentamente.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
       "published_on": "04/12/2026 15:29 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "É #FAKE que vídeo de tremor em apartamento na Turquia foi gravado durante terremoto em 2026; cena ocorreu no ano anterior",
+      "summary": "É #FAKE que vídeo de terremoto em apartamento na Turquia tenha sido registrado em 2026; cenas são de 2025 Reprodução Circula nas redes sociais um vídeo que mostra móveis e luminárias balançando no interior de um apartamento. A legenda alega se trata de um registro feito durante o terremoto de magnitude 5,4 que atingiu a Turquia nesta quinta-feira (3). É #FAK",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-que-video-de-tremor-em-apartamento-na-turquia-foi-gravado-durante-terremoto-em-2026-cena-ocorreu-no-ano-anterior.ghtml",
+      "published_on": "04/12/2026 16:57 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/0wrJj2ZewtS4fqjM3Wwx5XoAaik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/4/UsdnHjQFAjBLqAAKa9RA/terremoto-turquia-2025.jpg",
       "selection": "automatic"
     }
   ]
