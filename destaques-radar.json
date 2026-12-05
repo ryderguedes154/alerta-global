@@ -1,8 +1,8 @@
 {
   "edition": "04/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T00:29:36.654023Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T00:34:44.242493Z",
+  "status": "checado",
   "items": [
     {
       "title": "Terremoto de magnitude 6.4 — Fiji region",
@@ -28,6 +28,19 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
       "published_on": "04/12/2026 20:12 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/1200x630/296d0ee25cd834d7e68ddd876f51fbd5/gettyimages-2305026240.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra do Irã ao vivo: Houthis do Iêmen atacam Riad pela terceira noite consecutiva",
+      "summary": "A coligação liderada pela Arábia Saudita afirma ter interceptado um míssil balístico disparado pelos rebeldes Houthi em direção à capital saudita, Riade.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "published_on": "04/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.cbsnews.com/news/china-military-spending-report/",
       "published_on": "04/12/2026 13:35 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/022f2e54-a4d0-432d-8f68-72a56b8a302b/thumbnail/1200x630g6/bc09b1812f57ec129f21478e8910dab4/gettyimages-2233610619.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia ataca Ucrânia com ataques violentos de drones",
-      "summary": "Outro inverno de guerra se aproxima para a Ucrânia à medida que a guerra da Rússia continua. Ramy Inocêncio tem as últimas novidades.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/russia-slams-ukraine-with-fiery-drone-attacks/",
-      "published_on": "04/12/2026 12:08 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/d7e9de0e-6db4-430e-907a-7d8349267692/thumbnail/1200x630/38e63a7094b5c36c5775d316d414beec/cbsn-fusion-russia-slams-ukraine-with-fiery-drone-attacks-thumbnail.jpg",
       "selection": "automatic"
     },
     {
