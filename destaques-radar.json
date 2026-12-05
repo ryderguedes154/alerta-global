@@ -1,8 +1,8 @@
 {
   "edition": "05/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T17:44:37.459715Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T17:49:46.341768Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -18,8 +18,8 @@
       "selection": "automatic"
     },
     {
-      "title": "Líderes no Fórum de Doha expressam frustração com a prolongada guerra entre os EUA e o Irã e os ataques em Gaza",
-      "summary": "DOHA, Catar (AP) — Líderes regionais e internacionais expressaram preocupação com a falta de uma estratégia clara de saída na guerra entre os Estados Unidos e o Irã e criticaram Israel por seus ataques contínuos em Gaza em uma conferência realizada no sábado na capital do Catar. O primeiro-ministro e ministro das Relações Exteriores do Catar...",
+      "title": "O Irã afirma que a guerra com os Estados Unidos continua instável, enquanto os líderes no Fórum de Doha expressam sua frustração",
+      "summary": "DOHA, Catar (AP) — Líderes regionais e internacionais expressaram preocupação no sábado com a falta de uma estratégia de saída clara para a guerra entre os Estados Unidos e o Irã, enquanto o principal diplomata do Irã alertou que \"é um fato que, a qualquer momento, as coisas podem sair do controle\". O Fórum Anual de Doha, na capital do Catar, reuniu…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.1 — southern East Pacific Rise",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "southern East Pacific Rise",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-      "published_on": "05/12/2026 01:49 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
-    {
       "title": "Imagens dos ataques russos que deixaram pelo menos oito mortos na Ucrânia",
       "summary": "Um ataque russo \"em grande escala\" deixou oito mortos em Kiev, Kaniv e Zaporíjia, segundo Volodymyr Zelensky.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
       "published_on": "05/12/2026 12:20 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/05/0/0/6000/4000/1440/960/60/0/db2c0f4_ftp-1-1wjt2mxso11f-6e9faaf3f03b4abfa10f6d9a7ebf46ac-0-5fa2e19853a345978422d38e37b4cbd8.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Terremoto de magnitude 6.1 — southern East Pacific Rise",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "southern East Pacific Rise",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+      "published_on": "05/12/2026 01:49 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     },
     {
