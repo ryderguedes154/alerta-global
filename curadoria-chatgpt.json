@@ -2,9 +2,23 @@
   "name": "Radar Mundial — Seleção do ChatGPT",
   "type": "curadoria",
   "description": "Arquivo de matérias selecionadas e resumidas no Radar Mundial do ChatGPT. O ChatGPT é o curador; a origem jornalística de cada fato aparece no campo source. Não é um RSS oficial do ChatGPT nem validação independente da imprensa.",
-  "updated_at": "2026-12-05T21:23:50.000Z",
+  "updated_at": "2026-12-05T23:26:50.000Z",
   "timezone": "America/Boa_Vista",
   "items": [
+    {
+      "title": "Ataque ao projeto de cobre e ouro Reko Diq no Paquistão deixa oito reféns mortos",
+      "summary": "Militantes atacaram o acampamento do projeto de mineração Reko Diq, na província paquistanesa do Baluchistão, fizeram cerca de duas dezenas de pessoas reféns e mataram oito: cinco civis paquistaneses, dois sul-africanos e um australiano. Segundo autoridades paquistanesas ouvidas pela Associated Press, as forças de segurança mataram os sete atacantes e um soldado paquistanês também morreu; mais de mil trabalhadores foram evacuados. A Frente de Libertação do Baluchistão reivindicou a ação. Reko Diq é um dos maiores projetos de cobre e ouro ainda não desenvolvidos do mundo, com participação da Barrick e de entidades paquistanesas. O ataque aumenta o risco de segurança para um empreendimento estratégico, mas não significa interrupção de produção: a mina ainda está em desenvolvimento.",
+      "impact_br": "O episódio pode elevar a percepção de risco em projetos de minerais críticos e afetar cronogramas e investimentos em cobre, metal importante para redes elétricas, eletrificação e tecnologia. Não há efeito direto confirmado sobre oferta ou preços no Brasil.",
+      "category": "Economia, mineração e segurança internacional",
+      "region": "Ásia Meridional — Baluchistão",
+      "country": "PK",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/4ff3de6b25722bbe7c1442e28301a68b",
+      "published_on": "2026-12-05",
+      "curation_source": "Radar Mundial — Seleção do ChatGPT",
+      "selection": "chatgpt_editorial",
+      "saved_at": "2026-12-05T23:26:50.000Z"
+    },
     {
       "title": "OpenAI e Anthropic confirmam descoberta de fragilidades em parte da criptografia usada na internet",
       "summary": "Em comunicado conjunto publicado em 5 de dezembro, OpenAI e Anthropic afirmaram que pesquisadores das duas empresas identificaram, separadamente, fragilidades matemáticas em parte da criptografia que protege serviços da internet durante testes com modelos ainda não lançados. As empresas dizem que os problemas não afetam os padrões pós-quânticos do NIST e não representam ameaça imediata ao público. As descobertas foram comunicadas ao governo dos EUA; as empresas restringiram acesso aos resultados e anteciparam para o primeiro semestre de 2027 a migração de seus próprios sistemas para criptografia pós-quântica, com sistemas críticos antes disso.",
