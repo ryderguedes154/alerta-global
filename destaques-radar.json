@@ -1,8 +1,8 @@
 {
   "edition": "05/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-05T16:21:32.847051Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-05T16:26:42.234561Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Araghchi, do Irã, afirma que os objetivos de guerra dos EUA fracassaram e pede uma solução negociada",
-      "summary": "O ministro das Relações Exteriores afirma que Teerã tem o direito de se defender realizando ataques contra alvos dos EUA na região.",
+      "title": "Imagens dos ataques russos que deixaram pelo menos oito mortos na Ucrânia",
+      "summary": "Um ataque russo \"em grande escala\" deixou oito mortos em Kiev, Kaniv e Zaporíjia, segundo Volodymyr Zelensky.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "published_on": "05/12/2026 11:20 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b142336ead4-1796481846.jpg?resize=1920%2C1440",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
+      "published_on": "05/12/2026 12:20 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/05/0/0/6000/4000/1440/960/60/0/db2c0f4_ftp-1-1wjt2mxso11f-6e9faaf3f03b4abfa10f6d9a7ebf46ac-0-5fa2e19853a345978422d38e37b4cbd8.jpg",
       "selection": "automatic"
     },
     {
