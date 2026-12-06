@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T23:00:08.263284Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T23:05:17.997528Z",
+  "status": "checado",
   "items": [
     {
       "title": "Estônia realiza exercício militar surpresa em meio à tensão com a Rússia",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A guerra de preços dos veículos elétricos da China está chegando ao Reino Unido, diz o presidente da Geely",
-      "summary": "Os exportadores chineses consideram o Reino Unido atraente porque é um dos mercados de automóveis mais ricos e não impôs tarifas elevadas. Os novos participantes chineses no mercado britânico de automóveis podem levar os fabricantes a baixar os preços, pois exportam a brutal guerra de preços de veículos elétricos de seu país de origem, de acordo com o direto",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "published_on": "05/12/2026 07:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/8216b25658d9bebac95c8536beeb1e69e8f8cc83/320_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f424d0bc11d45d88175cfd0008aeef17",
-      "selection": "automatic"
-    },
-    {
       "title": "Funcionários de ajuda humanitária contra o Ebola são mortos em ataque armado no Congo, diz chefe da OMS",
       "summary": "DAKAR, Senegal (AP) — Dois homens que transportavam suprimentos para o combate ao ebola foram mortos em um ataque armado no Congo, disse o diretor-geral da Organização Mundial da Saúde, Tedros Adhanom Ghebreyesus, no domingo. Ele alertou que a violência estava atrapalhando os esforços para conter o surto. \"Os combates incessantes no leste da RDC...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,6 +80,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published_on": "05/12/2026 16:16 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Quebrar a vontade da Ucrânia",
+      "summary": "Kiev e outras grandes cidades, que antes eram relativamente seguras, estão sendo bombardeadas enquanto as forças russas paralisadas tentam abalar o moral da população civil e destruir a economia do país.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+      "published_on": "06/12/2026 16:41 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
