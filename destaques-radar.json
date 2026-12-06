@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T05:56:50.792958Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T06:02:04.069561Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A transição para a energia limpa na Europa corre o risco de causar \"mais apagões\", mas há uma solução de € 2,5 bilhões",
-      "summary": "Os apagões na Europa podem se tornar mais comuns à medida que o continente continua a se desvencilhar dos combustíveis fósseis poluentes.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
-      "published_on": "05/12/2026 02:00 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/09/97/18/77/696x392_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Site fiscal da Grécia temporariamente fora do ar devido a ciberataque",
       "summary": "As autoridades gregas estão investigando a extensão e as origens do ataque hacker, que teve como alvo os sistemas governamentais.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,6 +80,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published_on": "05/12/2026 16:16 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A transição para a energia limpa na Europa corre o risco de causar \"mais apagões\", mas há uma solução de € 2,5 bilhões",
+      "summary": "Os apagões na Europa podem se tornar mais comuns à medida que o continente continua a se desvencilhar dos combustíveis fósseis poluentes.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
+      "published_on": "05/12/2026 02:00 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/09/97/18/77/696x392_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
       "selection": "automatic"
     },
     {
