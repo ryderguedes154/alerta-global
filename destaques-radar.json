@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T12:26:54.496381Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T12:32:05.226255Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -41,6 +41,19 @@
       "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "05/12/2026 22:36 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/227afbb64a55e9e77e6a18a1639fc4d12be8fc64/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Papa Leão XIV condena ataques à Ucrânia e pede ajuda para Gaza",
+      "summary": "Pontífice reforça que nenhuma razão justifica violência contra civis e manifesta solidariedade às pessoas deslocadas por inundações",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-condena-ataques-a-ucrania-e-pede-ajuda-para-gaza/",
+      "published_on": "06/12/2026 08:19 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/papa-gaza-guerra-da-ucrania.jpeg.jpg?w=960&h=540&crop=1",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published_on": "05/12/2026 16:16 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "\"Um ano extraordinário\" para o clima do Reino Unido",
-      "summary": "Embora novembro tenha sido o primeiro mês mais frio do que a média desde janeiro, as temperaturas durante a maior parte do ano estiveram muito mais altas do que o normal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "06/12/2026 02:25 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     }
   ]
