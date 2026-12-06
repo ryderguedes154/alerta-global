@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T16:46:20.904781Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T16:51:37.424127Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -15,6 +15,19 @@
       "url": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
       "published_on": "05/12/2026 06:17 (Boa Vista)",
       "image": "https://s.france24.com/media/display/f8f15a16-f08e-11f1-badc-bb901a9e300d/w:1024/p:16x9/EN-20261205-080637-080827-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Um arranha-céu na capital da Arábia Saudita é atingido em ataque reivindicado por Houthis apoiados pelo Irã",
+      "summary": "DOHA, Qatar (AP) – Um arranha-céus na capital da Arábia Saudita foi atingido no domingo por Houthis apoiados pelo Irão e baseados no vizinho Iémen, no mais recente ataque de alto perfil dos rebeldes na mais recente frente da guerra do Irão. O ataque à Torre Faisaliah, em Riade, ocorreu um dia depois dos Houthis ameaçarem atingir…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "06/12/2026 11:47 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/4b6d75db4a53a639b1c725de8ff0404b3639c232/_xlarge.jpeg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/ira-tenta-manter-normalidade-em-meio-a-impactos-da-guerra/",
       "published_on": "06/12/2026 11:35 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/08/jato-f-16.png?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Estônia faz exercício militar surpresa com reservistas em meio a tensões com a Rússia; VÍDEO",
-      "summary": "Estônia faz exercício militar surpresa com reservistas em meio a tensões com a Rússia A Estônia realizou nesta semana um exercício militar surpresa com reservistas em meio a uma escalada de tensões sem precedentes com a Rússia. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Reservistas da Bateria de Defesa Antiaérea de Curto Alcance da Divisão d",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/06/estonia-exercicio-militar-surpresa-reservistas-tensoes-russia-video.ghtml",
-      "published_on": "06/12/2026 10:15 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/La9jk8xFakzoXF1zLjm7Glv1o7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/S/YfqGNvQ5yQOWvYNsOJWg/design-sem-nome-2026-12-06t113302.510.jpg",
       "selection": "automatic"
     },
     {
