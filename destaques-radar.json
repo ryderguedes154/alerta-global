@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T08:12:53.040455Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T08:18:25.813784Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -18,21 +18,8 @@
       "selection": "automatic"
     },
     {
-      "title": "Israel diz que teve como alvo o chefe militar do Hamas em ataque noturno em Gaza",
-      "summary": "Não está claro se Nafiz Sabih, o quinto chefe da ala militar do Hamas desde o início da guerra em Gaza, foi morto no ataque.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published_on": "06/12/2026 03:26 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Israel afirma ter atacado um dos principais militantes do Hamas em um ataque em Gaza",
-      "summary": "CIDADE DE GAZA, Faixa de Gaza (AP) — Israel afirma ter atacado um dos principais militantes do Hamas em um ataque aéreo no início da manhã de domingo na Faixa de Gaza. O primeiro-ministro Benjamin Netanyahu e seu ministro da Defesa, Israel Katz, anunciaram o ataque em uma declaração conjunta. Eles identificaram o militante como Nafiz Sobaih, que eles...",
+      "title": "Israel diz ter matado um importante militante do Hamas em ataque em Gaza",
+      "summary": "CIDADE DE GAZA, Faixa de Gaza (AP) – Israel afirma que matou um importante militante do Hamas em um ataque aéreo na manhã de domingo na Faixa de Gaza. O primeiro-ministro Benjamin Netanyahu e o seu ministro da Defesa, Israel Katz, anunciaram o ataque numa declaração conjunta. Eles identificaram o militante como Nafiz Sobaih, que disseram…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -40,7 +27,7 @@
       "source": "Associated Press",
       "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "06/12/2026 02:16 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/5216b8fd3f736bf5dc783c5a77cac24605674f8b/_xlarge.png",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/6aa417cdf6e9a1dff1107da6a52437342fca9a4c/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -57,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Israel diz que suas forças atacaram o chefe do braço militar do Hamas em Gaza",
+      "summary": "Nafez Sabih é o quinto chefe militar do Hamas alvo de ataques desde o início da guerra em Gaza, em outubro de 2023.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+      "published_on": "06/12/2026 03:39 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/24/14/696x392_cmsv2_08b63ea5-5773-5fd7-ab8e-df743714a3ef-10022414.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "A guerra de preços dos veículos elétricos da China está chegando ao Reino Unido, diz o presidente da Geely",
       "summary": "Os exportadores chineses consideram o Reino Unido atraente porque é um dos mercados de automóveis mais ricos e não impôs tarifas elevadas. Os novos participantes chineses no mercado britânico de automóveis podem levar os fabricantes a baixar os preços, pois exportam a brutal guerra de preços de veículos elétricos de seu país de origem, de acordo com o direto",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Site fiscal da Grécia temporariamente fora do ar devido a ciberataque",
-      "summary": "As autoridades gregas estão investigando a extensão e as origens do ataque hacker, que teve como alvo os sistemas governamentais.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published_on": "05/12/2026 16:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "A transição para a energia limpa na Europa corre o risco de causar \"mais apagões\", mas há uma solução de € 2,5 bilhões",
       "summary": "Os apagões na Europa podem se tornar mais comuns à medida que o continente continua a se desvencilhar dos combustíveis fósseis poluentes.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,6 +80,19 @@
       "url": "https://www.euronews.com/2026/12/05/europes-clean-energy-transition-risks-increased-blackout-risks-but-theres-a-25bn-solution",
       "published_on": "05/12/2026 02:00 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/09/97/18/77/696x392_cmsv2_7c24d8ac-bf45-551a-a1b0-52af0597925a-9971877.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Site fiscal da Grécia temporariamente fora do ar devido a ciberataque",
+      "summary": "As autoridades gregas estão investigando a extensão e as origens do ataque hacker, que teve como alvo os sistemas governamentais.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published_on": "05/12/2026 16:16 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
       "selection": "automatic"
     },
     {
