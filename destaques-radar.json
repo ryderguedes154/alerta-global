@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T20:18:29.423000Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T20:24:12.496360Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Funcionários de ajuda humanitária contra o Ebola são mortos em ataque armado no Congo, diz chefe da OMS",
+      "summary": "DAKAR, Senegal (AP) — Dois homens que transportavam suprimentos para o combate ao ebola foram mortos em um ataque armado no Congo, disse o diretor-geral da Organização Mundial da Saúde, Tedros Adhanom Ghebreyesus, no domingo. Ele alertou que a violência estava atrapalhando os esforços para conter o surto. \"Os combates incessantes no leste da RDC...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "06/12/2026 13:59 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/391c4a9fea093a6a12d2d9c9d97e528600407ca7/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
       "title": "Site fiscal da Grécia temporariamente fora do ar devido a ciberataque",
       "summary": "As autoridades gregas estão investigando a extensão e as origens do ataque hacker, que teve como alvo os sistemas governamentais.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
       "published_on": "06/12/2026 11:43 (Boa Vista)",
       "image": "https://s.france24.com/media/display/6284516e-f188-11f1-b57b-7347ce762d59/w:1024/p:16x9/EN-20261206-130110-131342-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "\"Um ano extraordinário\" para o clima do Reino Unido",
-      "summary": "Embora novembro tenha sido o primeiro mês mais frio do que a média desde janeiro, as temperaturas durante a maior parte do ano estiveram muito mais altas do que o normal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "06/12/2026 02:25 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     }
   ]
