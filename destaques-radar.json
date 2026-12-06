@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T06:28:16.571771Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T06:34:01.861267Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -15,6 +15,19 @@
       "url": "https://www.france24.com/en/eu-and-uk-double-down-their-efforts-to-curb-russia-s-shadow-fleet-used-to-dodge-oil-sanctions",
       "published_on": "05/12/2026 06:17 (Boa Vista)",
       "image": "https://s.france24.com/media/display/f8f15a16-f08e-11f1-badc-bb901a9e300d/w:1024/p:16x9/EN-20261205-080637-080827-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Israel afirma ter atacado um dos principais militantes do Hamas em um ataque em Gaza",
+      "summary": "CIDADE DE GAZA, Faixa de Gaza (AP) — Israel afirma ter atacado um dos principais militantes do Hamas em um ataque aéreo no início da manhã de domingo na Faixa de Gaza. O primeiro-ministro Benjamin Netanyahu e seu ministro da Defesa, Israel Katz, anunciaram o ataque em uma declaração conjunta. Eles identificaram o militante como Nafiz Sobaih, que eles...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "06/12/2026 02:16 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/5216b8fd3f736bf5dc783c5a77cac24605674f8b/_xlarge.png",
       "selection": "automatic"
     },
     {
@@ -31,29 +44,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Como a Ucrânia explora o ponto fraco da presença militar russa na África",
-      "summary": "Ataques a navios russos na Líbia expõem vulnerabilidades nas rotas de abastecimento de Moscou e ameaçam dificultar o envio de armas, equipamentos e tropas para aliados na África Subsaariana",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/como-a-ucrania-explora-o-ponto-fraco-da-presenca-militar-russa-na-africa/",
-      "published_on": "06/12/2026 02:15 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/2026-11-23T021852Z_1_LOP000SA8LTF8_RTRMADP_BASEIMAGE-960X540_RUSSIA-UKRAINE-CRISIS-UPDATE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Quando o F-16 caiu perto de Ormuz, quantas aeronaves dos EUA impactaram na guerra do Irã?",
-      "summary": "Pelo menos 82 aeronaves dos EUA foram perdidas ou danificadas desde o início da guerra EUA-Israel contra o Irão, em Fevereiro, a maioria drones.",
+      "title": "Israel afirma ter matado o comandante do Hamas, Nafez Sabih, em ataque em Gaza",
+      "summary": "Uma fonte no Hospital Al-Shifa afirma que pelo menos quatro pessoas foram mortas em um ataque aéreo a um prédio residencial na cidade de Gaza.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "QA",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-      "published_on": "05/12/2026 18:16 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "published_on": "06/12/2026 02:17 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T092617Z_533727480_RC2I1PAQ9BV2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796538116.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Sites de pensão do governo e de pensão alimentícia voltam a ficar online após ciberataque",
-      "summary": "Milhões de pessoas foram afetadas pela interrupção dos serviços online, e as autoridades estão restaurando os sistemas lentamente.",
+      "title": "\"Um ano extraordinário\" para o clima do Reino Unido",
+      "summary": "Embora novembro tenha sido o primeiro mês mais frio do que a média desde janeiro, as temperaturas durante a maior parte do ano estiveram muito mais altas do que o normal.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Clima e desastres",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "published_on": "04/12/2026 15:29 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "published_on": "06/12/2026 02:25 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     }
   ]
