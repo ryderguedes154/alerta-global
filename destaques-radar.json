@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T12:42:44.282613Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T12:47:55.362291Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O Irã está usando contrabandistas da baía de Omã como cobertura para ataques a navios em Ormuz?",
+      "summary": "Os ataques perto de Khasab, em Omã, aumentaram desde outubro, com embarcações iranianas supostamente se escondendo entre as lanchas de contrabandistas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+      "published_on": "06/12/2026 08:19 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b15269890-1796548248.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Papa Leão XIV condena ataques à Ucrânia e pede ajuda para Gaza",
       "summary": "Pontífice reforça que nenhuma razão justifica violência contra civis e manifesta solidariedade às pessoas deslocadas por inundações",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "França e países bálticos exigem cessar-fogo imediato da Rússia",
-      "summary": "Bloco defende que governos da Europa participem diretamente de negociações sobre segurança no continente e paz com Ucrânia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/franca-e-paises-balticos-exigem-cessar-fogo-imediato-da-russia/",
-      "published_on": "06/12/2026 07:58 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/02/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbTcwNDdja3kwMDBsMzU2bTE1ZGtobWVm-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NtNzA0Nmw1cTAwaDUyNXAxNnc2bGcxbG0.jpg?w=1200&h=630&crop=1",
-      "selection": "automatic"
-    },
-    {
       "title": "As exportações de petróleo do Irã vão secar até o final do ano, diz CIA",
       "summary": "O diretor da CIA, John Ratcliffe, disse que o petróleo fora do bloqueio naval dos EUA acabará até o final do ano.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -78,7 +78,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-      "published_on": "06/12/2026 06:02 (Boa Vista)",
+      "published_on": "06/12/2026 08:36 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/06/efe67659-74db-400a-ac58-7634837b4010/thumbnail/1200x630/d98e6c41120d710d2fed2f1b4438fb97/gettyimages-2293738789.jpg",
       "selection": "automatic"
     },
