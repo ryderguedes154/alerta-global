@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T05:46:23.751183Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T05:51:36.974734Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Terremoto de magnitude 6.1 — southern East Pacific Rise",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "southern East Pacific Rise",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
-      "published_on": "05/12/2026 01:49 (Boa Vista)",
-      "image": "",
-      "selection": "automatic"
-    },
-    {
       "title": "A guerra de preços dos veículos elétricos da China está chegando ao Reino Unido, diz o presidente da Geely",
       "summary": "Os exportadores chineses consideram o Reino Unido atraente porque é um dos mercados de automóveis mais ricos e não impôs tarifas elevadas. Os novos participantes chineses no mercado britânico de automóveis podem levar os fabricantes a baixar os preços, pois exportam a brutal guerra de preços de veículos elétricos de seu país de origem, de acordo com o direto",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published_on": "05/12/2026 16:16 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Sites de pensão do governo e de pensão alimentícia voltam a ficar online após ciberataque",
+      "summary": "Milhões de pessoas foram afetadas pela interrupção dos serviços online, e as autoridades estão restaurando os sistemas lentamente.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "published_on": "04/12/2026 15:29 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
       "selection": "automatic"
     }
   ]
