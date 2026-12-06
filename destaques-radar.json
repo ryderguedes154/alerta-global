@@ -1,8 +1,8 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T06:12:33.444875Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-06T06:17:46.852335Z",
+  "status": "checado",
   "items": [
     {
       "title": "A UE e o Reino Unido intensificam seus esforços para conter a \"frota fantasma\" da Rússia, usada para burlar as sanções ao petróleo",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Como a Ucrânia explora o ponto fraco da presença militar russa na África",
+      "summary": "Ataques a navios russos na Líbia expõem vulnerabilidades nas rotas de abastecimento de Moscou e ameaçam dificultar o envio de armas, equipamentos e tropas para aliados na África Subsaariana",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/como-a-ucrania-explora-o-ponto-fraco-da-presenca-militar-russa-na-africa/",
+      "published_on": "06/12/2026 02:15 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/2026-11-23T021852Z_1_LOP000SA8LTF8_RTRMADP_BASEIMAGE-960X540_RUSSIA-UKRAINE-CRISIS-UPDATE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Quando o F-16 caiu perto de Ormuz, quantas aeronaves dos EUA impactaram na guerra do Irã?",
       "summary": "Pelo menos 82 aeronaves dos EUA foram perdidas ou danificadas desde o início da guerra EUA-Israel contra o Irão, em Fevereiro, a maioria drones.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
       "published_on": "05/12/2026 18:16 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Informações sobre a guerra na Ucrânia, de 29 de novembro a 5 de dezembro.",
-      "summary": "Em visita à Estônia, o ministro das Relações Exteriores da França, Jean-Noël Barrot, anunciou no sábado que o número de vistos de turismo emitidos pela França para cidadãos russos cairá 50% em 2027 em comparação com 2025.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
-      "published_on": "05/12/2026 17:51 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/1440/720/60/0/d32a949_ftp-1-z1jdt42jo7zx-285168da2fef46b49697fc9a1932f3c3-0-d30ae16fada24b8a9604062a59a02e7f.jpg",
       "selection": "automatic"
     },
     {
