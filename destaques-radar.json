@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T07:36:11.096277Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T07:41:50.922129Z",
+  "status": "checado",
   "items": [
     {
       "title": "\"A guerra na Ucrânia agrava as consequências demográficas do colapso da URSS, enquanto Vladimir Putin afirma querer apagar seus vestígios\"",
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra no Irã ao vivo: EUA dizem que F-16 abatido perto de Ormuz foi atingido por outra aeronave dos EUA",
-      "summary": "As Forças Armadas dos EUA afirmam que o caça foi abatido devido a uma \"identificação incorreta do alvo\" por outra aeronave dos EUA.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-      "published_on": "06/12/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Nova-iorquinos marcham em homenagem ao chef imigrante morto em ataque no metrô",
       "summary": "Liang Jie Cai, um chef de 42 anos e imigrante chinês, voltava do trabalho para casa de trem em novembro quando três adolescentes o atacaram.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,16 +44,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump pede um corte \"gigante\" nas taxas de juros antes da reunião do Federal Reserve",
-      "summary": "O presidente dos EUA argumenta que custos de empréstimos mais baixos beneficiariam as empresas e os consumidores, apesar das preocupações com a inflação.",
+      "title": "Um arranha-céu na capital da Arábia Saudita é atingido em um ataque reivindicado pelos houthis, apoiados pelo Irã",
+      "summary": "Um arranha-céu na capital da Arábia Saudita foi atingido no domingo pelos houthis apoiados pelo Irã e baseados no vizinho Iêmen, no mais recente ataque de grande repercussão dos rebeldes na frente mais recente da guerra com o Irã.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "published_on": "06/12/2026 13:13 (Boa Vista)",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "As exportações de petróleo do Irã vão secar até o final do ano, diz CIA",
+      "summary": "O diretor da CIA, John Ratcliffe, disse que o petróleo fora do bloqueio naval dos EUA acabará até o final do ano.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-      "published_on": "06/12/2026 19:28 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg?resize=1920%2C1440",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+      "published_on": "06/12/2026 16:17 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/06/efe67659-74db-400a-ac58-7634837b4010/thumbnail/1200x630/d98e6c41120d710d2fed2f1b4438fb97/gettyimages-2293738789.jpg",
       "selection": "automatic"
     },
     {
