@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T05:20:14.998141Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T05:25:31.772813Z",
+  "status": "checado",
   "items": [
     {
       "title": "\"A guerra na Ucrânia agrava as consequências demográficas do colapso da URSS, enquanto Vladimir Putin afirma querer apagar seus vestígios\"",
@@ -28,6 +28,19 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
       "published_on": "06/12/2026 20:00 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
+      "title": "Petróleo aponta para os 80 dólares em 2027, entre excesso de produção, reposição de reservas e risco de guerra",
+      "summary": "Os analistas não assumem um regresso à normalidade em Ormuz no próximo ano e um maior fluxo de petróleo bruto a nível mundial, embora a reconstrução das reservas interrompa a descida dos preços.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
+      "published_on": "07/12/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/XQR53PMFEBCAJB43GLELM2A3NY.jpg?auth=b926ea1f59305850931fb33db2dba335374e24d7ede1f02b629c8a8972709244",
       "selection": "automatic"
     },
     {
@@ -57,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "As exportações de petróleo do Irã vão secar até o final do ano, diz CIA",
-      "summary": "O diretor da CIA, John Ratcliffe, disse que o petróleo fora do bloqueio naval dos EUA acabará até o final do ano.",
+      "title": "O automóvel espanhol está cada vez mais perto de recuperar as vendas pré-pandemia, mas interrompe a produção a frio",
+      "summary": "As fábricas nacionais vivem o pior ano desde 2022. Enquanto isso, os registos de todos os tipos de veículos estão quase em linha com 2019",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Saúde",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-      "published_on": "06/12/2026 16:17 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/06/efe67659-74db-400a-ac58-7634837b4010/thumbnail/1200x630/d98e6c41120d710d2fed2f1b4438fb97/gettyimages-2293738789.jpg",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
+      "published_on": "07/12/2026 00:15 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/S4WB73LILFPP7IKWLCOGWJRSKA.jpg?auth=9a3f8453723be70d4b640edb390771f2109a37fd195cf8cf3d951dfdebc5e51a",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published_on": "05/12/2026 16:16 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "\"Um ano extraordinário\" para o clima do Reino Unido",
-      "summary": "Embora novembro tenha sido o primeiro mês mais frio do que a média desde janeiro, as temperaturas durante a maior parte do ano estiveram muito mais altas do que o normal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "06/12/2026 02:25 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
       "selection": "automatic"
     }
   ]
