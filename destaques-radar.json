@@ -1,22 +1,9 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T16:25:30.657456Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T16:31:22.308302Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "As receitas da indústria global de armas atingem um nível recorde, com as empresas de IA militar crescendo mais rapidamente",
-      "summary": "ESTOCOLMO, Suécia (AP) — As maiores empresas produtoras de armas do mundo registraram um aumento de 7,7% na receita com as vendas de armas e serviços militares no ano passado, refletindo o aumento da demanda desde a invasão em larga escala da Ucrânia pela Rússia em 2022, de acordo com um relatório divulgado na segunda-feira. O Instituto Internacional de Pesq",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/arms-record-gains-ukraine-war-artificial-intelligence-78ded0e582a6a4ddf56a227a2d03abb8?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "07/12/2026 08:09 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/c43965375294639ac23d7f968067870c8ba2fc62/_xlarge.jpeg",
-      "selection": "automatic"
-    },
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
       "summary": "Thomas Begay foi um entre centenas de homens navajos que usaram sua língua para criar e implantar um código que os japoneses não conseguiam decifrar.",
@@ -31,16 +18,16 @@
       "selection": "automatic"
     },
     {
-      "title": "O Reino Unido fornecerá mais mísseis de longo alcance à Ucrânia, afirma Burnham durante a visita de Zelenskyy",
-      "summary": "LONDRES (AP) — O Reino Unido fornecerá a Kiev um \"pacote significativo\" de mísseis de cruzeiro de longo alcance no mês que vem, disse o primeiro-ministro Andy Burnham na segunda-feira, enquanto o presidente ucraniano Volodymyr Zelenskyy, que está em visita ao país, pedia sanções mais duras contra a Rússia e ajuda com a defesa aérea. Zelensky estava na Grã-Br",
+      "title": "A ONU aumenta seus alertas sobre a IA, incluindo a ameaça de guerra biológica",
+      "summary": "Espera-se que o próximo secretário-geral da ONU aborde as preocupações globais sobre a evolução descontrolada da IA, com pedidos para que seja implementada uma convenção global da ONU sobre salvaguardas para a IA.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "07/12/2026 05:25 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/c168963f8bfe4d8264e1c5fd5c405211ca7d7e14/_large.jpeg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
+      "published_on": "07/12/2026 12:26 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/41/75/696x392_cmsv2_87634b43-6b92-5e23-bdd5-bae4c2f03d32-10024175.jpg",
       "selection": "automatic"
     },
     {
@@ -52,8 +39,21 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "published_on": "07/12/2026 11:58 (Boa Vista)",
+      "published_on": "07/12/2026 12:26 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/16d65aa70f102bad7ab7ab900e7f34dddd454d1f/999_0_6729_5384/master/6729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=b424bb37e45860ea738689781bef952e",
+      "selection": "automatic"
+    },
+    {
+      "title": "Zelenskyy da Ucrânia alerta sobre ataques russos aos sistemas financeiros europeus",
+      "summary": "A Rússia “odeia” o Reino Unido, disse o presidente da Ucrânia, Zelenskyy, ao primeiro-ministro britânico, Andy Burnham, em Londres.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+      "published_on": "07/12/2026 11:05 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b16a2bd974e-1796645565.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
