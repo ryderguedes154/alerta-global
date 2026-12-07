@@ -1,9 +1,22 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T00:08:00.778227Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T00:13:09.237424Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Guerra no Irã ao vivo: EUA dizem que F-16 abatido perto de Ormuz foi atingido por outra aeronave dos EUA",
+      "summary": "As Forças Armadas dos EUA afirmam que o caça foi abatido devido a uma \"identificação incorreta do alvo\" por outra aeronave dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "published_on": "06/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
     {
       "title": "Estônia realiza exercício militar surpresa em meio à tensão com a Rússia",
       "summary": "Treinamento tem como objetivo testar procedimentos para situações de guerra e de emergência em caso de potenciais ameaças no espaço aéreo da Otan",
@@ -28,19 +41,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
       "published_on": "06/12/2026 12:45 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
-      "summary": "John Ratcliffe afirma que o presidente russo é informado com dados otimistas que contrastam com o impasse estratégico na Ucrânia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/putin-recebeu-relatorios-enganosos-sobre-a-guerra-diz-diretor-da-cia/",
-      "published_on": "06/12/2026 14:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/2026-11-05T115833Z_1_LYNXNPEMA4172_RTROPTP_4_USA-TRUMP.jpg?w=200",
       "selection": "automatic"
     },
     {
