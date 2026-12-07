@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T18:48:50.602945Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T18:54:05.919576Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A ONU aumenta seus alertas sobre a IA, incluindo a ameaça de guerra biológica",
-      "summary": "Espera-se que o próximo secretário-geral da ONU aborde as preocupações globais sobre a evolução descontrolada da IA, com pedidos para que seja implementada uma convenção global da ONU sobre salvaguardas para a IA.",
+      "title": "Ucrânia registra mais de 1.500 ataques russos contra infraestrutura",
+      "summary": "Ministério da Energia informou que os alvos se concentraram em usinas termelétricas, usinas hidrelétricas, subestações e linhas de transmissão de energia",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-      "published_on": "07/12/2026 12:26 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/41/75/696x392_cmsv2_87634b43-6b92-5e23-bdd5-bae4c2f03d32-10024175.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/ucrania-registra-mais-de-1-500-ataques-russos-contra-infraestrutura/",
+      "published_on": "07/12/2026 14:42 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-07T113448Z_1_LYNXMPEMB60YS_RTROPTP_4_UKRAINE-CRISIS-ZELENSKIY-TALKS.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "CEO da Anthropic só defende pausa na criação de IA se China fizer o mesmo",
-      "summary": "Dario Amodei argumentou que os EUA não deveriam suspender o desenvolvimento da tecnologia de forma unilateral",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ceo-da-anthropic-so-defende-pausa-na-criacao-de-ias-se-china-fizer-o-mesmo/",
-      "published_on": "07/12/2026 11:09 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2026binary_LYNXNPEMA91R0-BASEIMAGE-e1794341027996.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
       "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
       "published_on": "07/12/2026 02:39 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trabalhadores humanitários do Ebola são mortos em ataque armado no Congo, diz chefe da OMS",
+      "summary": "DAKAR, Senegal (AP) – Dois homens que transportavam suprimentos de resposta ao Ebola foram mortos em um ataque armado no Congo, disse no domingo o Diretor-Geral da Organização Mundial da Saúde, Tedros Adhanom Ghebreyesus. Ele alertou que a violência estava obstruindo os esforços para conter o surto. “Combates implacáveis ​​no leste da RDC…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "06/12/2026 13:59 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/391c4a9fea093a6a12d2d9c9d97e528600407ca7/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
