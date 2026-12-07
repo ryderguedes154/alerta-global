@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T13:10:10.500992Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T13:15:19.128389Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "No Reino Unido, as empresas estão sofrendo com o aumento dos preços da energia: \"Para economizar nas nossas contas, estamos adotando a semana de quatro dias\"",
-      "summary": "As contas de eletricidade e gás das empresas britânicas estão entre as mais altas do mundo. Isso as obriga a adiar investimentos e demitir funcionários. Algumas estão pensando em se deslocalizar.",
+      "title": "O que esse local remoto revela sobre suas contas de energia",
+      "summary": "Milhões de famílias enfrentarão aumentos acentuados nas contas de energia em janeiro deste ano, quando o limite que controla o quanto a maioria das famílias paga pela energia deverá subir em mais de 15%. Zoe Conway investiga por que as contas de energia do Reino Unido estão entre as mais altas da Europa.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
-      "published_on": "07/12/2026 06:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/25/0/127/4503/3002/1440/960/60/0/ff82a2a_ftp-1-rnbo1aybam4n-2026-11-25t125042z-1517868156-rc2yuoao9973-rtrmadp-3-britain-energy-prices.JPG",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "07/12/2026 09:11 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b06/live/5bfd06d0-f23a-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
     {
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
-      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "07/12/2026 02:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "LG suspende produção em fábricas do mundo após ataque hacker",
       "summary": "LG suspende produção em todas as fábricas do mundo depois de detectar ataque cibernético A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira (7) que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de computadores. A empresa, que fornece baterias para grandes montado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
       "published_on": "07/12/2026 02:39 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Funcionários de ajuda humanitária contra o Ebola são mortos em ataque armado no Congo, diz chefe da OMS",
+      "summary": "DAKAR, Senegal (AP) — Dois homens que transportavam suprimentos para o combate ao ebola foram mortos em um ataque armado no Congo, disse o diretor-geral da Organização Mundial da Saúde, Tedros Adhanom Ghebreyesus, no domingo. Ele alertou que a violência estava atrapalhando os esforços para conter o surto. \"Os combates incessantes no leste da RDC...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "06/12/2026 13:59 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/391c4a9fea093a6a12d2d9c9d97e528600407ca7/_xlarge.jpeg",
       "selection": "automatic"
     }
   ]
