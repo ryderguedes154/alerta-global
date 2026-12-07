@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T08:08:00.838898Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T08:13:14.624700Z",
+  "status": "checado",
   "items": [
     {
       "title": "\"A guerra na Ucrânia agrava as consequências demográficas do colapso da URSS, enquanto Vladimir Putin afirma querer apagar seus vestígios\"",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Site fiscal da Grécia temporariamente fora do ar devido a ciberataque",
-      "summary": "As autoridades gregas estão investigando a extensão e as origens do ataque hacker, que teve como alvo os sistemas governamentais.",
+      "title": "Ataque hacker interrompe produção da LG em fábricas na Ásia e no mundo",
+      "summary": "Invasões também levam empresa japonesa a desistir de IPO e ampliam preocupação com segurança digital na região",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Segurança cibernética",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published_on": "05/12/2026 16:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataque-hacker-interrompe-producao-da-lg-em-fabricas-na-asia-e-no-mundo/",
+      "published_on": "07/12/2026 03:33 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2026binary_LYNXNPEMA21KR-BASEIMAGE-e1793729552808.jpg?w=200",
       "selection": "automatic"
     }
   ]
