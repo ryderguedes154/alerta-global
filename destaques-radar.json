@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T12:18:17.230558Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T12:23:29.168616Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
@@ -57,29 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "O automóvel espanhol está cada vez mais perto de recuperar as vendas pré-pandemia, mas interrompe a produção a frio",
-      "summary": "As fábricas nacionais vivem o pior ano desde 2022. Enquanto isso, os registos de todos os tipos de veículos estão quase em linha com 2019",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
-      "published_on": "07/12/2026 00:15 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/S4WB73LILFPP7IKWLCOGWJRSKA.jpg?auth=9a3f8453723be70d4b640edb390771f2109a37fd195cf8cf3d951dfdebc5e51a",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelensky alerta o Reino Unido de que a Rússia \"odeia vocês\"",
-      "summary": "Durante uma visita ao Reino Unido, o presidente da Ucrânia afirma que a Rússia aumentará seus ataques híbridos e visará os mercados financeiros.",
+      "title": "No Reino Unido, as empresas estão sofrendo com o aumento dos preços da energia: \"Para economizar nas nossas contas, estamos adotando a semana de quatro dias\"",
+      "summary": "As contas de eletricidade e gás das empresas britânicas estão entre as mais altas do mundo. Isso as obriga a adiar investimentos e demitir funcionários. Algumas estão pensando em se deslocalizar.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "published_on": "07/12/2026 07:38 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
+      "published_on": "07/12/2026 06:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/25/0/127/4503/3002/1440/960/60/0/ff82a2a_ftp-1-rnbo1aybam4n-2026-11-25t125042z-1517868156-rc2yuoao9973-rtrmadp-3-britain-energy-prices.JPG",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
       "published_on": "07/12/2026 02:39 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
+      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+      "published_on": "07/12/2026 02:16 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
       "selection": "automatic"
     }
   ]
