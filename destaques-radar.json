@@ -1,7 +1,7 @@
 {
   "edition": "06/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-06T23:57:44.719207Z",
+  "checked_at": "2026-12-07T00:02:50.215466Z",
   "status": "checado",
   "items": [
     {
@@ -18,19 +18,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
-      "summary": "John Ratcliffe afirma que o presidente russo é informado com dados otimistas que contrastam com o impasse estratégico na Ucrânia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/putin-recebeu-relatorios-enganosos-sobre-a-guerra-diz-diretor-da-cia/",
-      "published_on": "06/12/2026 14:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/2026-11-05T115833Z_1_LYNXNPEMA4172_RTROPTP_4_USA-TRUMP.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Nova-iorquinos marcham em homenagem ao chef imigrante morto em ataque no metrô",
       "summary": "Liang Jie Cai, um chef de 42 anos e imigrante chinês, voltava do trabalho para casa de trem em novembro quando três adolescentes o atacaram.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
       "published_on": "06/12/2026 12:45 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
+      "summary": "John Ratcliffe afirma que o presidente russo é informado com dados otimistas que contrastam com o impasse estratégico na Ucrânia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/putin-recebeu-relatorios-enganosos-sobre-a-guerra-diz-diretor-da-cia/",
+      "published_on": "06/12/2026 14:00 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/2026-11-05T115833Z_1_LYNXNPEMA4172_RTROPTP_4_USA-TRUMP.jpg?w=200",
       "selection": "automatic"
     },
     {
