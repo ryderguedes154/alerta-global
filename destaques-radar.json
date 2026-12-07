@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T13:25:40.530892Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T13:30:49.944317Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque hacker interrompe produção da LG em fábricas na Ásia e no mundo",
-      "summary": "Invasões também levam empresa japonesa a desistir de IPO e ampliam preocupação com segurança digital na região",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ataque-hacker-interrompe-producao-da-lg-em-fabricas-na-asia-e-no-mundo/",
-      "published_on": "07/12/2026 03:33 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTechnologyNews/tagreuters.com2026binary_LYNXNPEMA21KR-BASEIMAGE-e1793729552808.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "LG suspende produção em fábricas do mundo após ataque hacker",
       "summary": "LG suspende produção em todas as fábricas do mundo depois de detectar ataque cibernético A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira (7) que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de computadores. A empresa, que fornece baterias para grandes montado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "06/12/2026 13:59 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/391c4a9fea093a6a12d2d9c9d97e528600407ca7/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A ONU pede € 34 bilhões para ajuda humanitária em 2027, um aumento de € 3 bilhões em relação a 2026",
+      "summary": "Com conflitos brutais se intensificando em lugares como Gaza, Sudão e Ucrânia, uma epidemia de Ebola assolando a África e desastres climáticos extremos causando grandes perdas, a ONU ressaltou que a ajuda continua sendo \"uma tábua de salvação\" para milhões de pessoas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/07/un-appeals-for-34-billion-for-humanitarian-aid-in-2027-up-3-billion-from-2026",
+      "published_on": "07/12/2026 02:23 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/30/74/696x392_cmsv2_9eeb182a-1a8c-5126-8786-241193d283f4-10023074.jpg",
       "selection": "automatic"
     }
   ]
