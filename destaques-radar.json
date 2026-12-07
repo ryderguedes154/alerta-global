@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T08:45:28.030305Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T08:50:44.077823Z",
+  "status": "checado",
   "items": [
     {
       "title": "\"A guerra na Ucrânia agrava as consequências demográficas do colapso da URSS, enquanto Vladimir Putin afirma querer apagar seus vestígios\"",
@@ -15,19 +15,6 @@
       "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-guerre-en-ukraine-aggrave-les-sequelles-demographiques-de-l-effondrement-de-l-urss-alors-que-vladimir-poutine-pretend-en-effacer-les-traces_6819064_3232.html",
       "published_on": "07/12/2026 00:38 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/02/97/0/4631/3087/1440/960/60/0/173a234_ftp-1-eb0fmneubois-2026-12-02t145240z-1543822821-rc2qzoa7bwho-rtrmadp-3-russia-putin.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Petróleo aponta para os 80 dólares em 2027, entre excesso de produção, reposição de reservas e risco de guerra",
-      "summary": "Os analistas não assumem um regresso à normalidade em Ormuz no próximo ano e um maior fluxo de petróleo bruto a nível mundial, embora a reconstrução das reservas interrompa a descida dos preços.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
-      "published_on": "07/12/2026 00:30 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/XQR53PMFEBCAJB43GLELM2A3NY.jpg?auth=b926ea1f59305850931fb33db2dba335374e24d7ede1f02b629c8a8972709244",
       "selection": "automatic"
     },
     {
@@ -80,6 +67,19 @@
       "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
       "published_on": "07/12/2026 00:15 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/S4WB73LILFPP7IKWLCOGWJRSKA.jpg?auth=9a3f8453723be70d4b640edb390771f2109a37fd195cf8cf3d951dfdebc5e51a",
+      "selection": "automatic"
+    },
+    {
+      "title": "Zelensky alerta o Reino Unido de que a Rússia \"odeia vocês\"",
+      "summary": "Durante uma visita ao Reino Unido, o presidente da Ucrânia afirma que a Rússia aumentará seus ataques híbridos e visará os mercados financeiros.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "published_on": "07/12/2026 03:41 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
       "selection": "automatic"
     },
     {
