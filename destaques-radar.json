@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-07T18:11:24.125176Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-07T18:17:18.682078Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
@@ -27,7 +27,7 @@
       "source": "Associated Press",
       "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "07/12/2026 05:25 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/da6e06944630d14f1f94636623c6d98e426c1623/_large.webp",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/1c95380da88d5c26224731e7ca5be397aaef0e31/_large.webp",
       "selection": "automatic"
     },
     {
@@ -52,7 +52,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "published_on": "07/12/2026 12:26 (Boa Vista)",
+      "published_on": "07/12/2026 14:12 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/16d65aa70f102bad7ab7ab900e7f34dddd454d1f/999_0_6729_5384/master/6729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=b424bb37e45860ea738689781bef952e",
       "selection": "automatic"
     },
@@ -67,19 +67,6 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
       "published_on": "06/12/2026 16:17 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/06/efe67659-74db-400a-ac58-7634837b4010/thumbnail/1200x630/d98e6c41120d710d2fed2f1b4438fb97/gettyimages-2293738789.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
-      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "07/12/2026 02:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
       "published_on": "07/12/2026 02:39 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
+      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+      "published_on": "07/12/2026 02:16 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
       "selection": "automatic"
     }
   ]
