@@ -23,6 +23,8 @@ self.addEventListener("fetch", event => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  // A pegadinha (pasta imagem.jpg154/) não faz parte do app: deixa o navegador carregar direto.
+  if (url.pathname.includes("/imagem.jpg154/")) return;
   // JSON dinâmico sempre é consultado na rede, sem cache infinito para ?t=...
   // Uma cópia por arquivo já consultado permanece disponível offline.
   const dynamicJson = /\/(?:noticias|status_fontes|destaques-radar|curadoria-chatgpt)\.json$/.test(url.pathname)
