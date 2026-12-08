@@ -5,17 +5,17 @@
     {
       "month": "2026-12",
       "path": "historico/2026-12.json",
-      "count": 6571,
+      "count": 6572,
       "latest_at": "2026-12-08T01:19:54Z"
     },
     {
       "month": "2026-11",
       "path": "historico/2026-11.json",
-      "count": 7484,
+      "count": 7483,
       "latest_at": "2026-11-30T23:59:43Z"
     }
   ],
   "retention_days": 15,
   "retention_policy": "rolling_window",
-  "updated_at": "2026-12-08T01:32:11.900180Z"
+  "updated_at": "2026-12-08T01:37:26.882904Z"
 }
