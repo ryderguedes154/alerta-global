@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T15:57:49.654417Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T16:03:07.115453Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "published_on": "08/12/2026 11:00 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Bessent ameaça Irã com resposta “devastadora” caso ataque tropas dos EUA",
+      "summary": "Em agosto, o Departamento do Tesouro ampliou as sanções contra os setores de aviação, ativos digitais, ouro, transporte marítimo e tecnologia do Irã",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/bessent-ameaca-ira-com-resposta-devastadora-caso-ataque-tropas-dos-eua/",
+      "published_on": "08/12/2026 11:37 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/bessent-tesouro-estados-unidos.jpg?w=200",
       "selection": "automatic"
     },
     {
