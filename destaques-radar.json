@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T16:31:21.672898Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T16:36:46.486820Z",
+  "status": "checado",
   "items": [
     {
       "title": "Importações de petróleo pela China em novembro voltam aos níveis pré-guerra",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Nestlé, proprietária do KitKat, investiga ataque cibernético enquanto hackers ‘exigem US$ 80 milhões’",
-      "summary": "Os criminosos supostamente dizem ao maior fabricante de alimentos do mundo que deve pagar resgate ou enfrentar a liberação de arquivos confidenciais Negócios ao vivo – últimas atualizações A Nestlé está investigando um possível “incidente de segurança cibernética”, após relatos de que hackers exigiram um resgate de US$ 80 milhões (£ 62 milhões) da maior empr",
+      "title": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+      "summary": "Megaspeed Taryn Ng/AFP Um executivo chinês do setor de eletrônicos, atuando em nome da Megaspeed, conspirou com outros empresários para desviar para a China servidores de computador que continham chips de inteligência artificial de alto desempenho da Nvidia, segundo alega o Departamento de Justiça em uma denúncia tornada pública nesta terça-feira (8). A denú",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-      "published_on": "08/12/2026 08:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/a25606dd5a7b0c00c19e111ed675b3669af6b8f9/469_0_2530_2024/master/2530.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2993ae42fe80fa290675e0275d0bc9f1",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+      "published_on": "08/12/2026 12:22 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/5yXrZf8cWxGM_rUHWT0qt-zuhuA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/k/x3PIaHRbOAnm6HSkllHQ/79909063-1004.webp",
       "selection": "automatic"
     }
   ]
