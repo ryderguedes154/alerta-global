@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T11:49:56.175107Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T11:55:50.161659Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
+      "summary": "Os opositores tentaram impedir que a AfD formasse seu primeiro governo regional na Saxônia-Anhalt.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published_on": "08/12/2026 07:53 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Rússia exibe mísseis e helicóptero militar em feira na China",
       "summary": "Fabricantes estatais russas apresentaram novos sistemas de defesa aérea durante o maior evento de aviação do país asiático, que conta com delegação americana",
@@ -41,19 +54,6 @@
       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
       "published_on": "08/12/2026 05:14 (Boa Vista)",
       "image": "https://static.dw.com/image/80164265_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump exige ‘retribuição’ por ataque fatal no metrô",
-      "summary": "O presidente dos EUA, Donald Trump, chamou um suspeito de assassinato de 13 anos de “animal” no espancamento fatal de um chef chinês em Nova York.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-      "published_on": "08/12/2026 02:02 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796709742.jpg?resize=1920%2C1080&quality=80",
       "selection": "automatic"
     },
     {
