@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T17:13:31.561454Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T17:19:32.187370Z",
+  "status": "checado",
   "items": [
     {
       "title": "Importações de petróleo pela China em novembro voltam aos níveis pré-guerra",
@@ -39,7 +39,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 11:00 (Boa Vista)",
+      "published_on": "08/12/2026 12:56 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "selection": "automatic"
     },
@@ -52,7 +52,7 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "published_on": "08/12/2026 12:16 (Boa Vista)",
+      "published_on": "08/12/2026 13:18 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
-      "summary": "Megaspeed Taryn Ng/AFP Um executivo chinês do setor de eletrônicos, atuando em nome da Megaspeed, conspirou com outros empresários para desviar para a China servidores de computador que continham chips de inteligência artificial de alto desempenho da Nvidia, segundo alega o Departamento de Justiça em uma denúncia tornada pública nesta terça-feira (8). A denú",
+      "title": "Executivo ligado à Megaspeed acusado de conspirar para desviar chips da Nvidia para a China",
+      "summary": "A Megaspeed é uma empresa de Singapura que está no centro do escândalo em curso envolvendo a Nvidia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
-      "published_on": "08/12/2026 12:22 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/5yXrZf8cWxGM_rUHWT0qt-zuhuA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/k/x3PIaHRbOAnm6HSkllHQ/79909063-1004.webp",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published_on": "08/12/2026 13:10 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg",
       "selection": "automatic"
     }
   ]
