@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T21:09:17.179141Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T21:14:27.620443Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Homem que vivia com ricos de Londres é acusado de planejar ataques para Irã",
+      "summary": "Mohammed Ali al-Hassani foi citado em uma denúncia federal nos Estados Unidos no mês passado, acusado de orquestrar uma tentativa de atentado terrorista contra base aérea britânica utilizada pelos militares americanos, além de ações contra alvos judaicos em Londres e em outras cidades europeias",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/homem-que-vivia-com-ricos-de-londres-e-acusado-de-planejar-ataques-para-ira/",
+      "published_on": "08/12/2026 17:11 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Base-aerea-de-Fairford-no-Reino-Unido.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
       "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
       "published_on": "08/12/2026 15:37 (Boa Vista)",
       "image": "https://s.france24.com/media/display/a510983e-f33c-11f1-9791-bb901a9e300d/w:1024/p:16x9/EN-20261208-200408-200800-CS-01.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A AfD assume o poder em parte da Alemanha, uma estreia para um partido de extrema-direita desde a Segunda Guerra Mundial",
-      "summary": "A Alternativa para a Alemanha, ou AfD, conquistou o cargo de primeiro-ministro do pequeno estado da Saxônia-Anhalt, rompendo com oito décadas de domínio dos partidos de centro na política estadual e federal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "published_on": "08/12/2026 13:18 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
