@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T14:29:56.941539Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T14:35:48.488751Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
+      "summary": "Maroun Kairouz, do Fórum Econômico Mundial, disse à Euronews no Fórum de Doha que o diálogo é essencial em um mundo cada vez mais fragmentado e que a economia global tem se tornado propensa a choques desde a década de 1970.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
+      "published_on": "08/12/2026 10:32 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/53/54/696x392_cmsv2_e55f4e9f-93d5-5c4b-ad00-2d8355f3a05f-10025354.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
       "summary": "Os opositores tentaram impedir que a AfD formasse seu primeiro governo regional na Saxônia-Anhalt.",
@@ -54,19 +67,6 @@
       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
       "published_on": "08/12/2026 05:14 (Boa Vista)",
       "image": "https://static.dw.com/image/80164265_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Vietnã revela planos para a Trump Tower após o anúncio de novas tarifas",
-      "summary": "O anúncio dos planos para uma Trump Tower em Hanói ocorreu semanas após os EUA terem afirmado que planejavam impor tarifas de 35% sobre as importações vietnamitas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
-      "published_on": "08/12/2026 06:41 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/dcf55f22-dcbd-47f5-8e07-c30079339ca2/thumbnail/1200x630/5e03feb122a9560d65e650e950b0c294/gettyimages-2210024037.jpg",
       "selection": "automatic"
     },
     {
