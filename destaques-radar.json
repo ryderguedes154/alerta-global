@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T09:52:57.543499Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T09:58:27.894550Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Ucrânia: Zelenskyy diz que 'pressão' dos EUA sobre a Rússia pode parar a guerra",
+      "summary": "Zelenskyy disse em Londres que a Rússia estava no seu “ponto mais fraco” em anos no campo de batalha. DW tem o que há de mais recente.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+      "published_on": "08/12/2026 05:14 (Boa Vista)",
+      "image": "https://static.dw.com/image/80164265_6.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Guerra na Ucrânia: ataques russos atingem infraestruturas vitais de Kiev",
       "summary": "Além das redes de eletricidade e aquecimento, Moscou agora está visando os pontos neurálgicos dos sistemas de água potável e saneamento da capital ucraniana, gerando temores de uma crise sanitária no meio do inverno.",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
       "published_on": "08/12/2026 02:02 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796709742.jpg?resize=1920%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelensky: A Rússia está \"agora no seu ponto mais fraco no campo de batalha em anos\", enquanto o Reino Unido promete mísseis de longo alcance",
-      "summary": "O presidente ucraniano, Volodymyr Zelensky, disse em Londres na segunda-feira que a Rússia está \"agora no seu ponto mais fraco no campo de batalha em anos\", enquanto pedia aos Estados Unidos que pressionassem Moscou para pôr fim à guerra. O primeiro-ministro do Reino Unido, Andy Burnham, anunciou que uma nova remessa de mísseis Storm Shadow de fabricação bri",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
-      "published_on": "07/12/2026 17:44 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/71742e50-f283-11f1-b177-bb901a9e300d/w:1024/p:16x9/EN-20261207-220348-220959-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "FTSE 100 atinge novo recorde histórico; A demanda por IA leva o superávit comercial da China a um recorde – negócios ao vivo",
+      "summary": "Cobertura contínua das últimas notícias económicas e financeiras A IA está a levantar preocupações sobre a segurança digital: diga-nos como está a reagir Outros índices de ações europeus também subiram esta manhã, elevando o Stoxx 600 pan-europeu em 0,45%. Dan Coatsworth, chefe de mercados da AJ Bell, diz que os mercados europeus e asiáticos estão avançando:",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "published_on": "08/12/2026 05:44 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=21b587b443771fc2abbf2503917b55ee",
+      "selection": "automatic"
+    },
+    {
       "title": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
       "summary": "Estudo da Embrapa traça cenários para o setor sucroenergético até 2050 e aponta oportunidades de diversificação das receitas das usinas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://www.cnnbrasil.com.br/agro/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira/",
       "published_on": "08/12/2026 03:30 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-14-de-mai.-de-2026-11_00_20.png?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "A Reserva Federal prepara-se para aumentar as taxas enquanto Trump regressa à luta para as baixar",
-      "summary": "Vários governadores estão apostando em mais aumentos nas taxas no próximo ano. O Fed enfrenta um mercado de trabalho que mostra sinais mistos e inflação persistente",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-      "published_on": "08/12/2026 00:30 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/HCQ7YIJL2RNLNMJC5P6HJS3WHA.jpg?auth=5153385692dd634b127a4cf9861903f37b67f17d61828753c60e9bde9f8d866d",
       "selection": "automatic"
     },
     {
