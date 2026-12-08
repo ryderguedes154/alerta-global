@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T11:34:16.734834Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T11:39:30.725326Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Rússia exibe mísseis e helicóptero militar em feira na China",
+      "summary": "Fabricantes estatais russas apresentaram novos sistemas de defesa aérea durante o maior evento de aviação do país asiático, que conta com delegação americana",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/russia-exibe-misseis-e-helicoptero-militar-em-feira-na-china/",
+      "published_on": "08/12/2026 07:26 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/China-revela-soldado-robo.png?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "\"O aumento dos gastos militares na Europa, incentivado por Donald Trump, beneficia sobretudo as empresas do continente, o que não era o objetivo pretendido pela Casa Branca\"",
       "summary": "Os fabricantes europeus de armas tiveram um desempenho melhor do que muitos de seus concorrentes internacionais, de acordo com um estudo do Sipri. Os fabricantes dos países nórdicos, que reavaliaram a ameaça russa desde a invasão da Ucrânia, apresentam as taxas de crescimento mais sustentadas, observa Isabelle Chaperon, colunista da seção de Economia do jorn",
@@ -44,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Nova York: Manifestantes exigem justiça após ataque fatal no metrô contra imigrante chinês",
-      "summary": "Cerca de 50 manifestantes reuniram-se em frente a um tribunal em Brooklyn, na segunda-feira, 7 de dezembro de 2026, exigindo justiça para Liang Jiecai, um imigrante chinês de 42 anos que morreu na sequência de um violento ataque no metro. Um suspeito de 17 anos foi indiciado por homicídio.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
-      "published_on": "08/12/2026 04:02 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/47/54/696x392_cmsv2_9e0b1ebb-a443-5a93-ad16-62a6a8b4c34d-10024754.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Vietnã revela planos para a Trump Tower após o anúncio de novas tarifas",
       "summary": "O anúncio dos planos para uma Trump Tower em Hanói ocorreu semanas após os EUA terem afirmado que planejavam impor tarifas de 35% sobre as importações vietnamitas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +93,6 @@
       "url": "https://www.cnnbrasil.com.br/agro/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira/",
       "published_on": "08/12/2026 03:30 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-14-de-mai.-de-2026-11_00_20.png?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "LG suspende produção em fábricas do mundo após ataque hacker",
-      "summary": "LG suspende produção em todas as fábricas do mundo depois de detectar ataque cibernético A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira (7) que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de computadores. A empresa, que fornece baterias para grandes montado",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
-      "published_on": "07/12/2026 02:39 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
       "selection": "automatic"
     }
   ]
