@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T06:01:11.416862Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T06:06:22.904627Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Trump exige ‘retribuição’ por ataque fatal no metrô",
+      "summary": "O presidente dos EUA, Donald Trump, chamou um suspeito de assassinato de 13 anos de “animal” no espancamento fatal de um chef chinês em Nova York.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+      "published_on": "08/12/2026 02:02 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796709742.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
     {
       "title": "Guerra no Irã ao vivo: Trump diz que os EUA \"não precisam mais lidar\" com Teerã",
       "summary": "Os comentários surgem no momento em que o Irã pede um acordo que garanta uma \"paz real\" e adverte que o país está preparado para revidar.",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
       "published_on": "07/12/2026 18:59 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelensky: A Rússia está \"agora no seu ponto mais fraco no campo de batalha em anos\", enquanto o Reino Unido promete mísseis de longo alcance",
-      "summary": "O presidente ucraniano, Volodymyr Zelensky, disse em Londres na segunda-feira que a Rússia está \"agora no seu ponto mais fraco no campo de batalha em anos\", enquanto pedia aos Estados Unidos que pressionassem Moscou para pôr fim à guerra. O primeiro-ministro do Reino Unido, Andy Burnham, anunciou que uma nova remessa de mísseis Storm Shadow de fabricação bri",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
-      "published_on": "07/12/2026 17:44 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/71742e50-f283-11f1-b177-bb901a9e300d/w:1024/p:16x9/EN-20261207-220348-220959-CS.jpg",
       "selection": "automatic"
     },
     {
