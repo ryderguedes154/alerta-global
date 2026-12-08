@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T21:30:00.392399Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T21:35:09.898728Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -41,6 +41,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/homem-que-vivia-com-ricos-de-londres-e-acusado-de-planejar-ataques-para-ira/",
       "published_on": "08/12/2026 17:11 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Base-aerea-de-Fairford-no-Reino-Unido.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Por que a França está a apostar milhares de milhões na energia nuclear no meio da crise energética da Europa",
+      "summary": "Macron quer reduzir a dependência da França dos combustíveis fósseis, mas o primeiro novo reactor está a mais de uma década de distância.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "published_on": "08/12/2026 17:09 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18532a1a93-1796756266.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
       "published_on": "08/12/2026 10:36 (Boa Vista)",
       "image": "https://static.dw.com/image/80153022_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Executivo ligado à Megaspeed acusado de desviar chips da Nvidia no valor de bilhões para a China",
-      "summary": "A Megaspeed é uma empresa de Singapura que está no centro do escândalo em curso envolvendo a Nvidia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 14:58 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
       "selection": "automatic"
     }
   ]
