@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T15:02:15.904506Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T15:07:34.257711Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -26,21 +26,8 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 09:44 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia exibe mísseis e helicóptero militar em feira na China",
-      "summary": "Fabricantes estatais russas apresentaram novos sistemas de defesa aérea durante o maior evento de aviação do país asiático, que conta com delegação americana",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-exibe-misseis-e-helicoptero-militar-em-feira-na-china/",
-      "published_on": "08/12/2026 07:26 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/China-revela-soldado-robo.png?w=200",
+      "published_on": "08/12/2026 11:00 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "selection": "automatic"
     },
     {
@@ -67,6 +54,19 @@
       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
       "published_on": "08/12/2026 05:14 (Boa Vista)",
       "image": "https://static.dw.com/image/80164265_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Nova York: Manifestantes exigem justiça após ataque fatal no metrô contra imigrante chinês",
+      "summary": "Cerca de 50 manifestantes reuniram-se em frente a um tribunal em Brooklyn, na segunda-feira, 7 de dezembro de 2026, exigindo justiça para Liang Jiecai, um imigrante chinês de 42 anos que morreu na sequência de um violento ataque no metro. Um suspeito de 17 anos foi indiciado por homicídio.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
+      "published_on": "08/12/2026 04:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/47/54/696x392_cmsv2_9e0b1ebb-a443-5a93-ad16-62a6a8b4c34d-10024754.jpg",
       "selection": "automatic"
     },
     {
