@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T09:37:07.286899Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T09:42:24.486549Z",
+  "status": "checado",
   "items": [
     {
       "title": "A AfD da Alemanha disputa o primeiro governo estadual de extrema-direita desde a Segunda Guerra Mundial – Europa ao vivo",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "published_on": "08/12/2026 05:18 (Boa Vista)",
+      "published_on": "08/12/2026 05:27 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/1957c51d1589629b276759c9f78cb3f08d87e247/410_0_3340_2672/master/3340.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=a2e35a0301c3663044f191abf781dbbf",
       "selection": "automatic"
     },
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Sites da gigante varejista Woolworths caem após nova suspeita de ataque cibernético",
-      "summary": "Isso ocorre dias depois de a empresa afirmar que um banco de dados com informações de 14 milhões de clientes foi violado.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 02:52 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
       "summary": "Estudo da Embrapa traça cenários para o setor sucroenergético até 2050 e aponta oportunidades de diversificação das receitas das usinas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,6 +80,19 @@
       "url": "https://www.cnnbrasil.com.br/agro/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira/",
       "published_on": "08/12/2026 03:30 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-14-de-mai.-de-2026-11_00_20.png?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "A Reserva Federal prepara-se para aumentar as taxas enquanto Trump regressa à luta para as baixar",
+      "summary": "Vários governadores estão apostando em mais aumentos nas taxas no próximo ano. O Fed enfrenta um mercado de trabalho que mostra sinais mistos e inflação persistente",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+      "published_on": "08/12/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/HCQ7YIJL2RNLNMJC5P6HJS3WHA.jpg?auth=5153385692dd634b127a4cf9861903f37b67f17d61828753c60e9bde9f8d866d",
       "selection": "automatic"
     },
     {
