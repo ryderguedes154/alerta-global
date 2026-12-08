@@ -1,7 +1,7 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T19:00:57.414305Z",
+  "checked_at": "2026-12-08T19:06:52.072148Z",
   "status": "checado",
   "items": [
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "EUA acusam executivo de ajudar Megaspeed a desviar chips da Nvidia para a China",
-      "summary": "Um executivo foi acusado de trabalhar em nome da Megaspeed para desviar chips da Nvidia, na primeira acusação criminal desde as revelações do caso do presidente-executivo da Nvidia com um suposto recurso de inteligência chinês.",
+      "title": "Executivo ligado à Megaspeed acusado de desviar chips da Nvidia no valor de bilhões para a China",
+      "summary": "A Megaspeed é uma empresa de Singapura que está no centro do escândalo em curso envolvendo a Nvidia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-      "published_on": "08/12/2026 14:10 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published_on": "08/12/2026 14:58 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
       "selection": "automatic"
     }
   ]
