@@ -1,9 +1,22 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T01:05:09.292165Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T01:10:36.330901Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Guerra do Irã ao vivo: Teerã quer um acordo de “paz real”; míssil abatido sobre Riade",
+      "summary": "O principal diplomata do Irão apela a um acordo que garanta a “paz real” e alerta que o país está preparado para reagir duramente.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "published_on": "07/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-07T092036Z_1799267026_RC2W2PAMTE65_RTRMADP_3_IRAN-CRISIS-1796687250.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
     {
       "title": "Trump ameaça a ajuda à Ucrânia e faz mudanças militares devido à disputa orçamentária com os democratas",
       "summary": "Os democratas sugeriram que tentarão suspender o financiamento para a guerra no Irã nas próximas negociações orçamentárias.",
@@ -28,19 +41,6 @@
       "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
       "published_on": "07/12/2026 17:44 (Boa Vista)",
       "image": "https://s.france24.com/media/display/71742e50-f283-11f1-b177-bb901a9e300d/w:1024/p:16x9/EN-20261207-220348-220959-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Um dos últimos Navajo Code Talkers da Segunda Guerra Mundial morre",
-      "summary": "Thomas Begay foi um entre centenas de homens navajos que usaram sua língua para criar e implantar um código que os japoneses não conseguiam decifrar.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-      "published_on": "07/12/2026 07:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg",
       "selection": "automatic"
     },
     {
