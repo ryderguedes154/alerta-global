@@ -1,7 +1,7 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T19:38:21.249354Z",
+  "checked_at": "2026-12-08T19:43:34.731734Z",
   "status": "checado",
   "items": [
     {
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Bessent ameaça Irã com resposta “devastadora” caso ataque tropas dos EUA",
-      "summary": "Em agosto, o Departamento do Tesouro ampliou as sanções contra os setores de aviação, ativos digitais, ouro, transporte marítimo e tecnologia do Irã",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/bessent-ameaca-ira-com-resposta-devastadora-caso-ataque-tropas-dos-eua/",
-      "published_on": "08/12/2026 11:37 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/bessent-tesouro-estados-unidos.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Reino Unido recebe o primeiro carregamento de gás embarcado desde a guerra no Irã",
       "summary": "O Reino Unido recebeu sua primeira remessa de gás do Catar carregada desde o início da guerra no Irã, à medida que mais navios saíram da principal rota de navegação, o Estreito de Ormuz.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "published_on": "08/12/2026 14:58 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+      "selection": "automatic"
+    },
+    {
+      "title": "Caso Nvidia: intermediário Megaspeed indiciado nos Estados Unidos por contrabandear chips para a China",
+      "summary": "Jensen Huang, CEO da Nvidia, sempre disse não acreditar que a Megaspeed pudesse ter ajudado a fornecer chips para clientes chineses. A acusação não implica a gigante americana de chips, mas sim intermediários que agiram nas sombras.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
+      "published_on": "08/12/2026 15:19 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/08/0/0/4999/3333/1440/960/60/0/2ede7e9_ftp-1-s2kq0ppxgvnv-2026-12-08t190012z-349653250-rc2i0pals0v9-rtrmadp-3-usa-justice-nvidia.JPG",
       "selection": "automatic"
     }
   ]
