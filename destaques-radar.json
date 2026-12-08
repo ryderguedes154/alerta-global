@@ -1,9 +1,22 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T10:03:44.307430Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T10:09:42.306827Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "\"O aumento dos gastos militares na Europa, incentivado por Donald Trump, beneficia sobretudo as empresas do continente, o que não era o objetivo pretendido pela Casa Branca\"",
+      "summary": "Os fabricantes europeus de armas tiveram um desempenho melhor do que muitos de seus concorrentes internacionais, de acordo com um estudo do Sipri. Os fabricantes dos países nórdicos, que reavaliaram a ameaça russa desde a invasão da Ucrânia, apresentam as taxas de crescimento mais sustentadas, observa Isabelle Chaperon, colunista da seção de Economia do jorn",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/l-augmentation-des-depenses-militaires-en-europe-encouragee-par-donald-trump-profite-avant-tout-aux-entreprises-du-continent-ce-qui-n-etait-pas-le-but-recherche-par-la-maison-blanche_6819454_3234.html",
+      "published_on": "08/12/2026 06:03 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/30/1/0/6000/4000/1440/960/60/0/4971c15_ftp-1-l6crkvvywkcg-2026-11-30t145649z-1145964715-rc2eyoa5kj4h-rtrmadp-3-germany-defence-f-35.JPG",
+      "selection": "automatic"
+    },
     {
       "title": "Ucrânia: Zelenskyy diz que 'pressão' dos EUA sobre a Rússia pode parar a guerra",
       "summary": "Zelenskyy disse em Londres que a Rússia estava no seu “ponto mais fraco” em anos no campo de batalha. DW tem o que há de mais recente.",
@@ -18,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra na Ucrânia: ataques russos atingem infraestruturas vitais de Kiev",
-      "summary": "Além das redes de eletricidade e aquecimento, Moscou agora está visando os pontos neurálgicos dos sistemas de água potável e saneamento da capital ucraniana, gerando temores de uma crise sanitária no meio do inverno.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html",
-      "published_on": "08/12/2026 05:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/07/2/0/4000/2666/1440/960/60/0/f25b957_upload-1-70vkdxy4tori-sujet-eau-e-nergie-1.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Trump exige ‘retribuição’ por ataque fatal no metrô",
       "summary": "O presidente dos EUA, Donald Trump, chamou um suspeito de assassinato de 13 anos de “animal” no espancamento fatal de um chef chinês em Nova York.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,6 +41,19 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
       "published_on": "08/12/2026 02:02 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796709742.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Nova York: Manifestantes exigem justiça após ataque fatal no metrô contra imigrante chinês",
+      "summary": "Cerca de 50 manifestantes reuniram-se em frente a um tribunal em Brooklyn, na segunda-feira, 7 de dezembro de 2026, exigindo justiça para Liang Jiecai, um imigrante chinês de 42 anos que morreu na sequência de um violento ataque no metro. Um suspeito de 17 anos foi indiciado por homicídio.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
+      "published_on": "08/12/2026 04:02 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/47/54/696x392_cmsv2_9e0b1ebb-a443-5a93-ad16-62a6a8b4c34d-10024754.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
       "published_on": "07/12/2026 13:27 (Boa Vista)",
       "image": "https://static.dw.com/image/80152330_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "FTSE 100 atinge novo recorde histórico; A demanda por IA leva o superávit comercial da China a um recorde – negócios ao vivo",
-      "summary": "Cobertura contínua das últimas notícias económicas e financeiras A IA está a levantar preocupações sobre a segurança digital: diga-nos como está a reagir Outros índices de ações europeus também subiram esta manhã, elevando o Stoxx 600 pan-europeu em 0,45%. Dan Coatsworth, chefe de mercados da AJ Bell, diz que os mercados europeus e asiáticos estão avançando:",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-      "published_on": "08/12/2026 05:44 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/d94b469c1981cebf947e7879da7b35be43372d0b/0_0_4873_3899/master/4873.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=21b587b443771fc2abbf2503917b55ee",
       "selection": "automatic"
     },
     {
