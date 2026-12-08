@@ -1,8 +1,8 @@
 {
   "edition": "07/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T03:02:01.451083Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T03:07:36.803847Z",
+  "status": "checado",
   "items": [
     {
       "title": "Guerra no Irã ao vivo: Trump diz que os EUA \"não precisam mais lidar\" com Teerã",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Nestlé investiga possível ataque hacker após onda de incidentes pelo mundo",
-      "summary": "Companhia informou que mantém as operações normais e tem especialistas terceirizados apurando o caso",
+      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
+      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nestle-investiga-possivel-ataque-hacker-apos-onda-de-incidentes-pelo-mundo/",
-      "published_on": "07/12/2026 17:14 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/19554_A7C69BF7D1C050B3.jpg?w=200",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
+      "published_on": "07/12/2026 02:16 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
       "selection": "automatic"
     }
   ]
