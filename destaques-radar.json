@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T13:47:36.794064Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T13:52:53.144845Z",
+  "status": "checado",
   "items": [
     {
       "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
@@ -13,8 +13,8 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 07:53 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+      "published_on": "08/12/2026 09:44 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg",
       "selection": "automatic"
     },
     {
@@ -83,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
-      "summary": "Estudo da Embrapa traça cenários para o setor sucroenergético até 2050 e aponta oportunidades de diversificação das receitas das usinas",
+      "title": "LG suspende produção em fábricas do mundo após ataque hacker",
+      "summary": "LG suspende produção em todas as fábricas do mundo depois de detectar ataque cibernético A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira (7) que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de computadores. A empresa, que fornece baterias para grandes montado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
+      "category": "Segurança cibernética",
       "region": "Global",
       "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/agro/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira/",
-      "published_on": "08/12/2026 03:30 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-14-de-mai.-de-2026-11_00_20.png?w=200",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
+      "published_on": "07/12/2026 02:39 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
       "selection": "automatic"
     }
   ]
