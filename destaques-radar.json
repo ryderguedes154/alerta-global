@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T11:13:24.730249Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T11:18:38.820575Z",
+  "status": "checado",
   "items": [
     {
       "title": "\"O aumento dos gastos militares na Europa, incentivado por Donald Trump, beneficia sobretudo as empresas do continente, o que não era o objetivo pretendido pela Casa Branca\"",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Maçaricos-comuns têm um ano recorde, apesar do clima extremo",
-      "summary": "O número de maçaricos-reais diminuiu devido a décadas de perda de habitat e mudanças nas práticas agrícolas.",
+      "title": "LG suspende produção em fábricas do mundo após ataque hacker",
+      "summary": "LG suspende produção em todas as fábricas do mundo depois de detectar ataque cibernético A fabricante sul-coreana de baterias LG Energy Solution informou nesta segunda-feira (7) que suspendeu a produção em todas as suas fábricas no mundo após detectar um ataque cibernético em seus sistemas de computadores. A empresa, que fornece baterias para grandes montado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "07/12/2026 02:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/192c/live/0b46f450-5c29-11f1-83df-7ff121e1b4a5.jpg",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-suspende-producao-em-todas-as-fabricas-do-mundo-apos-ataque-hacker.ghtml",
+      "published_on": "07/12/2026 02:39 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/nY3gHFbaXy8pPNkH2nvTf6CWSQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/x/zL3AiASnGhB1DVDDmTiA/ap26341138140440.jpg",
       "selection": "automatic"
     }
   ]
