@@ -1,8 +1,8 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T20:42:03.877341Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T20:47:33.449478Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "published_on": "08/12/2026 12:56 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
+      "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+      "published_on": "08/12/2026 16:29 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -57,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Reino Unido recebe o primeiro carregamento de gás embarcado desde a guerra no Irã",
-      "summary": "O Reino Unido recebeu sua primeira remessa de gás do Catar carregada desde o início da guerra no Irã, à medida que mais navios saíram da principal rota de navegação, o Estreito de Ormuz.",
+      "title": "EUA sancionam rede global que afirma ter ajudado a transportar petróleo iraniano na última tática de pressão econômica",
+      "summary": "WASHINGTON (AP) – O secretário do Tesouro, Scott Bessent, anunciou terça-feira que uma rede global dos chamados facilitadores de transporte marítimo ilícito é o mais recente alvo da campanha económica de meses da administração Trump contra o Irão. O Tesouro impôs sanções a um ex-legislador regional ucraniano que…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "GB",
-      "source": "Sky News",
-      "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
-      "published_on": "08/12/2026 09:40 (Boa Vista)",
-      "image": "https://e3.365dm.com/26/03/1920x1080/skynews-ras-laffan-qatar_7186328.jpg?20260308185015",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "08/12/2026 11:04 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/2276a7a82fb7876a7822746a7b73e0fb2b79922a/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "published_on": "08/12/2026 14:58 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
-      "selection": "automatic"
-    },
-    {
-      "title": "Caso Nvidia: intermediário Megaspeed indiciado nos Estados Unidos por contrabandear chips para a China",
-      "summary": "Jensen Huang, CEO da Nvidia, sempre disse não acreditar que a Megaspeed pudesse ter ajudado a fornecer chips para clientes chineses. A acusação não implica a gigante americana de chips, mas sim intermediários que agiram nas sombras.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
-      "published_on": "08/12/2026 15:19 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/08/0/0/4999/3333/1440/960/60/0/2ede7e9_ftp-1-s2kq0ppxgvnv-2026-12-08t190012z-349653250-rc2i0pals0v9-rtrmadp-3-usa-justice-nvidia.JPG",
       "selection": "automatic"
     }
   ]
