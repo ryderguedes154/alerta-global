@@ -1,22 +1,9 @@
 {
   "edition": "08/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-08T18:02:02.975056Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-08T18:07:19.666575Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Importações de petróleo pela China em novembro voltam aos níveis pré-guerra",
-      "summary": "Volume diário registrou alta de 24% em novembro impulsionado por cargas do Oriente Médio e recomposição de estoques comerciais",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/importacoes-de-petroleo-pela-china-em-novembro-voltam-aos-niveis-pre-guerra/",
-      "published_on": "08/12/2026 10:46 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXNPEMA91BE-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
       "summary": "Maroun Kairouz, do Fórum Econômico Mundial, disse à Euronews no Fórum de Doha que o diálogo é essencial em um mundo cada vez mais fragmentado e que a economia global tem se tornado propensa a choques desde a década de 1970.",
@@ -83,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Reino Unido recebe o primeiro carregamento de gás embarcado desde a guerra no Irã",
+      "summary": "O Reino Unido recebeu sua primeira remessa de gás do Catar carregada desde o início da guerra no Irã, à medida que mais navios saíram da principal rota de navegação, o Estreito de Ormuz.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "Sky News",
+      "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
+      "published_on": "08/12/2026 09:40 (Boa Vista)",
+      "image": "https://e3.365dm.com/26/03/1920x1080/skynews-ras-laffan-qatar_7186328.jpg?20260308185015",
+      "selection": "automatic"
+    },
+    {
       "title": "Sérvia: corrida presidencial silenciosa após um terremoto político",
       "summary": "Poucas semanas depois da mudança radical provocada pela vitória da Lista de Estudantes nas eleições parlamentares, a Sérvia prepara-se para escolher um novo presidente – sem nada da euforia que acompanhou as eleições de Outubro.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -104,8 +104,8 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 13:10 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg",
+      "published_on": "08/12/2026 13:54 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
       "selection": "automatic"
     }
   ]
