@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T20:29:30.456879Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T20:34:38.954061Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -28,6 +28,19 @@
       "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
       "published_on": "09/12/2026 05:31 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Diretor de saúde da ONU pede à ONU que exija uma trégua para combater a epidemia de Ebola no Congo",
+      "summary": "NAÇÕES UNIDAS (AP) — O diretor-geral da Organização Mundial da Saúde pediu nesta quarta-feira ao Conselho de Segurança da ONU que exija uma trégua de pelo menos seis meses no leste do Congo, devastado por conflitos, para ajudar a combater a epidemia de Ebola, que está piorando no país. \"O maior obstáculo para controlar esta epidemia é...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "09/12/2026 16:23 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/50d2daf253ffc023ce77368dd52854a141fee9da/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "published_on": "09/12/2026 07:45 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=325da3fdb9c26ceb0cea4e97e7219742",
-      "selection": "automatic"
-    },
-    {
-      "title": "Em menos de 2 anos, Trump deporta 30 mil imigrantes para países com os quais não têm ligação",
-      "summary": "Deportações feitas pelos EUA para países terceiros Arte/g1 Quase 30 mil imigrantes foram enviados pelo governo de Donald Trump a países que não são os de origem desde janeiro de 2025, segundo um relatório da organização Refugees International em parceria com a Human Rights First. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O levantamento, pub",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml",
-      "published_on": "09/12/2026 02:00 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/fOViUwvDdqcG71wIixXkv2yfldk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/h/xaHjPpQBWuSIJI4fqfqw/261207-info-imigrantes-deportados.jpg",
       "selection": "automatic"
     }
   ]
