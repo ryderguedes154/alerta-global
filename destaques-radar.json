@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T17:05:53.125259Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T17:11:10.571960Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Irã fecha escritórios, escolas e centros públicos devido à escassez de gás e epidemia de gripe",
-      "summary": "A República Islâmica decreta dia festivo em todo o país, forçada pela necessidade de poupar combustível",
+      "title": "Números de Seguro Nacional roubados no ciberataque à Hargreaves Lansdown",
+      "summary": "Outras informações pessoais, incluindo nomes e datas de nascimento, foram comprometidas no incidente.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-09/iran-cierra-oficinas-colegios-y-centros-publicos-por-la-escasez-de-gas-y-la-epidemia-de-gripe.html",
-      "published_on": "09/12/2026 07:06 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/XRVLEISJNNMWZCHW7Q2PG6IYEU.jpg?auth=91263b89052161759fbda8b773d6b360eacab16de87555b2f2f462da52c9348e",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "published_on": "09/12/2026 12:59 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
       "selection": "automatic"
     }
   ]
