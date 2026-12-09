@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T16:48:41.282250Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T16:53:55.830742Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Irã fecha para enfrentar crise de gripe e energia",
+      "summary": "O anúncio improvisado de um feriado nacional sublinhou os desafios que o país enfrenta ao entrar no inverno.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "published_on": "09/12/2026 12:46 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Irã ordena paralisação nacional para economizar energia em meio à escassez de combustível",
       "summary": "O Irã implementou uma paralisação nacional em meio a repetidos apelos das autoridades iranianas para economizar gás antes do inverno.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
       "published_on": "09/12/2026 11:15 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/e4e97ced-7ca7-4c24-87c9-92d22df3b34f/thumbnail/1200x630/46539c201843856d25c0cfe8456a1a8e/whatsapp-image-2026-12-09-at-11-45-25-1.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã fecha para enfrentar crise de gripe e energia",
-      "summary": "O anúncio improvisado de um feriado nacional sublinhou os desafios que o país enfrenta ao entrar no inverno.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-      "published_on": "09/12/2026 08:11 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -91,7 +91,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "published_on": "09/12/2026 12:17 (Boa Vista)",
+      "published_on": "09/12/2026 12:37 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=92d23642974872af8165cad2f88597c3",
       "selection": "automatic"
     },
