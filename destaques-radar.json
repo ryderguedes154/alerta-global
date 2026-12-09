@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T18:13:28.786621Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T18:18:38.471719Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -91,21 +91,21 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "published_on": "09/12/2026 12:37 (Boa Vista)",
+      "published_on": "09/12/2026 14:06 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/e31e77cf1534fd85c1ce5df27310666e42f43006/1075_259_3806_3046/master/3806.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=92d23642974872af8165cad2f88597c3",
       "selection": "automatic"
     },
     {
-      "title": "Números de Seguro Nacional roubados no ciberataque à Hargreaves Lansdown",
-      "summary": "Outras informações pessoais, incluindo nomes e datas de nascimento, foram comprometidas no incidente.",
+      "title": "Juízes da Suprema Corte manifestam preocupação com a política de Trump de deportar imigrantes para países terceiros",
+      "summary": "Mais de 29 mil imigrantes foram enviados para pelo menos 31 países que não são seus países de origem, segundo defensores. Tanto os juízes conservadores quanto os liberais da Suprema Corte manifestaram preocupações com o atual processo do governo Trump de deportar imigrantes para um \"terceiro país\" durante os argumentos orais na quarta-feira – mas pareciam in",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Geral",
       "region": "Global",
       "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "published_on": "09/12/2026 12:59 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+      "published_on": "09/12/2026 14:04 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/bc9bcc04034c2ba3ab6da9cd44fc9af7d901f7d1/847_541_2658_2126/master/2658.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=53ffd2ab30e5ff72b4c34497d25d8c55",
       "selection": "automatic"
     }
   ]
