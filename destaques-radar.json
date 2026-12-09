@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T05:02:24.888376Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T05:07:49.248673Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -15,6 +15,19 @@
       "url": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
       "published_on": "08/12/2026 10:32 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/02/53/54/696x392_cmsv2_e55f4e9f-93d5-5c4b-ad00-2d8355f3a05f-10025354.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Os cortes nos sistemas de vigilância capazes de conter a próxima pandemia colocam a Europa em risco",
+      "summary": "Um relatório do Instituto de Saúde Global de Barcelona (ISGlobal) alerta que a queda na ajuda internacional prejudica a vacinação e a detecção precoce de doenças, cuja transmissão pode atingir os europeus.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/planeta-futuro/2026-12-09/el-tijeretazo-a-los-sistemas-de-vigilancia-capaces-de-frenar-la-proxima-pandemia-pone-en-riesgo-a-europa.html",
+      "published_on": "09/12/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/TVUSTAJZ4NBIDIELVWPEB5SEQI.jpg?auth=1bad898a50bc2a1e134298f5b5b04fd3ba7f86a5ed0b61f3923fe3e31857cecc",
       "selection": "automatic"
     },
     {
@@ -31,16 +44,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra no Irã ao vivo: EUA endurecem sanções; 13 feridos em ataque à torre de Riade",
-      "summary": "Os EUA impõem novas sanções ao Irã enquanto os houthis disparam mísseis balísticos e de cruzeiro contra a Arábia Saudita, atingindo uma torre em Riade.",
+      "title": "Guerra na Ucrânia: Volodymyr Zelensky fica indignado por não ter sido convidado para o G20 em Miami e pergunta: \"Quem é o chefe? Trump ou Putin? \"",
+      "summary": "O líder ucraniano não mede palavras contra a complacência do presidente americano em relação a Moscou, que quer mostrar que ainda controla o jogo, apesar de seu enfraquecimento desde a derrota de seu partido nas eleições de meio de mandato.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html",
+      "published_on": "09/12/2026 01:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/08/0/0/6144/4096/1440/960/60/0/c85d073_ftp-1-znhhtx2wkabw-afp-d9tk64g.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A UE se prepara para revelar um \"botão de emergência\" em caso de guerra comercial com a China",
+      "summary": "Bruxelas prepara proibições de importação mais rápidas e regras para as cadeias de suprimentos a fim de reduzir a dependência da China.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "QA",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-      "published_on": "08/12/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261124__D8GC663__v4__HighRes__SaudiUrbanismRiyadh-1796275484.jpg?resize=1920%2C1440",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "published_on": "09/12/2026 00:45 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/07/2025-07-06T084220Z_1404828354_RC2VGFA3YAFX_RTRMADP_3_EUROPE-CHINA-TRADE-MEDICAL-1753243436.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -54,19 +80,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
       "published_on": "08/12/2026 19:32 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9395b99737db3c6bedbeaf3a39bcc346",
-      "selection": "automatic"
-    },
-    {
-      "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
-      "summary": "Os opositores tentaram impedir que a AfD formasse seu primeiro governo regional na Saxônia-Anhalt.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 12:56 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
       "published_on": "08/12/2026 16:29 (Boa Vista)",
       "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "EUA sancionam rede global que afirma ter ajudado a transportar petróleo iraniano na última tática de pressão econômica",
-      "summary": "WASHINGTON (AP) – O secretário do Tesouro, Scott Bessent, anunciou terça-feira que uma rede global dos chamados facilitadores de transporte marítimo ilícito é o mais recente alvo da campanha económica de meses da administração Trump contra o Irão. O Tesouro impôs sanções a um ex-legislador regional ucraniano que…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "08/12/2026 11:04 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/2276a7a82fb7876a7822746a7b73e0fb2b79922a/_large.jpeg",
       "selection": "automatic"
     }
   ]
