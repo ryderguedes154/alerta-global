@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T23:41:28.048308Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T23:46:42.232711Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Presidente da Colômbia diz que seu helicóptero foi alvo de ataque de drone",
+      "summary": "Uma mulher morta num incidente que Abelardo de la Espriella chamou de “ataque terrorista” na cidade de Pasto. O presidente da Colômbia, Abelardo de la Espriella, afirmou na quarta-feira que o seu helicóptero tinha sido alvo de um ataque de drone que deixou uma pessoa morta e outra gravemente ferida. Num vídeo publicado nas contas da presidência nas redes soc",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+      "published_on": "09/12/2026 19:29 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7741f11082b404e15d358a809fdf0391",
+      "selection": "automatic"
+    },
     {
       "title": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
       "summary": "Projeto acontece no momento em que Kiev busca intensificar a pressão sobre Moscou para que encerre a guerra, disparando contra a Rússia",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
       "published_on": "09/12/2026 18:26 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
-      "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-      "published_on": "09/12/2026 17:38 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "‘Altamente provável’ que o Irã esteja por trás do ataque cibernético a uma empresa do Reino Unido, diz o ministro da segurança",
-      "summary": "Dan Jarvis diz que atores estatais provavelmente realizaram uma campanha global em julho que supostamente atingiu a usina de energia britânica A política do Reino Unido ao vivo – últimas atualizações O Irã provavelmente esteve por trás de um ataque cibernético que atingiu uma empresa do Reino Unido em julho como parte de uma campanha internacional de hackers",
+      "title": "O Federal Reserve aumenta as taxas de juros apesar das pressões de Trump e prevê mais aumentos em 2027",
+      "summary": "O Fed concorda por unanimidade em aumentar o preço do dinheiro em um quarto de ponto após a Casa Branca pedir sua redução",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Geral",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-      "published_on": "09/12/2026 07:45 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=325da3fdb9c26ceb0cea4e97e7219742",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+      "published_on": "09/12/2026 15:00 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/M3ECNS3A25I2DNBJGQQ5EA7ZEI.jpg?auth=f03a501b2bd94df1409774c0a6c9407498088f8610f03ab7fc18cdd6117f6021",
       "selection": "automatic"
     }
   ]
