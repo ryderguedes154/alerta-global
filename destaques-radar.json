@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T13:44:38.947444Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T13:49:51.420187Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -41,19 +41,6 @@
       "url": "https://apnews.com/article/korea-south-north-launch-projectile-65dd6b7732aff84d1dcbe4ee7421bd8f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 03:47 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/8c4e0f83e43892982667f25eb39cf564d108a868/_xlarge.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os cortes nos sistemas de vigilância capazes de conter a próxima pandemia colocam a Europa em risco",
-      "summary": "Um relatório do Instituto de Saúde Global de Barcelona (ISGlobal) alerta que a queda na ajuda internacional prejudica a vacinação e a detecção precoce de doenças, cuja transmissão pode atingir os europeus.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/planeta-futuro/2026-12-09/el-tijeretazo-a-los-sistemas-de-vigilancia-capaces-de-frenar-la-proxima-pandemia-pone-en-riesgo-a-europa.html",
-      "published_on": "09/12/2026 00:30 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/TVUSTAJZ4NBIDIELVWPEB5SEQI.jpg?auth=1bad898a50bc2a1e134298f5b5b04fd3ba7f86a5ed0b61f3923fe3e31857cecc",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "published_on": "09/12/2026 07:45 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=325da3fdb9c26ceb0cea4e97e7219742",
+      "selection": "automatic"
+    },
+    {
+      "title": "Finlândia anuncia acordo de ajuda à Ucrânia em meio ao aumento militar russo na fronteira",
+      "summary": "A Finlândia anunciou um novo pacote de ajuda militar à Ucrânia no valor de centenas de milhões de euros. Isto ocorre no meio de um crescente aumento militar russo perto da fronteira nordeste da OTAN. Imagens de satélite recolhidas pela Reuters revelam a escala da expansão, com obras em curso em cinco locais perto da fronteira finlandesa.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
+      "published_on": "09/12/2026 05:57 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/7fdaa73e-f3b5-11f1-8a22-7347ce762d59/w:1024/p:16x9/EN-20261209-101102-101249-CS.jpg",
       "selection": "automatic"
     }
   ]
