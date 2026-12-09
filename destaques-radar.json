@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T22:44:22.965203Z",
+  "checked_at": "2026-12-09T22:49:33.244339Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Uma pessoa morreu em um ataque de drone que, segundo o presidente colombiano, teve ele como alvo",
+      "summary": "Abelardo de la Espriella alegou que um drone destinado ao seu helicóptero caiu, deixando uma mulher morta.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "published_on": "09/12/2026 18:26 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
       "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
@@ -54,19 +67,6 @@
       "url": "https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 16:23 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/50d2daf253ffc023ce77368dd52854a141fee9da/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Congresso dos EUA abandona plano para estreitar laços militares com Israel",
-      "summary": "Projeto de Lei de Autorização de Defesa Nacional deste ano não continha disposições para integrar as forças americanas e israelenses",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/congresso-dos-eua-abandona-plano-para-estreitar-lacos-militares-com-israel/",
-      "published_on": "09/12/2026 16:06 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/1-eisenkot-netanyahu.jpg?w=200",
       "selection": "automatic"
     },
     {
