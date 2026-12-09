@@ -1,9 +1,35 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T16:11:44.845245Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T16:17:04.884658Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Os EUA impõem sanções a uma rede global que, segundo eles, ajudou a transportar petróleo iraniano na mais recente tática de pressão econômica",
+      "summary": "WASHINGTON (AP) — O Secretário do Tesouro, Scott Bessent, anunciou na terça-feira que uma rede global de chamados facilitadores de transporte marítimo ilícito é o mais recente alvo da campanha econômica de vários meses do governo Trump contra o Irã. O Departamento do Tesouro impôs sanções a um ex-legislador regional ucraniano que...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "08/12/2026 11:04 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/2276a7a82fb7876a7822746a7b73e0fb2b79922a/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
+      "summary": "Maroun Kairouz, do Fórum Econômico Mundial, disse à Euronews no Fórum de Doha que o diálogo é essencial em um mundo cada vez mais fragmentado e que a economia global tem se tornado propensa a choques desde a década de 1970.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
+      "published_on": "08/12/2026 10:32 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/53/54/696x392_cmsv2_e55f4e9f-93d5-5c4b-ad00-2d8355f3a05f-10025354.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
       "summary": "KYIV, Ucrânia (AP) – O principal comandante militar da Rússia disse na quarta-feira que as forças de Moscou estão se aproximando da principal cidade de Zaporizhzhia, no sul da Ucrânia, e o presidente russo, Vladimir Putin, prometeu capturar mais terras ucranianas no leste do país. Enquanto isso, Washington está tentando…",
@@ -44,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Irã ordena paralisação nacional para economizar energia em meio à escassez de combustível",
-      "summary": "O Irã implementou uma paralisação nacional em meio a repetidos apelos das autoridades iranianas para economizar gás antes do inverno.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
-      "published_on": "09/12/2026 11:15 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/e4e97ced-7ca7-4c24-87c9-92d22df3b34f/thumbnail/1200x630/46539c201843856d25c0cfe8456a1a8e/whatsapp-image-2026-12-09-at-11-45-25-1.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Irã fecha para enfrentar crise de gripe e energia",
       "summary": "O anúncio improvisado de um feriado nacional sublinhou os desafios que o país enfrenta ao entrar no inverno.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "published_on": "09/12/2026 07:45 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=325da3fdb9c26ceb0cea4e97e7219742",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump pressiona Fed para corte de juros e afirma que “não há inflação”",
-      "summary": "Assessora enviou mensagem aos governadores do Federal Reserve repetindo publicação de Trump no Truth Social pedindo redução das taxas de juros",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/trump-pressiona-fed-para-corte-de-juros-e-afirma-que-nao-ha-inflacao/",
-      "published_on": "09/12/2026 11:55 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/OGT1796b-e1787275846575.jpg?w=200",
       "selection": "automatic"
     },
     {
