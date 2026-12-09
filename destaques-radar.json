@@ -1,7 +1,7 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T20:18:31.188246Z",
+  "checked_at": "2026-12-09T20:23:49.874026Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Congresso dos EUA abandona plano para estreitar laços militares com Israel",
+      "summary": "Projeto de Lei de Autorização de Defesa Nacional deste ano não continha disposições para integrar as forças americanas e israelenses",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/congresso-dos-eua-abandona-plano-para-estreitar-lacos-militares-com-israel/",
+      "published_on": "09/12/2026 16:06 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/1-eisenkot-netanyahu.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Fed aumenta as taxas de juros enquanto Trump exige um corte – eis o que isso significa",
       "summary": "As decisões sobre taxas de juros do Federal Reserve afetam tudo, desde hipotecas a empréstimos para automóveis",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/video-cidade-da-russia-enfrenta-incendios-apos-ataque-ucraniano/",
       "published_on": "09/12/2026 15:25 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/ATAQUE_KIEV_SERVICO-SEGURANCA.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra na Ucrânia: Vladimir Putin faz da “libertação de Donetsk” uma prioridade, segundo o Ministério da Defesa russo",
-      "summary": "Depois de uma reunião com Valery Gerasimov, chefe do Estado-Maior das forças armadas russas, o presidente russo designou “a libertação completa da ‘República Popular de Donetsk’ como uma das tarefas prioritárias”, podemos ler numa publicação no Telegram do ministério.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-visite-de-volodymyr-zelensky-a-paris-initialement-prevue-demain-est-reportee_6818765_3210.html",
-      "published_on": "09/12/2026 15:17 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/09/345/0/5534/2767/1440/720/60/0/736751d_ftp-1-6jnxwnjxuomf-2026-12-09t105839z-751239019-rc2a4pa1jsq0-rtrmadp-3-ukraine-crisis-russia-putin.JPG",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
-      "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
+      "title": "Em menos de 2 anos, Trump deporta 30 mil imigrantes para países com os quais não têm ligação",
+      "summary": "Deportações feitas pelos EUA para países terceiros Arte/g1 Quase 30 mil imigrantes foram enviados pelo governo de Donald Trump a países que não são os de origem desde janeiro de 2025, segundo um relatório da organização Refugees International em parceria com a Human Rights First. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O levantamento, pub",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Geral",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-      "published_on": "08/12/2026 16:29 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml",
+      "published_on": "09/12/2026 02:00 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/fOViUwvDdqcG71wIixXkv2yfldk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/h/xaHjPpQBWuSIJI4fqfqw/261207-info-imigrantes-deportados.jpg",
       "selection": "automatic"
     }
   ]
