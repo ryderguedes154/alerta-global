@@ -1,7 +1,7 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T19:15:55.341753Z",
+  "checked_at": "2026-12-09T19:21:08.241749Z",
   "status": "checado",
   "items": [
     {
@@ -44,8 +44,8 @@
       "selection": "automatic"
     },
     {
-      "title": "Por que o Banco Central dos EUA aumentou as taxas de juros, apesar dos pedidos de Trump para reduzi-las",
-      "summary": "No início desta semana, o presidente Trump ficou furioso com o Fed, exigindo um corte \"gigantesco\", afirmando que as taxas estão atualmente \"altas demais\".",
+      "title": "Por que o banco central dos EUA aumentou as taxas de juros apesar do pedido de cortes de Trump",
+      "summary": "O presidente Trump no início desta semana irritou-se com o Fed, exigindo um corte “gigante” ao afirmar que as taxas estão atualmente “muito altas”.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Números de seguro nacional e informações de contas roubados em ciberataque à Hargreaves Lansdown",
-      "summary": "Outras informações pessoais, incluindo nomes e datas de nascimento, foram comprometidas no incidente.",
+      "title": "Imagens de satélite mostram o aumento da infraestrutura militar russa na fronteira com a Finlândia",
+      "summary": "Novas imagens de satélite mostram que a Rússia está expandindo instalações militares ao longo do flanco nordeste da OTAN. A Reuters publicou as descobertas sobre construções em cinco locais, da região de Leningrado ao Ártico. Isso ocorre após a adesão da Finlândia e da Suécia à OTAN e em um momento em que as tensões entre a Rússia e a Europa continuam a aume",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "published_on": "09/12/2026 13:56 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+      "published_on": "08/12/2026 16:29 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
       "selection": "automatic"
     }
   ]
