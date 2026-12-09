@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T22:59:53.174876Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T23:05:31.558585Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
+      "summary": "Projeto acontece no momento em que Kiev busca intensificar a pressão sobre Moscou para que encerre a guerra, disparando contra a Rússia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/ucrania-planeja-aumentar-producao-de-drones-de-ataque-de-longo-alcance/",
+      "published_on": "09/12/2026 18:36 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Krasnodar-Russia-e1796843953120.jpg?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "Uma pessoa morreu em um ataque de drone que, segundo o presidente colombiano, teve ele como alvo",
       "summary": "Abelardo de la Espriella alegou que um drone destinado ao seu helicóptero caiu, deixando uma mulher morta.",
@@ -41,19 +54,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
       "published_on": "09/12/2026 17:05 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A Terceira Guerra Mundial está mais perto do que pensamos?",
-      "summary": "Conflitos regionais distintos, como os da Ucrânia e do Irã, ameaçam se fundir. Alguns especialistas dizem que os riscos são grandes demais para serem ignorados.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
-      "published_on": "09/12/2026 16:42 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-theworld-ideas-ww3-01-hkpq-promo/10int-theworld-ideas-ww3-01-hkpq-promo-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
