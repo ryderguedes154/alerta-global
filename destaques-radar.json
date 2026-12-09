@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T07:33:34.340026Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T07:38:47.090833Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Vietnã revela planos para a Trump Tower após o anúncio de novas tarifas",
-      "summary": "O anúncio dos planos para uma Trump Tower em Hanói ocorreu semanas após os EUA terem afirmado que planejavam impor tarifas de 35% sobre as importações vietnamitas.",
+      "title": "Assessora de Trump pressiona dirigentes do Fed por redução dos juros",
+      "summary": "E-mails foram enviados a integrantes do conselho do banco central dias antes da reunião de política monetária",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
-      "published_on": "09/12/2026 02:52 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/dcf55f22-dcbd-47f5-8e07-c30079339ca2/thumbnail/1200x630/5e03feb122a9560d65e650e950b0c294/gettyimages-2210024037.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/assessora-de-trump-pressiona-dirigentes-do-fed-por-reducao-dos-juros/",
+      "published_on": "09/12/2026 03:22 (Boa Vista)",
+      "image": "https://admin.alpha.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/07/2025-07-16T170007Z_1_LYNXMPEL6F0V2_RTROPTP_4_USA-TRUMP-BAHRAIN-1.jpg?w=200",
       "selection": "automatic"
     }
   ]
