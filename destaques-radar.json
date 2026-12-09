@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T05:28:32.045121Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T05:34:10.459726Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Por que a França está a apostar milhares de milhões na energia nuclear no meio da crise energética da Europa",
-      "summary": "Macron quer reduzir a dependência da França dos combustíveis fósseis, mas o primeiro novo reactor está a mais de uma década de distância.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-      "published_on": "08/12/2026 17:09 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18532a1a93-1796756266.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
       "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
       "published_on": "08/12/2026 16:29 (Boa Vista)",
       "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "EUA sancionam rede global que afirma ter ajudado a transportar petróleo iraniano na última tática de pressão econômica",
+      "summary": "WASHINGTON (AP) – O secretário do Tesouro, Scott Bessent, anunciou terça-feira que uma rede global dos chamados facilitadores de transporte marítimo ilícito é o mais recente alvo da campanha económica de meses da administração Trump contra o Irão. O Tesouro impôs sanções a um ex-legislador regional ucraniano que…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/iran-oil-russia-treasury-bessent-4320ba3cca0e468421aa5a514b46f512?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "08/12/2026 11:04 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/2276a7a82fb7876a7822746a7b73e0fb2b79922a/_large.jpeg",
       "selection": "automatic"
     }
   ]
