@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T20:44:56.386508Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T20:50:07.495087Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A Terceira Guerra Mundial está mais perto do que pensamos?",
+      "summary": "Conflitos regionais distintos, como os da Ucrânia e do Irã, ameaçam se fundir. Alguns especialistas dizem que os riscos são grandes demais para serem ignorados.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+      "published_on": "09/12/2026 16:42 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-theworld-ideas-ww3-01-hkpq-promo/10int-theworld-ideas-ww3-01-hkpq-promo-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Diretor de saúde da ONU pede à ONU que exija uma trégua para combater a epidemia de Ebola no Congo",
       "summary": "NAÇÕES UNIDAS (AP) — O diretor-geral da Organização Mundial da Saúde pediu nesta quarta-feira ao Conselho de Segurança da ONU que exija uma trégua de pelo menos seis meses no leste do Congo, devastado por conflitos, para ajudar a combater a epidemia de Ebola, que está piorando no país. \"O maior obstáculo para controlar esta epidemia é...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 16:23 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/50d2daf253ffc023ce77368dd52854a141fee9da/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Congresso dos EUA abandona plano para estreitar laços militares com Israel",
-      "summary": "Projeto de Lei de Autorização de Defesa Nacional deste ano não continha disposições para integrar as forças americanas e israelenses",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/congresso-dos-eua-abandona-plano-para-estreitar-lacos-militares-com-israel/",
-      "published_on": "09/12/2026 16:06 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/1-eisenkot-netanyahu.jpg?w=200",
       "selection": "automatic"
     },
     {
