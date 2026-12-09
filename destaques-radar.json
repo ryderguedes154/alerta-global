@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T09:51:28.145823Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T09:57:17.588113Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "\"É altamente provável\" que o Irã esteja por trás do ciberataque de verão contra uma empresa britânica, afirma o ministro da Segurança – política em tempo real",
+      "summary": "Dan Jarvis detalha as iniciativas para \"enfrentar os adversários do Reino Unido\" como parte de mais de 40 medidas do plano cibernético do governo. Jarvis afirma que o Plano Nacional de Ação Cibernética não é a palavra final. Ele afirma que o plano terá de ser revisado continuamente. Lembro-me de algo que Sir Alex Younger, o falecido chefe do MI6, disse certa",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "published_on": "09/12/2026 05:39 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/782dc31cdc1b27bd2f36e54d29315aa85b452723/701_0_4949_3961/master/4949.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=9f22e9e47986d6d032cfef2881f8c795",
+      "selection": "automatic"
+    },
+    {
       "title": "Os cortes nos sistemas de vigilância capazes de conter a próxima pandemia colocam a Europa em risco",
       "summary": "Um relatório do Instituto de Saúde Global de Barcelona (ISGlobal) alerta que a queda na ajuda internacional prejudica a vacinação e a detecção precoce de doenças, cuja transmissão pode atingir os europeus.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,6 +41,19 @@
       "url": "https://elpais.com/planeta-futuro/2026-12-09/el-tijeretazo-a-los-sistemas-de-vigilancia-capaces-de-frenar-la-proxima-pandemia-pone-en-riesgo-a-europa.html",
       "published_on": "09/12/2026 00:30 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/TVUSTAJZ4NBIDIELVWPEB5SEQI.jpg?auth=1bad898a50bc2a1e134298f5b5b04fd3ba7f86a5ed0b61f3923fe3e31857cecc",
+      "selection": "automatic"
+    },
+    {
+      "title": "Rastreando as vítimas de um dos ataques mais mortais da Rússia contra a Ucrânia",
+      "summary": "Sarah Rainsford, da BBC, acompanha as histórias das pessoas mortas em um dos ataques mais letais da Rússia contra a Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "published_on": "09/12/2026 05:31 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
       "selection": "automatic"
     },
     {
@@ -57,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Irã fecha prédios públicos para economizar combustível diante da escassez provocada pela guerra",
-      "summary": "Escritórios governamentais e prédios públicos foram fechados nesta quarta-feira (9) em todo o Irã depois que as autoridades decretaram feriado nacional para economizar combustível, em meio a uma escassez agravada pela guerra com os Estados Unidos e Israel. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A medida, que já foi adotada em invernos (n",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/ira-fecha-predios-publicos-para-economizar-combustivel-escassez-bloqueio-eua-guerra.ghtml",
-      "published_on": "09/12/2026 05:39 (Boa Vista)",
-      "image": "https://g1.globo.com/mundo/noticia/2026/12/09/None",
-      "selection": "automatic"
-    },
-    {
       "title": "A Casa Branca não quer que a Ucrânia ganhe a guerra, sugere Zelenskyy – Europa ao vivo",
       "summary": "Comentários do presidente ucraniano são o mais recente sinal de endurecimento da linguagem em relação à administração Trump O presidente da Ucrânia, Volodymyr Zelenskyy, disse sentir que a administração Trump não quer que a Ucrânia ganhe a guerra contra a Rússia, no mais recente sinal de endurecimento da linguagem em relação à Casa Branca. Falando ao Politic",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -78,7 +91,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "published_on": "09/12/2026 05:17 (Boa Vista)",
+      "published_on": "09/12/2026 05:51 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/40c27ca29bf2cc04a8e15fad97365a6f66285a67/620_0_6201_4961/master/6201.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=40aa82f737936e980e94e3294a64eb84",
       "selection": "automatic"
     },
@@ -93,19 +106,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
       "published_on": "08/12/2026 19:32 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9395b99737db3c6bedbeaf3a39bcc346",
-      "selection": "automatic"
-    },
-    {
-      "title": "Em menos de 2 anos, governo Trump deporta quase 30 mil imigrantes para países que não são os de origem",
-      "summary": "Governo dos EUA anuncia recorde de deportações e detenções de imigrantes ilegais Quase 30 mil imigrantes foram enviados pelo governo de Donald Trump a países que não são os de origem desde janeiro de 2025, segundo um relatório da organização Refugees International em parceria com a Human Rights First. ✅ Siga o canal de notícias internacionais do g1 no WhatsA",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml",
-      "published_on": "09/12/2026 02:00 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/fOViUwvDdqcG71wIixXkv2yfldk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/h/xaHjPpQBWuSIJI4fqfqw/261207-info-imigrantes-deportados.jpg",
       "selection": "automatic"
     }
   ]
