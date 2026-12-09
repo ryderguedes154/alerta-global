@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T19:26:16.780600Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T19:31:26.654270Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -44,16 +44,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Por que o banco central dos EUA aumentou as taxas de juros apesar do pedido de cortes de Trump",
-      "summary": "O presidente Trump no início desta semana irritou-se com o Fed, exigindo um corte “gigante” ao afirmar que as taxas estão atualmente “muito altas”.",
+      "title": "Fed aumenta as taxas de juros enquanto Trump exige um corte – eis o que isso significa",
+      "summary": "As decisões sobre taxas de juros do Federal Reserve afetam tudo, desde hipotecas a empréstimos para automóveis",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-      "published_on": "09/12/2026 15:12 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published_on": "09/12/2026 15:28 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Vídeo: Cidade da Rússia enfrenta incêndios após ataque ucraniano",
+      "summary": "Serviço de Segurança da Ucrânia afirma que atingiu refinaria de petróleo no distrito de Dinskoy, na região de Krasnodar, e causou diversos focos de chamas na área",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/video-cidade-da-russia-enfrenta-incendios-apos-ataque-ucraniano/",
+      "published_on": "09/12/2026 15:25 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/ATAQUE_KIEV_SERVICO-SEGURANCA.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
       "published_on": "09/12/2026 12:46 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã ordena paralisação nacional para economizar energia em meio à escassez de combustível",
-      "summary": "O Irã implementou uma paralisação nacional em meio a repetidos apelos das autoridades iranianas para economizar gás antes do inverno.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-energy-crisis-shutdown-trump-us-sanctions/",
-      "published_on": "09/12/2026 11:15 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/e4e97ced-7ca7-4c24-87c9-92d22df3b34f/thumbnail/1200x630/46539c201843856d25c0cfe8456a1a8e/whatsapp-image-2026-12-09-at-11-45-25-1.jpg",
       "selection": "automatic"
     },
     {
