@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T04:52:05.501635Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T04:57:15.012221Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
-      "summary": "Os opositores tentaram impedir que a AfD formasse seu primeiro governo regional na Saxônia-Anhalt.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_on": "08/12/2026 12:56 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Guerra no Irã ao vivo: EUA endurecem sanções; 13 feridos em ataque à torre de Riade",
       "summary": "Os EUA impõem novas sanções ao Irã enquanto os houthis disparam mísseis balísticos e de cruzeiro contra a Arábia Saudita, atingindo uma torre em Riade.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
       "published_on": "08/12/2026 19:32 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/dafb032915fb96312424078df8a64a2241309d41/318_0_3165_2533/master/3165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9395b99737db3c6bedbeaf3a39bcc346",
+      "selection": "automatic"
+    },
+    {
+      "title": "Extrema-direita assume o poder em um estado alemão pela primeira vez desde a Segunda Guerra Mundial",
+      "summary": "Os opositores tentaram impedir que a AfD formasse seu primeiro governo regional na Saxônia-Anhalt.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published_on": "08/12/2026 12:56 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "selection": "automatic"
     },
     {
