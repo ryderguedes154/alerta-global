@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T08:26:37.634290Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T08:31:52.786312Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
-      "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-      "published_on": "08/12/2026 16:29 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Assessora de Trump pressiona dirigentes do Fed por redução dos juros",
       "summary": "E-mails foram enviados a integrantes do conselho do banco central dias antes da reunião de política monetária",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/assessora-de-trump-pressiona-dirigentes-do-fed-por-reducao-dos-juros/",
       "published_on": "09/12/2026 03:22 (Boa Vista)",
       "image": "https://admin.alpha.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/07/2025-07-16T170007Z_1_LYNXMPEL6F0V2_RTROPTP_4_USA-TRUMP-BAHRAIN-1.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Em menos de 2 anos, governo Trump deporta quase 30 mil imigrantes para países que não são os de origem",
+      "summary": "Governo dos EUA anuncia recorde de deportações e detenções de imigrantes ilegais Quase 30 mil imigrantes foram enviados pelo governo de Donald Trump a países que não são os de origem desde janeiro de 2025, segundo um relatório da organização Refugees International em parceria com a Human Rights First. ✅ Siga o canal de notícias internacionais do g1 no WhatsA",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml",
+      "published_on": "09/12/2026 02:00 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/fOViUwvDdqcG71wIixXkv2yfldk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/h/xaHjPpQBWuSIJI4fqfqw/261207-info-imigrantes-deportados.jpg",
       "selection": "automatic"
     }
   ]
