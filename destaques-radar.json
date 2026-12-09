@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T21:37:13.393312Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T21:42:21.201699Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 06:43 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/1ea741337f7bf2317b0930c42540b600df448d4c/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
+      "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "published_on": "09/12/2026 17:38 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 16:23 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/50d2daf253ffc023ce77368dd52854a141fee9da/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Congresso dos EUA abandona plano para estreitar laços militares com Israel",
-      "summary": "Projeto de Lei de Autorização de Defesa Nacional deste ano não continha disposições para integrar as forças americanas e israelenses",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/congresso-dos-eua-abandona-plano-para-estreitar-lacos-militares-com-israel/",
-      "published_on": "09/12/2026 16:06 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/1-eisenkot-netanyahu.jpg?w=200",
       "selection": "automatic"
     },
     {
