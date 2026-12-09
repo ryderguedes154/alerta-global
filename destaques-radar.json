@@ -1,22 +1,9 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T14:47:31.966580Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T14:52:49.024795Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
-      "summary": "Maroun Kairouz, do Fórum Econômico Mundial, disse à Euronews no Fórum de Doha que o diálogo é essencial em um mundo cada vez mais fragmentado e que a economia global tem se tornado propensa a choques desde a década de 1970.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
-      "published_on": "08/12/2026 10:32 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/53/54/696x392_cmsv2_e55f4e9f-93d5-5c4b-ad00-2d8355f3a05f-10025354.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Rastreando as vítimas de um dos ataques mais mortais da Rússia contra a Ucrânia",
       "summary": "Sarah Rainsford, da BBC, acompanha as histórias das pessoas mortas em um dos ataques mais letais da Rússia contra a Ucrânia.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
       "published_on": "09/12/2026 05:57 (Boa Vista)",
       "image": "https://s.france24.com/media/display/7fdaa73e-f3b5-11f1-8a22-7347ce762d59/w:1024/p:16x9/EN-20261209-101102-101249-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Novas sanções dos EUA ao comércio de petróleo do Irão: o que são e a quem visam?",
+      "summary": "Washington identificou uma rede de transporte marítimo que supostamente contrabandeou petróleo iraniano para além do seu bloqueio.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "published_on": "09/12/2026 06:46 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b190dca4c1fb-1796804042_2e9c73-1796807987.jpg?resize=1200%2C630&quality=80",
       "selection": "automatic"
     }
   ]
