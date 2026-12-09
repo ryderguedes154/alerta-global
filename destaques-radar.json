@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T21:05:36.168451Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T21:10:46.490288Z",
+  "status": "checado",
   "items": [
     {
       "title": "Militares russos afirmam que as tropas estão se aproximando de uma grande cidade ucraniana enquanto Putin promete mais avanços",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Fed aumenta as taxas de juros enquanto Trump exige um corte – eis o que isso significa",
+      "summary": "As decisões sobre taxas de juros do Federal Reserve afetam tudo, desde hipotecas a empréstimos para automóveis",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published_on": "09/12/2026 17:05 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "A Terceira Guerra Mundial está mais perto do que pensamos?",
       "summary": "Conflitos regionais distintos, como os da Ucrânia e do Irã, ameaçam se fundir. Alguns especialistas dizem que os riscos são grandes demais para serem ignorados.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://apnews.com/article/un-congo-ebola-who-epidemic-security-acdcbabd36a5d450cea2a2efb2dbe17d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "09/12/2026 16:23 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/50d2daf253ffc023ce77368dd52854a141fee9da/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Fed aumenta as taxas de juros enquanto Trump exige um corte – eis o que isso significa",
-      "summary": "As decisões sobre taxas de juros do Federal Reserve afetam tudo, desde hipotecas a empréstimos para automóveis",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published_on": "09/12/2026 15:28 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
       "selection": "automatic"
     },
     {
