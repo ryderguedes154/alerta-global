@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T12:30:22.627568Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T12:36:15.834792Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -83,29 +83,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Finlândia anuncia acordo de ajuda à Ucrânia em meio ao aumento militar russo na fronteira",
-      "summary": "A Finlândia anunciou um novo pacote de ajuda militar à Ucrânia no valor de centenas de milhões de euros. Isto ocorre no meio de um crescente aumento militar russo perto da fronteira nordeste da OTAN. Imagens de satélite recolhidas pela Reuters revelam a escala da expansão, com obras em curso em cinco locais perto da fronteira finlandesa.",
+      "title": "Irã fecha para enfrentar crise de gripe e energia",
+      "summary": "O anúncio improvisado de um feriado nacional sublinhou os desafios que o país enfrenta ao entrar no inverno.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Geral",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
-      "published_on": "09/12/2026 05:57 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/7fdaa73e-f3b5-11f1-8a22-7347ce762d59/w:1024/p:16x9/EN-20261209-101102-101249-CS.jpg",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "published_on": "09/12/2026 08:11 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Imagens de satélite mostram construção de infraestrutura militar russa na fronteira finlandesa",
-      "summary": "Novas imagens de satélite mostram que a Rússia está a expandir as instalações militares ao longo do flanco nordeste da NATO. A Reuters publicou as descobertas com construções em cinco locais, da região de Leningrado ao Ártico. Isto segue-se à adesão da Finlândia e da Suécia à NATO e ocorre num momento em que as tensões entre a Rússia e a Europa continuam a a",
+      "title": "‘Altamente provável’ que o Irã esteja por trás do ataque cibernético a uma empresa do Reino Unido, diz o ministro da segurança",
+      "summary": "Dan Jarvis diz que atores estatais provavelmente realizaram uma campanha global em julho que supostamente atingiu a usina de energia britânica A política do Reino Unido ao vivo – últimas atualizações O Irã provavelmente esteve por trás de um ataque cibernético que atingiu uma empresa do Reino Unido em julho como parte de uma campanha internacional de hackers",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-      "published_on": "08/12/2026 16:29 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+      "published_on": "09/12/2026 07:45 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=325da3fdb9c26ceb0cea4e97e7219742",
       "selection": "automatic"
     }
   ]
