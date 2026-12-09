@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-09T04:36:14.604011Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-09T04:41:43.990149Z",
+  "status": "checado",
   "items": [
     {
       "title": "A confiança está no nível mais baixo desde a Segunda Guerra Mundial, mas a economia global permanece resiliente, afirma representante do FEM à Euronews",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Guerra no Irã ao vivo: EUA endurecem sanções; 13 feridos em ataque à torre de Riade",
+      "summary": "Os EUA impõem novas sanções ao Irã enquanto os houthis disparam mísseis balísticos e de cruzeiro contra a Arábia Saudita, atingindo uma torre em Riade.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "published_on": "08/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261124__D8GC663__v4__HighRes__SaudiUrbanismRiyadh-1796275484.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "O Pentágono confirma que 14 marinheiros dos EUA tiraram a própria vida durante a guerra com o Irã",
       "summary": "Outros 124 marinheiros em grupos de porta-aviões tentaram suicídio no mesmo período, levantando questões sobre o estresse do destacamento. Quatorze marinheiros tiraram suas próprias vidas enquanto estavam destacados durante os meses do conflito com o Irã este ano, levantando questões sobre se o estresse do aumento do ritmo operacional contribuiu para crises ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
       "published_on": "08/12/2026 16:29 (Boa Vista)",
       "image": "https://s.france24.com/media/display/6b612fb4-f345-11f1-8021-6f4f4903fd92/w:1024/p:16x9/EN-20261208-210918-211932-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "AfD forma o primeiro governo estatal de extrema direita da Alemanha desde a Segunda Guerra Mundial",
-      "summary": "A AfD anti-imigração da Alemanha ganhou uma votação na terça-feira para nomear sua estrela em ascensão, Ulrich Siegmund, primeiro-ministro de um pequeno estado oriental, a primeira vez desde a Segunda Guerra Mundial que a extrema direita assumiu o poder na Alemanha. A vitória da Alternativa para a Alemanha, pró-Trump e amiga de Moscovo, na Saxónia-Anhalt, no",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii",
-      "published_on": "08/12/2026 15:37 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/a510983e-f33c-11f1-9791-bb901a9e300d/w:1024/p:16x9/EN-20261208-200408-200800-CS-01.jpg",
       "selection": "automatic"
     },
     {
