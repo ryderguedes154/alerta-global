@@ -1,7 +1,7 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T10:59:15.326391Z",
+  "checked_at": "2026-12-10T11:04:39.515611Z",
   "status": "checado",
   "items": [
     {
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone que matou mulher",
+      "summary": "Uma mulher foi morta quando um drone colidiu com uma casa, no que o presidente Abelardo de la Espriella chamou de “ataque terrorista”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published_on": "10/12/2026 02:07 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Pelo menos 51 radicais espanhóis de extrema-direita receberam treino militar ou lutaram na Ucrânia",
       "summary": "Relatório do Real Instituto Elcano alerta para o risco de ingressar em grupos violentos ou criminosos",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://elpais.com/espana/2026-12-10/al-menos-51-ultraderechistas-espanoles-se-han-instruido-militarmente-o-combatido-en-ucrania.html",
       "published_on": "10/12/2026 06:22 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/LH422QDBA5LYBPYNSFYRACKJ3U.jpg?auth=d5cd9b8d7f5d80fa6da6edb94a197305970b5482db2a6289254309fddf07774a",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataques de drones no Mar Negro colocam navios civis em perigo e testam a OTAN",
-      "summary": "Pelo menos 40 civis foram mortos à medida que a guerra na Ucrânia se espalha cada vez mais pelas águas europeias, pondo em perigo os marinheiros mercantes e testando a aliança militar ocidental.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-      "published_on": "10/12/2026 06:02 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/09/09visualUploader-43074-cover/09visualUploader-43074-cover-facebookJumbo.jpg",
       "selection": "automatic"
     },
     {
