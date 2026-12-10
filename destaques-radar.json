@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T00:12:56.367017Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T00:18:04.797964Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Guerra no Irã ao vivo: Rubio diz que a pressão econômica contra o Irã vai continuar",
+      "summary": "O secretário de Estado dos EUA afirma que a pressão econômica contra o Irã continuará pelo \"futuro previsível\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+      "published_on": "09/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XV38P__v1__HighRes__IranUsIsraelWarEnergy-1796854286.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
       "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
@@ -28,19 +41,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/ucrania-planeja-aumentar-producao-de-drones-de-ataque-de-longo-alcance/",
       "published_on": "09/12/2026 18:36 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Krasnodar-Russia-e1796843953120.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Uma pessoa morreu em um ataque de drone que, segundo o presidente colombiano, teve ele como alvo",
-      "summary": "Abelardo de la Espriella alegou que um drone destinado ao seu helicóptero caiu, deixando uma mulher morta.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-      "published_on": "09/12/2026 18:26 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
