@@ -1,8 +1,8 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T18:37:58.352514Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T18:43:29.057648Z",
+  "status": "checado",
   "items": [
     {
       "title": "Putin diz que a conquista do leste da Ucrânia é 'inevitável' enquanto os russos perguntam quando a guerra terminará",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Bolsas da Europa fecham em queda com expectativas de novas altas de juros",
-      "summary": "Após o Fed elevar os juros e o presidente da instituição, Kevin Warsh, defender os esforços do BC para conter uma inflação persistentemente elevada, as atenções dos investidores se voltam para a reunião dos dois bancos centrais europeus",
+      "title": "Trump assina novas ordens criminais nos EUA após espancamento fatal de imigrante chinês",
+      "summary": "A ordem executiva, em grande parte simbólica, do presidente dos EUA inclui uma série de medidas destinadas a combater crimes violentos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Geral",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-fecham-em-queda-com-expectativas-de-novas-altas-de-juros/",
-      "published_on": "10/12/2026 14:09 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM441JH-BASEIMAGE.jpg?w=200",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
+      "published_on": "10/12/2026 14:11 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae1be31e7-1796923838.jpg?resize=1920%2C1440",
       "selection": "automatic"
     }
   ]
