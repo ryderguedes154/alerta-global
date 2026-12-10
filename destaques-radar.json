@@ -1,9 +1,35 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T05:02:41.464513Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T05:08:22.980575Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "A guerra econômica dos EUA está provocando uma crise de assistência médica no Irã",
+      "summary": "O sistema médico do Irã já foi considerado um dos melhores do Oriente Médio. Mas agora a guerra com os Estados Unidos e Israel, as sanções e os bloqueios o deixaram cambaleante.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "published_on": "10/12/2026 01:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Por trás do grande segredo de decifração de códigos da Segunda Guerra Mundial, as mãos polonesas ocultas",
+      "summary": "Quem venceu a Enigma, o sistema de criptografia da Alemanha durante a guerra? A Grã-Bretanha se orgulha da conquista, mas alguns especialistas dizem que outros matemáticos deveriam receber mais crédito.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+      "published_on": "10/12/2026 01:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/world/10int-uk-enigma/10int-uk-enigma-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Guerra na Ucrânia: Vladimir Putin faz da “libertação de Donetsk” uma prioridade, segundo o Ministério da Defesa russo",
       "summary": "Depois de uma reunião com Valery Gerasimov, chefe do Estado-Maior das forças armadas russas, o presidente russo designou “a libertação completa da ‘República Popular de Donetsk’ como uma das tarefas prioritárias”, podemos ler numa publicação no Telegram do ministério.",
@@ -15,32 +41,6 @@
       "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html",
       "published_on": "10/12/2026 00:33 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/09/345/0/5534/2767/1440/720/60/0/736751d_ftp-1-6jnxwnjxuomf-2026-12-09t105839z-751239019-rc2a4pa1jsq0-rtrmadp-3-ukraine-crisis-russia-putin.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataque de drone ao helicóptero do presidente colombiano De la Espriella mata uma pessoa",
-      "summary": "Um drone que tinha como alvo o helicóptero do presidente colombiano Abelardo de la Espriella errou o alvo na cidade de Pasto, perto do Equador, matando uma pessoa e ferindo gravemente outra.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
-      "published_on": "10/12/2026 00:08 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/76/88/696x392_cmsv2_ca432463-ed84-585b-8f45-5eeb3b0441c6-10027688.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
-      "summary": "O presidente colombiano, Abelardo De La Espriella, chamou o incidente em Pasto de \"ataque terrorista\", e o secretário de Estado dos EUA, Marco Rubio, expressou sua preocupação. Uma pessoa morreu e outra ficou ferida.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
-      "published_on": "10/12/2026 00:04 (Boa Vista)",
-      "image": "https://static.dw.com/image/80185946_6.jpg",
       "selection": "automatic"
     },
     {
