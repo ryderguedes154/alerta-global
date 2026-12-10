@@ -1,8 +1,8 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T18:05:54.757982Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T18:11:09.456756Z",
+  "status": "checado",
   "items": [
     {
       "title": "Putin diz que a conquista do leste da Ucrânia é 'inevitável' enquanto os russos perguntam quando a guerra terminará",
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone que matou mulher",
-      "summary": "Uma mulher foi morta quando um drone colidiu com uma casa, no que o presidente Abelardo de la Espriella chamou de “ataque terrorista”.",
+      "title": "Ataques de drones no Mar Negro colocam navios civis em perigo e testam a OTAN",
+      "summary": "Pelo menos 40 civis foram mortos à medida que a guerra na Ucrânia se espalha cada vez mais pelas águas europeias, pondo em perigo os marinheiros mercantes e testando a aliança militar ocidental.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "published_on": "10/12/2026 02:07 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "published_on": "10/12/2026 12:58 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/09/09visualUploader-43074-cover/09visualUploader-43074-cover-facebookJumbo.jpg",
       "selection": "automatic"
     },
     {
