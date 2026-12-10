@@ -1,9 +1,22 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T12:34:09.930084Z",
+  "checked_at": "2026-12-10T12:39:22.234981Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Ataques de militantes no norte de Moçambique deslocaram mais de 54 mil pessoas, diz ONU",
+      "summary": "MAPUTO, Moçambique (AP) — Uma onda de ataques perpetrados por militantes no norte de Moçambique deslocou mais de 54 mil pessoas desde finais de Novembro, informou a agência humanitária das Nações Unidas. Mais da metade das pessoas forçadas a fugir da violência eram crianças, disse quarta-feira. Em comentários separados, ONU…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/mozambique-attacks-violence-cabo-delgado-un-7319a2536522ea5575498dd250193882?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "10/12/2026 06:21 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/3c6e58d6517c96325ce8949129019fd28a1f12a0/_xlarge.jpeg",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone que matou mulher",
       "summary": "Uma mulher foi morta quando um drone colidiu com uma casa, no que o presidente Abelardo de la Espriella chamou de “ataque terrorista”.",
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia implantará ‘recursos’ militares atualizados em Kaliningrado: Putin",
-      "summary": "O presidente russo não dará um cronograma para o fim da guerra na Ucrânia, mas diz que a Rússia está pronta para assinar garantias de segurança.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-      "published_on": "10/12/2026 07:49 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Em meio à estagnação econômica, Moscou se concentra em uma guerra de desgaste e na guinada da Europa para a direita",
       "summary": "Enquanto Vladimir Putin realiza sua conferência de imprensa anual, a Rússia enfrenta uma economia civil estagnada, ataques ucranianos contínuos às suas refinarias de petróleo e um progresso lento no campo de batalha. No entanto, Alexander Titov, professor de História Europeia Moderna na Queen's University Belfast, não vê nenhuma crise imediata para o preside",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Como a adesão da China à OMC mudou o comércio global para sempre",
-      "summary": "As ondas de choque da adesão da China à Organização Mundial do Comércio ainda estão a remodelar a economia global após 25 anos. A adesão foi um grande erro do Ocidente ou os benefícios superaram os custos?",
+      "title": "Porque é que a Reserva Federal dos EUA está a aumentar as taxas de juro e irá reduzir a inflação?",
+      "summary": "Analistas dizem que a medida deverá ajudar a controlar o aumento dos preços, mas possivelmente à custa de um aumento do desemprego.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
-      "published_on": "10/12/2026 06:25 (Boa Vista)",
-      "image": "https://static.dw.com/image/76885019_6.jpg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+      "published_on": "10/12/2026 08:19 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a8477bd2f-1796899959_38c993-1796900473.jpg?resize=1200%2C630&quality=80",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "IA anuncia 'nova era' na guerra, diz Macron ao alto escalão militar da França",
-      "summary": "O uso crescente da inteligência artificial (IA) anuncia uma nova era de guerra que transformará a forma como os conflitos são travados, disse quinta-feira o presidente francês, Emmanuel Macron, num discurso que marcou o 150º aniversário da École de Guerre, uma escola de formação para oficiais superiores em Paris.",
+      "title": "A Nvidia reduz o salário de Jensen Huang para US$ 1 e alerta sobre possíveis multas após suposto escândalo de espionagem na China",
+      "summary": "A conduta de Huang levou a várias investigações sobre as operações da Nvidia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-      "published_on": "10/12/2026 05:22 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/d2c71d20-f477-11f1-b780-f11af202405b/w:1024/p:16x9/AFP-20260714-C24W8HE-v1-MidRes-FranceBastilleDayParade.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published_on": "10/12/2026 06:10 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "selection": "automatic"
     }
   ]
