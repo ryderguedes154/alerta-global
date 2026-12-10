@@ -1,7 +1,7 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T13:00:24.597441Z",
+  "checked_at": "2026-12-10T13:05:41.207896Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia implantará ‘recursos’ militares atualizados em Kaliningrado: Putin",
-      "summary": "O presidente russo não dará um cronograma para o fim da guerra na Ucrânia, mas diz que a Rússia está pronta para assinar garantias de segurança.",
+      "title": "A Ucrânia analisa as declarações de Putin no final do ano, enquanto a guerra entra em mais um inverno",
+      "summary": "O presidente russo, Vladimir Putin, adotou um tom desafiador em sua coletiva de imprensa anual de fim de ano na quinta-feira, recusando-se a dizer quando a guerra na Ucrânia poderá terminar e emitindo novos avisos a Kiev e seus aliados ocidentais. Mas como as declarações de Putin estão sendo recebidas na Ucrânia? Com Moscou intensificando sua retórica milita",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-      "published_on": "10/12/2026 07:49 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a7a5db652-1796897373.jpg?resize=1920%2C1440",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter",
+      "published_on": "10/12/2026 08:18 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/ca5e3c26-f487-11f1-9f49-79671445f994/w:1024/p:16x9/EN-20261210-100216-100653-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Em meio à estagnação econômica, Moscou se concentra em uma guerra de desgaste e na guinada da Europa para a direita",
+      "summary": "Enquanto Vladimir Putin realiza sua conferência de imprensa anual, a Rússia enfrenta uma economia civil estagnada, ataques ucranianos contínuos às suas refinarias de petróleo e um progresso lento no campo de batalha. No entanto, Alexander Titov, professor de História Europeia Moderna na Queen's University Belfast, não vê nenhuma crise imediata para o preside",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right",
+      "published_on": "10/12/2026 07:16 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/28fa6394-f489-11f1-9fa4-af8654021c81/w:1024/p:16x9/EN-20261210-080654-081443-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
       "published_on": "10/12/2026 08:19 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a8477bd2f-1796899959_38c993-1796900473.jpg?resize=1200%2C630&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como a adesão da China à OMC mudou o comércio global para sempre",
-      "summary": "As ondas de choque da adesão da China à Organização Mundial do Comércio ainda estão a remodelar a economia global após 25 anos. A adesão foi um grande erro do Ocidente ou os benefícios superaram os custos?",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
-      "published_on": "10/12/2026 06:25 (Boa Vista)",
-      "image": "https://static.dw.com/image/76885019_6.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Valor pago em ataques com vírus sobem 167% no 3º trimestre, diz relatório",
-      "summary": "Setor de saúde liderou ataques ransomware, seguido de serviços profissionais e ao consumidor",
+      "title": "Macron diz aos principais líderes militares da França que a IA anuncia uma \"nova era\" na guerra",
+      "summary": "O uso crescente da inteligência artificial (IA) anuncia uma nova era de guerra que transformará a forma como os conflitos são travados, disse o presidente francês, Emmanuel Macron, na quinta-feira, em um discurso que marcou o 150º aniversário da École de Guerre, uma escola de formação de altos oficiais em Paris.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/valor-pago-em-ataques-com-virus-sobem-167-no-3o-trimestre-diz-relatorio/",
-      "published_on": "10/12/2026 03:10 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/coreweave.jpg?w=200",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+      "published_on": "10/12/2026 05:22 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/d2c71d20-f477-11f1-b780-f11af202405b/w:1024/p:16x9/AFP-20260714-C24W8HE-v1-MidRes-FranceBastilleDayParade.jpg",
       "selection": "automatic"
     }
   ]
