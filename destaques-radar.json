@@ -1,8 +1,8 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T01:30:08.766627Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T01:35:18.479091Z",
+  "status": "checado",
   "items": [
     {
       "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Colômbia: depois de um ataque que deixou um morto, o presidente Abelardo de la Espriella denuncia um “ataque” contra sua pessoa",
+      "summary": "A explosão ocorreu em Pasto, no departamento de Nariño, perto da fronteira com o Equador, onde atuam vários grupos armados. O chefe de Estado, que visita esta região do sudoeste do país assolada pela violência, acredita que o drone tinha como alvo o helicóptero que o transportava.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
+      "published_on": "09/12/2026 20:40 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/09/0/2/4524/3016/1440/960/60/0/8933bd6_ftp-1-kvh0vmhquq1z-2026-12-09t224343z-1409567025-rc2l4paw4si9-rtrmadp-3-colombia-politics-attack.JPG",
+      "selection": "automatic"
+    },
+    {
       "title": "Guerra no Irã ao vivo: Rubio diz que a pressão econômica contra o Irã vai continuar",
       "summary": "O secretário de Estado dos EUA afirma que a pressão econômica contra o Irã continuará pelo \"futuro previsível\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
       "published_on": "09/12/2026 20:00 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XV38P__v1__HighRes__IranUsIsraelWarEnergy-1796854286.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
-      "summary": "Projeto acontece no momento em que Kiev busca intensificar a pressão sobre Moscou para que encerre a guerra, disparando contra a Rússia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/ucrania-planeja-aumentar-producao-de-drones-de-ataque-de-longo-alcance/",
-      "published_on": "09/12/2026 18:36 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Krasnodar-Russia-e1796843953120.jpg?w=200",
       "selection": "automatic"
     },
     {
