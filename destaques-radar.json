@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T00:54:24.831656Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T00:59:29.679777Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
+      "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "published_on": "09/12/2026 20:55 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Guerra no Irã ao vivo: Rubio diz que a pressão econômica contra o Irã vai continuar",
       "summary": "O secretário de Estado dos EUA afirma que a pressão econômica contra o Irã continuará pelo \"futuro previsível\".",
@@ -15,19 +28,6 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
       "published_on": "09/12/2026 20:00 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XV38P__v1__HighRes__IranUsIsraelWarEnergy-1796854286.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
-      "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-      "published_on": "09/12/2026 19:46 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
