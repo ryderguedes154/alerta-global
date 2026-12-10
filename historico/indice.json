@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "total": 14109,
+  "total": 14108,
   "months": [
     {
       "month": "2026-12",
       "path": "historico/2026-12.json",
-      "count": 8945,
-      "latest_at": "2026-12-10T08:37:00Z"
+      "count": 8947,
+      "latest_at": "2026-12-10T08:40:26Z"
     },
     {
       "month": "2026-11",
       "path": "historico/2026-11.json",
-      "count": 5164,
+      "count": 5161,
       "latest_at": "2026-11-30T23:59:43Z"
     }
   ],
   "retention_days": 15,
   "retention_policy": "rolling_window",
-  "updated_at": "2026-12-10T08:47:05.581499Z"
+  "updated_at": "2026-12-10T08:52:16.607155Z"
 }
