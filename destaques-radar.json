@@ -1,9 +1,22 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T09:50:18.634494Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T09:55:36.106590Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Putin anuncia reforço militar em território vizinho a países da Otan",
+      "summary": "O presidente da Rússia, Vladimir Putin, anunciou que irá reforçar a presença militar em Kaliningrado, enclave russo que faz fronteira com dois países membros da Otan, a Polônia e a Lituânia, nesta quinta-feira (10). Em sua coletiva de imprensa anual, realizada em Moscou, Putin afirmou que a decisão é uma resposta a \"ameaças à sua segurança\" e especulou sobre",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/10/putin-anuncia-reforco-militar-em-territorio-vizinho-a-paises-da-otan.ghtml",
+      "published_on": "10/12/2026 05:47 (Boa Vista)",
+      "image": "https://g1.globo.com/mundo/noticia/2026/12/10/None",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
       "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
@@ -28,19 +41,6 @@
       "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
       "published_on": "10/12/2026 02:40 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-theworld-ideas-ww3-01-hkpq-promo/10int-theworld-ideas-ww3-01-hkpq-promo-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como a guerra da Rússia na Ucrânia está a mudar a vida em Kaliningrado",
-      "summary": "Kaliningrado foi durante muito tempo considerada a parte mais “europeia” da Rússia. Mas desde a invasão em grande escala da Ucrânia pela Rússia, o país tornou-se cada vez mais isolado. Nas redes sociais, moradores falam de medo e problemas financeiros.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
-      "published_on": "10/12/2026 01:46 (Boa Vista)",
-      "image": "https://static.dw.com/image/74535637_6.jpg",
       "selection": "automatic"
     },
     {
