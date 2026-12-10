@@ -1,9 +1,22 @@
 {
   "edition": "09/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T03:44:50.964736Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T03:49:57.797989Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone",
+      "summary": "O presidente colombiano, Abelardo de la Espriella, enviou tropas para uma cidade no sudoeste do país depois que uma pessoa foi morta e outra ficou gravemente ferida no que ele afirmou ter sido um ataque fracassado de um drone contra seu helicóptero.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
+      "published_on": "09/12/2026 23:49 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/9d774392-ead2-48de-8a99-3819755c512a/thumbnail/1200x630/a7cfc89973e8400d58889b2ffc3e5d8d/gettyimages-2292311770.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente da Colômbia diz que foi alvo de ataque de drone",
       "summary": "O presidente Abelardo De La Espriella disse que um drone explosivo tinha como alvo seu helicóptero, matando uma pessoa a vários quarteirões da pista de pouso.",
@@ -15,19 +28,6 @@
       "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
       "published_on": "09/12/2026 23:05 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone",
-      "summary": "O presidente colombiano, Abelardo de la Espriella, enviou tropas para uma cidade no sudoeste do país depois que uma pessoa foi morta e outra ficou gravemente ferida no que ele afirmou ter sido um ataque fracassado de um drone contra seu helicóptero.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/",
-      "published_on": "09/12/2026 22:32 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/9d774392-ead2-48de-8a99-3819755c512a/thumbnail/1200x630/a7cfc89973e8400d58889b2ffc3e5d8d/gettyimages-2292311770.jpg",
       "selection": "automatic"
     },
     {
