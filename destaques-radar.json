@@ -1,7 +1,7 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T14:19:31.652331Z",
+  "checked_at": "2026-12-10T14:24:54.843455Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "No meio da estagnação económica, Moscovo centra-se numa guerra de desgaste e na mudança da Europa para a direita",
+      "summary": "Enquanto Vladimir Putin realiza a sua conferência de imprensa anual, a Rússia enfrenta uma economia civil estagnada, ataques contínuos da Ucrânia às suas refinarias de petróleo e um progresso lento no campo de batalha. No entanto, Alexander Titov, professor de História Europeia Moderna na Queen’s University Belfast, não vê nenhuma crise imediata para o presi",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right",
+      "published_on": "10/12/2026 07:16 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/28fa6394-f489-11f1-9fa4-af8654021c81/w:1024/p:16x9/EN-20261210-080654-081443-CS.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Porque é que a Reserva Federal dos EUA está a aumentar as taxas de juro e irá reduzir a inflação?",
       "summary": "Analistas dizem que a medida deverá ajudar a controlar o aumento dos preços, mas possivelmente à custa de um aumento do desemprego.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
       "published_on": "10/12/2026 08:19 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a8477bd2f-1796899959_38c993-1796900473.jpg?resize=1200%2C630&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como a adesão da China à OMC mudou o comércio global para sempre",
-      "summary": "As ondas de choque da adesão da China à Organização Mundial do Comércio ainda estão a remodelar a economia global após 25 anos. A adesão foi um grande erro do Ocidente ou os benefícios superaram os custos?",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
-      "published_on": "10/12/2026 06:25 (Boa Vista)",
-      "image": "https://static.dw.com/image/76885019_6.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Nvidia reduz o salário de Jensen Huang para US$ 1 e alerta sobre possíveis multas após suposto escândalo de espionagem na China",
-      "summary": "A conduta de Huang levou a várias investigações sobre as operações da Nvidia.",
+      "title": "Como a guerra destruiu o outrora elogiado sistema de saúde do Irão",
+      "summary": "O sistema médico do Irão já foi considerado um dos melhores do Médio Oriente. Mas agora a guerra com os Estados Unidos e Israel, as sanções e os bloqueios deixaram-no cambaleante.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Saúde",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published_on": "10/12/2026 06:10 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "published_on": "10/12/2026 10:08 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
