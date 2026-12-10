@@ -1,8 +1,8 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T12:49:41.601763Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T12:54:49.726398Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques de militantes no norte de Moçambique deslocaram mais de 54 mil pessoas, diz ONU",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Nvidia reduz o salário de Jensen Huang para US$ 1 e alerta sobre possíveis multas após suposto escândalo de espionagem na China",
-      "summary": "A conduta de Huang levou a várias investigações sobre as operações da Nvidia.",
+      "title": "IA anuncia 'nova era' na guerra, diz Macron ao alto escalão militar da França",
+      "summary": "O uso crescente da inteligência artificial (IA) anuncia uma nova era de guerra que transformará a forma como os conflitos são travados, disse quinta-feira o presidente francês, Emmanuel Macron, num discurso que marcou o 150º aniversário da École de Guerre, uma escola de formação para oficiais superiores em Paris.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published_on": "10/12/2026 06:10 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+      "published_on": "10/12/2026 05:22 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/d2c71d20-f477-11f1-b780-f11af202405b/w:1024/p:16x9/AFP-20260714-C24W8HE-v1-MidRes-FranceBastilleDayParade.jpg",
       "selection": "automatic"
     }
   ]
