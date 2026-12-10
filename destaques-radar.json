@@ -1,9 +1,22 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T04:31:41.076289Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T04:37:03.319887Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Guerra na Ucrânia: Vladimir Putin faz da “libertação de Donetsk” uma prioridade, segundo o Ministério da Defesa russo",
+      "summary": "Depois de uma reunião com Valery Gerasimov, chefe do Estado-Maior das forças armadas russas, o presidente russo designou “a libertação completa da ‘República Popular de Donetsk’ como uma das tarefas prioritárias”, podemos ler numa publicação no Telegram do ministério.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html",
+      "published_on": "10/12/2026 00:33 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/09/345/0/5534/2767/1440/720/60/0/736751d_ftp-1-6jnxwnjxuomf-2026-12-09t105839z-751239019-rc2a4pa1jsq0-rtrmadp-3-ukraine-crisis-russia-putin.JPG",
+      "selection": "automatic"
+    },
     {
       "title": "Ataque de drone ao helicóptero do presidente colombiano De la Espriella mata uma pessoa",
       "summary": "Um drone que tinha como alvo o helicóptero do presidente colombiano Abelardo de la Espriella errou o alvo na cidade de Pasto, perto do Equador, matando uma pessoa e ferindo gravemente outra.",
@@ -28,19 +41,6 @@
       "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
       "published_on": "10/12/2026 00:04 (Boa Vista)",
       "image": "https://static.dw.com/image/80185946_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Colômbia: depois de um ataque que deixou um morto, o presidente Abelardo de la Espriella denuncia um “ataque” contra sua pessoa",
-      "summary": "A explosão ocorreu em Pasto, no departamento de Nariño, perto da fronteira com o Equador, onde atuam vários grupos armados. O chefe de Estado, que visita esta região do sudoeste do país assolada pela violência, acredita que o drone tinha como alvo o helicóptero que o transportava.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
-      "published_on": "09/12/2026 20:40 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/09/0/2/4524/3016/1440/960/60/0/8933bd6_ftp-1-kvh0vmhquq1z-2026-12-09t224343z-1409567025-rc2l4paw4si9-rtrmadp-3-colombia-politics-attack.JPG",
       "selection": "automatic"
     },
     {
