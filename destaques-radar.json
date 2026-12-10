@@ -1,22 +1,9 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T11:51:48.702169Z",
+  "checked_at": "2026-12-10T11:56:57.742124Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Ataques de militantes no norte de Moçambique deslocam mais de 54 mil pessoas, diz ONU",
-      "summary": "MAPUTO, Moçambique (AP) — Uma onda de ataques perpetrados por militantes no norte de Moçambique deslocou mais de 54 mil pessoas desde finais de Novembro, informou a agência humanitária das Nações Unidas. Mais da metade das pessoas forçadas a fugir da violência eram crianças, disse quarta-feira. Em comentários separados, ONU…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/mozambique-attacks-violence-cabo-delgado-un-7319a2536522ea5575498dd250193882?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "10/12/2026 06:21 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/3c6e58d6517c96325ce8949129019fd28a1f12a0/_xlarge.jpeg",
-      "selection": "automatic"
-    },
     {
       "title": "Presidente colombiano diz que seu helicóptero foi alvo de ataque de drone que matou mulher",
       "summary": "Uma mulher foi morta quando um drone colidiu com uma casa, no que o presidente Abelardo de la Espriella chamou de “ataque terrorista”.",
@@ -54,6 +41,19 @@
       "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right",
       "published_on": "10/12/2026 07:16 (Boa Vista)",
       "image": "https://s.france24.com/media/display/28fa6394-f489-11f1-9fa4-af8654021c81/w:1024/p:16x9/EN-20261210-080654-081443-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A guerra da Rússia na Ucrânia pode voltar a atingir a Líbia, diz enviado da ONU à Euronews",
+      "summary": "A enviada da ONU para a Líbia, Hanna Tetteh, disse à Euronews que os ataques de drones de Novembro a dois navios ao largo de Benghazi criaram tensões que a ONU conseguiu conter até agora, mas não tem a certeza se o poderá fazer novamente. Ela também disse que a ONU está trabalhando para tratar igualmente os governos rivais da Líbia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
+      "published_on": "10/12/2026 07:04 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/38/54/696x392_cmsv2_9d3b4a83-54d6-5fbd-87ad-faf2e6c0c05a-10023854.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "IA anuncia 'nova era' na guerra, diz Macron ao alto escalão militar da França",
-      "summary": "O uso crescente da inteligência artificial (IA) anuncia uma nova era de guerra que transformará a forma como os conflitos são travados, disse quinta-feira o presidente francês, Emmanuel Macron, num discurso que marcou o 150º aniversário da École de Guerre, uma escola de formação para oficiais superiores em Paris.",
+      "title": "A Nvidia reduz o salário de Jensen Huang para US$ 1 e alerta sobre possíveis multas após suposto escândalo de espionagem na China",
+      "summary": "A conduta de Huang levou a várias investigações sobre as operações da Nvidia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-      "published_on": "10/12/2026 05:22 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/d2c71d20-f477-11f1-b780-f11af202405b/w:1024/p:16x9/AFP-20260714-C24W8HE-v1-MidRes-FranceBastilleDayParade.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published_on": "10/12/2026 06:10 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "selection": "automatic"
     }
   ]
