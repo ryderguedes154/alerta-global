@@ -1,8 +1,8 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T11:15:48.679963Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-10T11:20:59.230019Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques de militantes no norte de Moçambique deslocam mais de 54 mil pessoas, diz ONU",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Em meio à estagnação econômica, Moscou se concentra em uma guerra de desgaste e na guinada da Europa para a direita",
+      "summary": "Enquanto Vladimir Putin realiza sua conferência de imprensa anual, a Rússia enfrenta uma economia civil estagnada, ataques ucranianos contínuos às suas refinarias de petróleo e um progresso lento no campo de batalha. No entanto, Alexander Titov, professor de História Europeia Moderna na Queen's University Belfast, não vê nenhuma crise imediata para o preside",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right",
+      "published_on": "10/12/2026 07:16 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/28fa6394-f489-11f1-9fa4-af8654021c81/w:1024/p:16x9/EN-20261210-080654-081443-CS.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "A guerra da Rússia na Ucrânia pode voltar a atingir a Líbia, diz enviado da ONU à Euronews",
       "summary": "A enviada da ONU para a Líbia, Hanna Tetteh, disse à Euronews que os ataques de drones de Novembro a dois navios ao largo de Benghazi criaram tensões que a ONU conseguiu conter até agora, mas não tem a certeza se o poderá fazer novamente. Ela também disse que a ONU está trabalhando para tratar igualmente os governos rivais da Líbia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
       "published_on": "10/12/2026 06:25 (Boa Vista)",
       "image": "https://static.dw.com/image/76885019_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Fed aumenta as taxas de juros enquanto Trump exige um corte – eis o que isso significa",
-      "summary": "As decisões sobre taxas de juros do Federal Reserve afetam tudo, desde hipotecas a empréstimos para automóveis",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "published_on": "09/12/2026 17:05 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
       "selection": "automatic"
     },
     {
