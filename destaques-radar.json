@@ -1,7 +1,7 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-10T14:30:06.770574Z",
+  "checked_at": "2026-12-10T14:35:20.595377Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Após dez anos de atraso, a União Europeia adota um “espaço Schengen militar”",
-      "summary": "Pressionados a reagir pela guerra na Ucrânia, os Estados-membros e o Parlamento Europeu acordaram, quinta-feira, 10 de dezembro, num regulamento que facilita a transferência de tropas e equipamento militar através do território europeu. Um pedido antigo do Estado-Maior da Aliança Atlântica para melhor defender o continente.",
+      "title": "Como a guerra com os EUA quebrou o outrora elogiado sistema de saúde do Irã",
+      "summary": "A pressão dos EUA para isolar o Irão com um bloqueio naval, sanções punitivas e outras medidas económicas levou à escassez e ao aumento dos custos de medicamentos, vacinas e tratamentos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "published_on": "10/12/2026 10:30 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Putin dobra a aposta na guerra na Ucrânia e faz ameaça nuclear velada em conferência de imprensa anual",
+      "summary": "O presidente russo afirma que Moscou está vencendo no campo de batalha e desafia os líderes do Reino Unido e da França a negarem publicamente conversas telefônicas falsas na Europa ao vivo – atualizações mais recentes Vladimir Putin prometeu prosseguir com a guerra na Ucrânia e reforçar a presença militar da Rússia no enclave báltico de Kaliningrado, usando ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/10/apres-dix-ans-d-atermoiements-l-union-europeenne-se-dote-d-un-espace-schengen-militaire_6820327_3210.html",
-      "published_on": "10/12/2026 09:58 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/17/0/16/8416/5611/1440/960/60/0/fa947da_upload-1-tc1frzmxropc-exercice-militaire-koalicja-elias-faye-15-nov-2026-35.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "published_on": "10/12/2026 10:29 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/3ff0bc59d4bb4bb1d963580bf1fac9050898fa2c/613_0_3998_3199/master/3998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f3c955bc54dacc0bec561d4e83ed5fd1",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
       "published_on": "09/12/2026 12:46 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A Nvidia reduz o salário de Jensen Huang para US$ 1 e alerta sobre possíveis multas após suposto escândalo de espionagem na China",
-      "summary": "A conduta de Huang levou a várias investigações sobre as operações da Nvidia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published_on": "10/12/2026 06:10 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "selection": "automatic"
     }
   ]
