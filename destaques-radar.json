@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T17:15:58.239581Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T17:21:15.978404Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -44,21 +44,34 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataques russos em ônibus de Zaporizhzhia matam 25, enquanto general ucraniano é morto em Kiev - Europa ao vivo",
-      "summary": "O presidente da Ucrânia, Volodymyr Zelenskyy, disse que um ataque a um ônibus em Zaporizhzhia foi “absolutamente insano, selvagem” Quatro mortos em suposto atentado com carro-bomba no centro de Kiev Virando para a Ucrânia, o gabinete do procurador-geral do país disse que a explosão desta manhã no centro de Kiev foi provisoriamente classificada como um ato te",
+      "title": "Trump diz que Putin concordou com dois cessar-fogo de 3 dias nas festas de fim de ano",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, anunciou nesta sexta-feira (11) que o presidente da Rússia, Vladimir Putin, concordou com dois períodos de cessar-fogo temporário em sua guerra com a Ucrânia. Em um post na rede Truth Social, Trump disse que Putin se comprometeu a não fazer ataques entre os dias 31 de dezembro e 2 de janeiro e também entre 6 e 8",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "published_on": "11/12/2026 12:40 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/afbd84e469074f6e1cd23d4e9569a509d433fef4/347_70_910_728/master/910.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=181122823809194fd77c180de21f877f",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/11/trump-diz-que-putin-concordou-com-dois-cessar-fogo-de-3-dias-nas-festas-de-fim-de-ano.ghtml",
+      "published_on": "11/12/2026 13:12 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/6I2bUNag8FY2tgR5w1Km-iObXXE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/H/fxA5A4Seaxp9RPJb2Wiw/2026-12-01t110137z-533820260-rc2xyoadq43s-rtrmadp-3-ukraine-crisis-attack-kyiv.jpg",
       "selection": "automatic"
     },
     {
-      "title": "A China afirma ter concordado em expandir os laços militares com o Reino Unido",
-      "summary": "Nenhum relato britânico sobre as conversas foi publicado, três semanas após o ministro da Defesa de Pequim ter feito a primeira visita desse tipo a Londres em um quarto de século.",
+      "title": "Guerra na Ucrânia: ataques \"insanos e selvagens\" russos em ônibus de Zaporizhzhia matam pelo menos 25",
+      "summary": "A Rússia atingiu dois ônibus na cidade de Zaporizhzhia, no sul da Ucrânia, na sexta-feira, matando pelo menos 25 pessoas, disseram autoridades ucranianas. Os ataques ocorreram no mesmo dia em que um suposto carro-bomba russo deixou quatro pessoas mortas na capital ucraniana, Kiev, entre elas altos funcionários militares, segundo Kiev. Zelensky descreveu a gr",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+      "published_on": "11/12/2026 12:56 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/8101d060-f581-11f1-bdc4-79671445f994/w:1024/p:16x9/EN-20261211-160219-160534-CS-01.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Reino Unido minimiza a afirmação da China sobre laços militares mais estreitos",
+      "summary": "As conversas são um canal de longa data entre as duas forças armadas e ocorreram três semanas após o ministro da Defesa de Pequim ter feito a primeira visita desse tipo a Londres em 26 anos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -67,19 +80,6 @@
       "url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
       "published_on": "11/12/2026 12:21 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/03/10/03/696x392_cmsv2_4ec23829-67d3-55cd-8492-f04a1cf481ea-10031003.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataque russo a ônibus na Ucrânia mata 20 pessoas, e general sênior morre em atentado a carro em Kiev",
-      "summary": "Volodymyr Zelenskyy descreve o incidente de Zaporíjia como \"insano e selvagem\" e um ataque deliberado de Moscou. Europe live – últimas notícias. A Rússia matou 20 pessoas em um ataque a um ônibus público no sudeste da Ucrânia, descrito por Volodymyr Zelenskyy como insano e selvagem, enquanto quatro pessoas, incluindo um dos oficiais militares mais antigos e ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-      "published_on": "11/12/2026 11:48 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/5d4983821442d9c655ec58f15f839f960c42f967/673_108_1379_1103/master/1379.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=af5fb33594420d62a3f08b2c867dee24",
       "selection": "automatic"
     },
     {
