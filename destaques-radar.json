@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T05:24:30.414899Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T05:29:45.546751Z",
+  "status": "checado",
   "items": [
     {
       "title": "O príncipe herdeiro saudita não participará da cúpula do G20 na Flórida, à medida que os ataques dos houthis ao reino se intensificam",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Primeiro-ministro tranquiliza australianos após ciberataque atingir o governo e gigante do varejo permanecer offline",
-      "summary": "Anthony Albanese afirma que está trabalhando \"para proteger os clientes australianos e a infraestrutura\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "published_on": "10/12/2026 23:11 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/034f/live/bf69fbd0-f50d-11f1-8182-3d078ed85d92.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Economia de Israel preparada para a era pós-Netanyahu",
       "summary": "A economia de Israel está preparada para um novo capítulo, à medida que o novo primeiro-ministro Gadi Eisenkot põe fim aos anos de Benjamin Netanyahu no poder. O crescimento do PIB revelou-se resiliente, embora Eisenkot tenha alertado que o crescente isolamento diplomático do país poderia prejudicar a sua economia. Também no programa - o CEO da Nvidia, Jense",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
       "published_on": "10/12/2026 12:12 (Boa Vista)",
       "image": "https://s.france24.com/media/display/b1c31822-f4b3-11f1-96cb-79671445f994/w:1024/p:16x9/Macron-AI-warfare-thumbnail.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Revelado: o ciberataque à Woolworths foi muito maior do que o relatado, afetando câmeras de segurança e caixas registradoras de frangos assados",
+      "summary": "Exclusivo: Documentos internos enviados aos funcionários da Woolworths revelam a extensão do ataque hacker que derrubou os serviços de compras online do supermercado AO VIVO: Ataques cibernéticos na Austrália – últimas notícias e atualizações O Departamento do Procurador-Geral da Austrália foi alvo de um ataque cibernético enquanto a Woolworths permanece off",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "published_on": "10/12/2026 21:56 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/282a5e1b6a7f0007001555046af47265450e9913/286_0_2864_2292/master/2864.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=595d02e7d03e184d52c4791fd5c1a51d",
       "selection": "automatic"
     }
   ]
