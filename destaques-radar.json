@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T10:00:31.550273Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T10:05:57.109531Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -31,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Japão instala mísseis de longo alcance perto da Rússia",
-      "summary": "O Japão instalou mísseis de longo alcance nesta sexta-feira (11) na ilha de Hokkaido, no norte do país, perto da Rússia, anunciou o Ministério da Defesa nipônico, em uma iniciativa que pode acirrar as tensões com Moscou. A instalação já estava prevista como parte dos esforços do Japão para reforçar sua capacidade de contra-ataque e dissuadir possíveis ataque",
+      "title": "Japão implanta mísseis de longo alcance perto da Rússia em meio ao azedamento das relações com Moscou",
+      "summary": "A Rússia apresentou um protesto na embaixada japonesa em Moscou na segunda-feira sobre a instalação planejada.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/11/japao-instala-misseis-de-longo-alcance-perto-da-russia.ghtml",
-      "published_on": "11/12/2026 05:22 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/bA0c0JkdF1Bh8lYuAKJ7q_DfonY=/3591x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/h/HvkYK3SHeZvfs0JwrbTQ/2026-05-06t065006z-336785952-rc2d3ladhw6u-rtrmadp-3-philippines-usa-military.jpg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+      "published_on": "11/12/2026 05:58 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/03/01/58/696x392_cmsv2_19fc8562-f321-5c21-9b79-fe370f8797bb-10030158.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A guerra no Sudão, uma pedra no sapato de Lana Nusseibeh, candidata dos Emirados à chefia da ONU",
+      "summary": "Enquanto a diplomata tenta suceder a António Guterres como Secretário-Geral das Nações Unidas, o envolvimento de Abu Dhabi na guerra no Sudão está a enfraquecer a sua campanha. Acusados ​​de armar os paramilitares das Forças de Apoio Rápido, os Emirados Árabes Unidos são também acusados ​​das suas tentativas de obstruir as investigações da ONU.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/11/la-guerre-au-soudan-epine-dans-le-pied-de-lana-nusseibeh-candidate-emiratie-a-la-tete-de-l-onu_6820683_3212.html",
+      "published_on": "11/12/2026 05:30 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/30/0/0/4999/3333/1440/960/60/0/553156d_ftp-1-omre9gmzpdhj-2026-11-30t230120z-1949744831-rc2wboa9ud0z-rtrmadp-3-un-secretarygeneral.JPG",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
       "published_on": "11/12/2026 05:00 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Bombardeio militar na Colômbia mata 20 membros de facção, diz presidente",
-      "summary": "Abelardo De la Espriella afirmou que operação teve como alvo membros de grupo armado ligado a dissidentes das Farc ao norte do departamento de Antioquia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
-      "published_on": "11/12/2026 04:06 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-09T112413Z_1_LYNXMPEMB80Z5_RTROPTP_4_ISRAEL-POLITICS.jpg?w=200",
       "selection": "automatic"
     },
     {
