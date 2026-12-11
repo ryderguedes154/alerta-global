@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T22:24:49.998067Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T22:29:58.577146Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -39,7 +39,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "published_on": "11/12/2026 17:09 (Boa Vista)",
+      "published_on": "11/12/2026 18:21 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
       "selection": "automatic"
     },
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Como a guerra econômica dos EUA destruiu o sistema de saúde do Irã, outrora elogiado",
+      "summary": "A pressão dos EUA para isolar o Irã com um bloqueio naval, sanções punitivas e outras medidas econômicas levou à escassez e ao aumento dos custos de medicamentos, vacinas e tratamentos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "published_on": "11/12/2026 18:25 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Senado avança com projeto de lei de financiamento de curto prazo para evitar paralisação; Trump e Putin discutem cessar-fogo na Ucrânia – Política dos EUA ao vivo",
       "summary": "O Senado dá um passo importante para aprovar o projeto de lei, com a votação final prevista para hoje à tarde. Trump afirma que o presidente russo concordou com um \"cessar-fogo de fim de ano\" na guerra com a Ucrânia. Cadastre-se para receber o e-mail de notícias de última hora dos EUA. Um tribunal federal de segunda instância impediu o governo de Donald Trum",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -65,7 +78,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "published_on": "11/12/2026 17:32 (Boa Vista)",
+      "published_on": "11/12/2026 18:08 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3c4055147e3867839b2cb178a1f92e18",
       "selection": "automatic"
     },
@@ -93,19 +106,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/11/governo-trump-acaba-com-reunificacao-de-familias-imigrantes-de-7-paises-latinos.ghtml",
       "published_on": "11/12/2026 09:08 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/aXyNVVWsq60bPQtSWJG7V6w9CH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/9/jd0F5xTUOKSVRgim8nnA/2026-11-16t144017z-1345596019-rc22poaux99k-rtrmadp-3-usa-trump.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Novo terremoto leva moradores às ruas da capital da Venezuela",
-      "summary": "Um terremoto moderado abalou Caracas e o estado costeiro vizinho de La Guaira na quinta-feira, 10 de dezembro de 2026, mandando moradores assustados para as ruas. O tremor reavivou memórias dos terremotos devastadores de junho.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
-      "published_on": "11/12/2026 03:29 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
       "selection": "automatic"
     }
   ]
