@@ -1,7 +1,7 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T07:53:34.356623Z",
+  "checked_at": "2026-12-11T07:59:01.107374Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Nas perguntas e respostas de Putin, as perguntas variaram desde questões de guerra e paz até a última vez que ele dançou",
-      "summary": "As perguntas ao presidente Vladimir Putin variaram desde as extremamente sérias – sobre questões de guerra e paz – até às tolas, como quando o líder russo dançou pela última vez. A 25ª edição da conferência de imprensa anual e do call-in show de Putin ocorreu na quinta-feira, dando mais uma oportunidade para ...",
+      "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
+      "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
+      "category": "Economia",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/putin-russia-questions-ukraine-war-77e71b96e8ec63a7410a89a77a7d2554?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "10/12/2026 15:54 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/985c748240672e9dd15c905619822c6ead27e909/_large.jpeg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_on": "11/12/2026 03:58 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
       "selection": "automatic"
     },
     {
@@ -54,6 +54,19 @@
       "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
       "published_on": "11/12/2026 02:23 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7aae02e32cc88467f81d9136c7089d34",
+      "selection": "automatic"
+    },
+    {
+      "title": "Câmara dos Representantes dos EUA vota novamente para pôr fim à guerra com o Irã, com o apoio de quatro republicanos",
+      "summary": "Quatro republicanos se juntam aos democratas para apoiar a medida, enquanto os legisladores também pressionam para cortar o financiamento da guerra.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+      "published_on": "11/12/2026 00:16 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__2309009614__v1__HighRes__RepsMassieAndKhannaHoldPressConferenceOnEndi-1796957805.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -80,19 +93,6 @@
       "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
       "published_on": "10/12/2026 15:22 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Economia de Israel preparada para a era pós-Netanyahu",
-      "summary": "A economia de Israel está preparada para um novo capítulo, à medida que o novo primeiro-ministro Gadi Eisenkot põe fim aos anos de Benjamin Netanyahu no poder. O crescimento do PIB revelou-se resiliente, embora Eisenkot tenha alertado que o crescente isolamento diplomático do país poderia prejudicar a sua economia. Também no programa - o CEO da Nvidia, Jense",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
-      "published_on": "10/12/2026 17:43 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/a984e6e4-f4e1-11f1-9bd6-efe0e62d6892/w:1024/p:16x9/capture-32b9907d.jpg",
       "selection": "automatic"
     },
     {
