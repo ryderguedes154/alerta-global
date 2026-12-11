@@ -1,7 +1,7 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T20:29:06.833650Z",
+  "checked_at": "2026-12-11T20:34:18.337688Z",
   "status": "checado",
   "items": [
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Como a guerra econômica dos EUA destruiu o sistema de saúde do Irã, outrora elogiado",
-      "summary": "A pressão dos EUA para isolar o Irã com um bloqueio naval, sanções punitivas e outras medidas econômicas levou à escassez e ao aumento dos custos de medicamentos, vacinas e tratamentos.",
+      "title": "Novo terremoto leva moradores às ruas da capital da Venezuela",
+      "summary": "Um terremoto moderado abalou Caracas e o estado costeiro vizinho de La Guaira na quinta-feira, 10 de dezembro de 2026, mandando moradores assustados para as ruas. O tremor reavivou memórias dos terremotos devastadores de junho.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-      "published_on": "10/12/2026 15:22 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
+      "published_on": "11/12/2026 03:29 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
       "selection": "automatic"
     }
   ]
