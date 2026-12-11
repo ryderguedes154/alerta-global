@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T10:42:37.061943Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T10:47:46.013934Z",
+  "status": "checado",
   "items": [
     {
       "title": "Os preços do petróleo caem para o nível mais baixo desde agosto, em meio a esperanças de desescalada na guerra com o Irã",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataques russos matam seis e atingem infraestruturas importantes em toda a Ucrânia",
+      "summary": "A Rússia está a tentar dividir a Ucrânia em duas, atacando pontes importantes que dividem o país, diz o Presidente Zelenskyy.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+      "published_on": "11/12/2026 06:26 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b07dde5-1795677669.jpg?resize=1200%2C675",
+      "selection": "automatic"
+    },
+    {
       "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
       "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,19 +80,6 @@
       "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
       "published_on": "11/12/2026 05:58 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/03/01/58/696x392_cmsv2_19fc8562-f321-5c21-9b79-fe370f8797bb-10030158.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente da Colômbia declara 20 rebeldes das FARC mortos em ataque de gangues",
-      "summary": "O presidente Abelardo De La Espriella supervisionou a repressão a grupos rebeldes e gangues de traficantes desde que assumiu o poder.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-      "published_on": "11/12/2026 05:57 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b9941badf-1796970817.jpg?resize=1200%2C675",
       "selection": "automatic"
     },
     {
