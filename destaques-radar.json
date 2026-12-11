@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T18:45:21.798845Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T18:50:31.900649Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -28,6 +28,19 @@
       "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
       "published_on": "11/12/2026 10:24 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/RAuwdr4Ob-b1eI5Lpk8bhrxbjUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/B/bO6AW7TomvwKrBdz8GwA/fotojet-2-.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques mortais na Ucrânia matam pelo menos 25 pessoas, incluindo importantes militares",
+      "summary": "O presidente da Ucrânia, Volodymyr Zelensky, condena as ações da Rússia como \"absolutamente insanas e selvagens\".",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published_on": "11/12/2026 14:47 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
       "published_on": "11/12/2026 12:56 (Boa Vista)",
       "image": "https://s.france24.com/media/display/8101d060-f581-11f1-bdc4-79671445f994/w:1024/p:16x9/EN-20261211-160219-160534-CS-01.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Reino Unido minimiza a afirmação da China sobre laços militares mais estreitos",
-      "summary": "As conversas são um canal de longa data entre as duas forças armadas e ocorreram três semanas após o ministro da Defesa de Pequim ter feito a primeira visita desse tipo a Londres em 26 anos.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
-      "published_on": "11/12/2026 12:21 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/03/10/03/696x392_cmsv2_4ec23829-67d3-55cd-8492-f04a1cf481ea-10031003.jpg",
       "selection": "automatic"
     },
     {
