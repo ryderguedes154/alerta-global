@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T08:09:19.798917Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T08:15:04.176845Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
+      "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_on": "11/12/2026 04:12 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Os atletas que se preparam para a guerra no leste da Europa",
       "summary": "Para a atiradora esportiva Aili Popp, a prontidão para o combate é parte da vida cotidiana DW Para muitos atletas na Letônia, Lituânia e Estônia, o treinamento não termina mais na linha de chegada, no gelo ou no estande de tiro. Desde a invasão russa da Ucrânia, a defesa se tornou um elemento cada vez mais presente no cotidiano dos países bálticos. Aptidão f",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/11/os-atletas-que-se-preparam-para-a-guerra-no-leste-da-europa.ghtml",
       "published_on": "11/12/2026 04:00 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/yiIhR5QyGrCTiUBzgNc0uubLnq4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/h/Uo29krTsGcd4i9wK7pAA/fotojet-51-.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
-      "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "published_on": "11/12/2026 03:58 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
       "selection": "automatic"
     },
     {
