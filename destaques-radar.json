@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T11:55:38.179102Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T12:00:57.254267Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -15,6 +15,19 @@
       "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
       "published_on": "11/12/2026 02:16 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=07339f53cee7525d56113708d366706a",
+      "selection": "automatic"
+    },
+    {
+      "title": "Carro-bomba explode em Kiev, um novo tipo de ataque na capital da Ucrânia",
+      "summary": "O ataque de sabotagem incomum levantou questões sobre novas táticas por parte da Rússia para atacar a Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "published_on": "11/12/2026 07:54 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-lzfv/11int-ukraine-car-bomb-lzfv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
       "published_on": "11/12/2026 06:07 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Japão implanta mísseis de longo alcance perto da Rússia em meio ao azedamento das relações com Moscou",
-      "summary": "A Rússia apresentou um protesto na embaixada japonesa em Moscou na segunda-feira sobre a instalação planejada.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-      "published_on": "11/12/2026 05:58 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/03/01/58/696x392_cmsv2_19fc8562-f321-5c21-9b79-fe370f8797bb-10030158.jpg",
       "selection": "automatic"
     },
     {
