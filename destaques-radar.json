@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T07:15:51.912694Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T07:21:49.744513Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Putin responde a perguntas sobre a guerra na Ucrânia em conferência de imprensa anual e por telefone",
-      "summary": "O presidente Vladimir Putin vangloriou-se, numa conferência de imprensa transmitida pela televisão nacional, na quinta-feira, de que a Rússia tem muito mais armas nucleares no campo de batalha do que a NATO e afirmou que as suas forças estão a obter ganhos na Ucrânia, mesmo quando o conflito de quase cinco anos tem um impacto crescente na economia russa. Put",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
-      "published_on": "10/12/2026 12:00 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/8ac17088-f4af-11f1-908a-f7e012e49acf/w:1024/p:16x9/EN-20261210-151849-152057-CS.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Economia de Israel preparada para a era pós-Netanyahu",
       "summary": "A economia de Israel está preparada para um novo capítulo, à medida que o novo primeiro-ministro Gadi Eisenkot põe fim aos anos de Benjamin Netanyahu no poder. O crescimento do PIB revelou-se resiliente, embora Eisenkot tenha alertado que o crescente isolamento diplomático do país poderia prejudicar a sua economia. Também no programa - o CEO da Nvidia, Jense",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
       "published_on": "10/12/2026 12:12 (Boa Vista)",
       "image": "https://s.france24.com/media/display/b1c31822-f4b3-11f1-96cb-79671445f994/w:1024/p:16x9/Macron-AI-warfare-thumbnail.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "No meio da estagnação económica, Moscovo centra-se numa guerra de desgaste e na mudança da Europa para a direita",
+      "summary": "Enquanto Vladimir Putin realiza a sua conferência de imprensa anual, a Rússia enfrenta uma economia civil estagnada, ataques contínuos da Ucrânia às suas refinarias de petróleo e um progresso lento no campo de batalha. No entanto, Alexander Titov, professor de História Europeia Moderna na Queen’s University Belfast, não vê nenhuma crise imediata para o presi",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right",
+      "published_on": "10/12/2026 07:16 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/28fa6394-f489-11f1-9fa4-af8654021c81/w:1024/p:16x9/EN-20261210-080654-081443-CS.jpg",
       "selection": "automatic"
     }
   ]
