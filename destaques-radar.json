@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T20:39:28.520559Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T20:44:37.960005Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump diz que Putin concordou com um cessar-fogo de fim de ano com a Ucrânia",
+      "summary": "O presidente Trump disse na sexta-feira que o presidente russo, Vladimir Putin, concordou com um cessar-fogo com a Ucrânia para marcar o Ano-Novo e o Natal Ortodoxo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+      "published_on": "11/12/2026 16:41 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/40e4ffe6-f2a9-4d45-a2fd-b0db0a27e69e/thumbnail/1200x630g2/bb0daec3c94f8a71e60ca483f1e0fa8a/gettyimages-2305266300.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Chanceler alemão bate boca com governador de extrema direita por causa da guerra na Ucrânia em 1ª reunião nacional",
       "summary": "O chanceler alemão, Friedrich Merz, e o governador Ulrich Siegmund Reuters O chanceler alemão, Friedrich Merz, e o governador de extrema direita do estado da Saxônia-Anhalt, Ulrich Siegmund, protagonizaram uma discussão acalorada nesta sexta-feira (11), durante uma reunião em Berlim. O motivo do embate foi o apoio da Alemanha à Ucrânia na guerra contra a Rús",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,19 +80,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/11/chanceler-alemao-bate-boca-com-governador-de-extrema-direita-por-causa-da-guerra-na-ucrania-em-1a-reuniao-nacional.ghtml",
       "published_on": "11/12/2026 16:06 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/98m85uuhuIVKCMi_ELtnKK9yy5U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/W/y2f0vDQqAwmk0lu9fhsw/montagem-horizontal-1280x720px-12-.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Senado avança com projeto de lei de financiamento de curto prazo para evitar paralisação; Trump e Putin discutem cessar-fogo na Ucrânia – Política dos EUA ao vivo",
-      "summary": "O Senado dá um passo importante para aprovar o projeto de lei, com a votação final prevista para hoje à tarde. Trump afirma que o presidente russo concordou com um \"cessar-fogo de fim de ano\" na guerra com a Ucrânia. Cadastre-se para receber o e-mail de notícias de última hora dos EUA. Um tribunal federal de segunda instância impediu o governo de Donald Trum",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "published_on": "11/12/2026 15:57 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3c4055147e3867839b2cb178a1f92e18",
       "selection": "automatic"
     },
     {
