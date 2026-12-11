@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T13:35:30.177242Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T13:40:46.797465Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Israel lança ataques mortais em Gaza e na Cisjordânia, enquanto Eisenkot assume o poder",
+      "summary": "A violência contínua aumenta a preocupação de que a mudança na liderança israelense provavelmente não melhore a situação no terreno.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+      "published_on": "11/12/2026 09:24 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bed1314c3-1796992275.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Ucrânia: Ataques russos matam dois e ferem dez em Odesa e Dnipro",
       "summary": "Os ataques russos em Odesa e Dnipro, em 10 e 11 de dezembro de 2026, mataram duas pessoas e feriram outras dez. Os bombeiros lutaram contra vários incêndios enquanto edifícios residenciais e comerciais sofriam grandes danos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
       "published_on": "11/12/2026 09:23 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/03/04/90/696x392_cmsv2_051d67ea-7630-55c9-8ae8-b6ceb1f011aa-10030490.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Carro-bomba explode em Kiev, um novo tipo de ataque na capital da Ucrânia",
-      "summary": "O ataque de sabotagem incomum levantou questões sobre novas táticas por parte da Rússia para atacar a Ucrânia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "published_on": "11/12/2026 09:05 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
       "selection": "automatic"
     },
     {
