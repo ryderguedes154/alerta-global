@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T15:36:39.266053Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T15:41:51.752695Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataques russos mortais em toda a Ucrânia enquanto explosão de carro abala Kyiv",
+      "summary": "As forças russas lançaram ataques mortais em toda a Ucrânia, incluindo uma grande barragem noturna contra a região de Kiev com mísseis balísticos. Entretanto, uma explosão que incendiou dois carros no centro de Kiev está a ser investigada como um acto de terrorismo pelas autoridades ucranianas. Gulliver Cragg, da FRANÇA 24, reporta do Dnipro, Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv",
+      "published_on": "11/12/2026 11:25 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/a20bc776-f571-11f1-baee-efe0e62d6892/w:1024/p:16x9/EN-20261211-150539-150857-CS.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Zelenskyy critica ataque “selvagem” a ônibus russos que matou 20 pessoas, horas depois de general ucraniano ser morto em Kiev - Europa ao vivo",
       "summary": "O presidente da Ucrânia, Volodymyr Zelenskyy, disse que um ataque a um ônibus em Zaporizhzhia foi “deliberado” Quatro mortos em suposto atentado com carro-bomba no centro de Kiev Virando para a Ucrânia, o gabinete do procurador-geral do país disse que a explosão desta manhã no centro de Kiev foi provisoriamente classificada como um ato terrorista ao abrir um",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -65,21 +78,8 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "published_on": "11/12/2026 10:46 (Boa Vista)",
+      "published_on": "11/12/2026 11:24 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/7d87df432bac2d78ad14e5f8dfb6724a8c219b8b/0_255_2873_2299/master/2873.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=228d929485a0f4743f2ad868bc75566a",
-      "selection": "automatic"
-    },
-    {
-      "title": "Colômbia prende quatro suspeitos de ataque com drone a presidente",
-      "summary": "Ação intentada contra o helicóptero do mandatário em Pasto deixou dois civis mortos e teria sido planejada por dissidência das Farc",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/colombia-prende-quatro-suspeitos-de-ataque-com-drone-a-presidente/",
-      "published_on": "11/12/2026 10:41 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB8236-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
