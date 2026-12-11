@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T05:45:52.394157Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T05:51:05.003146Z",
+  "status": "checado",
   "items": [
     {
       "title": "O príncipe herdeiro saudita não participará da cúpula do G20 na Flórida, à medida que os ataques dos houthis ao reino se intensificam",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Revelado: o ciberataque à Woolworths foi muito maior do que o relatado, afetando câmeras de segurança e caixas registradoras de frangos assados",
-      "summary": "Exclusivo: Documentos internos enviados aos funcionários da Woolworths revelam a extensão do ataque hacker que derrubou os serviços de compras online do supermercado AO VIVO: Ataques cibernéticos na Austrália – últimas notícias e atualizações O Departamento do Procurador-Geral da Austrália foi alvo de um ataque cibernético enquanto a Woolworths permanece off",
+      "title": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
+      "summary": "Presidente interina Delcy Rodríguez afirmou que não houve relatos de danos significativos; tremor foi sentido na capital Caracas e fez com que pessoas deixassem edifícios",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-      "published_on": "10/12/2026 21:56 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/282a5e1b6a7f0007001555046af47265450e9913/286_0_2864_2292/master/2864.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=595d02e7d03e184d52c4791fd5c1a51d",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
+      "published_on": "10/12/2026 18:16 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/Delcy-Rodriguez-declara-emergencia-na-Venezuela-apos-terremotos-e1782352433595.png?w=200",
       "selection": "automatic"
     }
   ]
