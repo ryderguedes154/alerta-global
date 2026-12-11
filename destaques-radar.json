@@ -1,8 +1,8 @@
 {
   "edition": "10/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T02:59:27.816176Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T03:04:34.717382Z",
+  "status": "checado",
   "items": [
     {
       "title": "O príncipe herdeiro saudita não participará da cúpula do G20 na Flórida, à medida que os ataques dos houthis ao reino se intensificam",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump fala com Xi sobre assassinato de imigrante chinês no metrô de Nova York",
-      "summary": "Presidente dos EUA. Donald Trump diz que conversou com o presidente Xi Jinping sobre a morte por espancamento de um chinês na cidade de Nova York.",
+      "title": "Revelado: o ciberataque à Woolworths foi muito maior do que o relatado, afetando os sistemas de CFTV e de alimentos quentes",
+      "summary": "Exclusivo: Documentos internos enviados aos funcionários da Woolworths revelam a extensão do ataque hacker que derrubou os serviços de compras online do supermercado. O Guardian Australia pode revelar que o ciberataque que interrompeu as compras online da Woolworths foi muito mais abrangente do que o relatado anteriormente. Os hackers não apenas forçaram a g",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-      "published_on": "10/12/2026 16:01 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796932905.jpg?resize=1920%2C1080&quality=80",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "published_on": "10/12/2026 21:56 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/282a5e1b6a7f0007001555046af47265450e9913/286_0_2864_2292/master/2864.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=595d02e7d03e184d52c4791fd5c1a51d",
       "selection": "automatic"
     }
   ]
