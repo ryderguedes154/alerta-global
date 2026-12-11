@@ -1,7 +1,7 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T10:05:57.109531Z",
+  "checked_at": "2026-12-11T10:11:15.661318Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
+      "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_on": "11/12/2026 06:07 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Japão implanta mísseis de longo alcance perto da Rússia em meio ao azedamento das relações com Moscou",
       "summary": "A Rússia apresentou um protesto na embaixada japonesa em Moscou na segunda-feira sobre a instalação planejada.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -44,29 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A guerra no Sudão, uma pedra no sapato de Lana Nusseibeh, candidata dos Emirados à chefia da ONU",
-      "summary": "Enquanto a diplomata tenta suceder a António Guterres como Secretário-Geral das Nações Unidas, o envolvimento de Abu Dhabi na guerra no Sudão está a enfraquecer a sua campanha. Acusados ​​de armar os paramilitares das Forças de Apoio Rápido, os Emirados Árabes Unidos são também acusados ​​das suas tentativas de obstruir as investigações da ONU.",
+      "title": "Presidente da Colômbia declara 20 rebeldes das FARC mortos em ataque de gangues",
+      "summary": "O presidente Abelardo De La Espriella supervisionou a repressão a grupos rebeldes e gangues de traficantes desde que assumiu o poder.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/11/la-guerre-au-soudan-epine-dans-le-pied-de-lana-nusseibeh-candidate-emiratie-a-la-tete-de-l-onu_6820683_3212.html",
-      "published_on": "11/12/2026 05:30 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/30/0/0/4999/3333/1440/960/60/0/553156d_ftp-1-omre9gmzpdhj-2026-11-30t230120z-1949744831-rc2wboa9ud0z-rtrmadp-3-un-secretarygeneral.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Economia do Reino Unido estagna em Outubro, mas crescimento global robusto",
-      "summary": "A economia não conseguiu crescer em Outubro, o que foi mais fraco do que os analistas esperavam.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "published_on": "11/12/2026 05:00 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+      "published_on": "11/12/2026 05:57 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b9941badf-1796970817.jpg?resize=1200%2C675",
       "selection": "automatic"
     },
     {
