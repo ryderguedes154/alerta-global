@@ -1,7 +1,7 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T14:43:50.580207Z",
+  "checked_at": "2026-12-11T14:49:01.480035Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "published_on": "11/12/2026 09:53 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
+      "summary": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados Unidos. As divergências entre os dois países aumentam o risco de que o encontro termine mais uma vez sem um comunicado final, segundo duas f",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+      "published_on": "11/12/2026 10:24 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/RAuwdr4Ob-b1eI5Lpk8bhrxbjUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/B/bO6AW7TomvwKrBdz8GwA/fotojet-2-.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
       "published_on": "11/12/2026 09:05 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã decreta novo feriado para economizar energia",
-      "summary": "Já na quarta-feira, véspera do fim de semana, as autoridades decidiram de forma improvisada um dia de descanso forçado, fechando órgãos públicos e escolas em todo o país para limitar o consumo de gás e eletricidade.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/11/l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_6820696_3210.html",
-      "published_on": "11/12/2026 06:54 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/10/0/0/2638/1759/1440/960/60/0/57d0f75_ftp-1-f1daud0vwxgk-64061077f0234529b8541a94bb1ab561-2-0ed52f41987d412a9dedd47247ad9382.jpg",
       "selection": "automatic"
     },
     {
