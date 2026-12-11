@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T12:58:46.214192Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T13:03:58.679283Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -31,8 +31,21 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-      "summary": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra um micro-ônibus no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". \"Quatro pessoas morreram e",
+      "title": "Guerra da Ucrânia: Explosão de carro deixa quatro mortos em Kiev",
+      "summary": "Presidente Volodymyr Zelenskiy disse que a Rússia lançou 28 mísseis e mais de 150 drones durante os ataques noturnos, atingindo 12 regiões ucranianas",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/mortes-em-explosao-de-carro-no-centro-de-kiev/",
+      "published_on": "11/12/2026 08:47 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/predio-ataque-russia-ucrania.jpeg.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+      "summary": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra uma van no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". Peritos da polícia atuam no local",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -41,19 +54,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
       "published_on": "11/12/2026 08:37 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/BEMTgvZVoYfasOyT5wAuGy7wkIk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/X/8VxQkSQqyL99bXlGg6Hw/afp-20261211-e28p4kf-v3-midres-topshotukrainerussiaconflictwar.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Carro-bomba explode em Kiev, um novo tipo de ataque na capital da Ucrânia",
-      "summary": "O ataque de sabotagem incomum levantou questões sobre novas táticas por parte da Rússia para atacar a Ucrânia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "published_on": "11/12/2026 08:10 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
       "selection": "automatic"
     },
     {
