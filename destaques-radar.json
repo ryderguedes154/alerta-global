@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-11T12:37:57.233435Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-11T12:43:14.059814Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques cibernéticos na Austrália ao vivo: Taylor acusa o governo de não proteger o país do 'tsunami de ataques cibernéticos'; Burke culpa a IA ‘nas mãos de gangues criminosas’ – ú",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+      "summary": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra um micro-ônibus no sul do país e na explosão de um veículo em Kiev, informaram as autoridades. Na capital, quatro pessoas morreram quando um carro explodiu em uma rua central, um incidente que o Ministério Público classificou como \"ataque terrorista\". \"Quatro pessoas morreram e",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
+      "published_on": "11/12/2026 08:37 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/BEMTgvZVoYfasOyT5wAuGy7wkIk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/X/8VxQkSQqyL99bXlGg6Hw/afp-20261211-e28p4kf-v3-midres-topshotukrainerussiaconflictwar.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Carro-bomba explode em Kiev, um novo tipo de ataque na capital da Ucrânia",
       "summary": "O ataque de sabotagem incomum levantou questões sobre novas táticas por parte da Rússia para atacar a Ucrânia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -26,8 +39,8 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "published_on": "11/12/2026 07:54 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-lzfv/11int-ukraine-car-bomb-lzfv-mediumSquareAt3X.jpg",
+      "published_on": "11/12/2026 08:10 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/11/l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_6820696_3210.html",
       "published_on": "11/12/2026 06:54 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/10/0/0/2638/1759/1440/960/60/0/57d0f75_ftp-1-f1daud0vwxgk-64061077f0234529b8541a94bb1ab561-2-0ed52f41987d412a9dedd47247ad9382.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataques russos matam pelo menos 16 pessoas e atingem infraestruturas essenciais em toda a Ucrânia",
-      "summary": "A Rússia está tentando dividir a Ucrânia em duas partes, atacando pontes importantes que separam o país, afirma o presidente Zelenskyy.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-      "published_on": "11/12/2026 06:26 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b07dde5-1795677669.jpg?resize=1200%2C675",
       "selection": "automatic"
     },
     {
