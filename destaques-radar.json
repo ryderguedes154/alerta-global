@@ -1,8 +1,8 @@
 {
   "edition": "12/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-12T18:04:09.489856Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-12T18:09:24.210728Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -28,6 +28,19 @@
       "url": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
       "published_on": "11/12/2026 10:24 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/RAuwdr4Ob-b1eI5Lpk8bhrxbjUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/B/bO6AW7TomvwKrBdz8GwA/fotojet-2-.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Latino-americanos são atraídos por empregos falsos para Guerra da Ucrânia",
+      "summary": "Promessas de altos salários em redes sociais escondem alistamento forçado em conflito que já deixou centenas de mortos e desaparecidos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/latino-americanos-sao-atraidos-por-empregos-falsos-para-guerra-da-ucrania/",
+      "published_on": "12/12/2026 14:00 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM4B1J4-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -80,19 +93,6 @@
       "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
       "published_on": "11/12/2026 17:22 (Boa Vista)",
       "image": "https://static.dw.com/image/80136795_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump e Putin anunciam cessar-fogo na guerra na Ucrânia",
-      "summary": "O Kremlin e o presidente Trump também anunciaram um cessar-fogo temporário na Ucrânia e detalhes de uma grande troca de prisioneiros. O presidente da Ucrânia, Volodymyr Zelensky, disse que apoia a pausa nos combates.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-      "published_on": "11/12/2026 17:05 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
