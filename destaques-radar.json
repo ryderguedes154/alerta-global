@@ -1,8 +1,8 @@
 {
   "edition": "11/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-12T01:25:56.679885Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-12T01:31:05.386689Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai para o nível mais baixo desde agosto com esperanças de paz na guerra EUA-Irã",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Novo terremoto leva moradores às ruas da capital da Venezuela",
-      "summary": "Um terremoto moderado abalou Caracas e o estado costeiro vizinho de La Guaira na quinta-feira, 10 de dezembro de 2026, mandando moradores assustados para as ruas. O tremor reavivou memórias dos terremotos devastadores de junho.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
-      "published_on": "11/12/2026 03:29 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/02/99/44/696x392_cmsv2_2f442bab-4731-5eae-9355-5264fb4a02bb-10029944.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "HRW pede investigação sobre supostos crimes de guerra em Tigray",
       "summary": "Primeiro, o bombardeamento de duas cidades em Tigray pelo exército etíope em Setembro deixou pelo menos 62 civis mortos ou feridos. Depois, os residentes nairobianos apelaram à redução do consumo de água ou correm o risco de ver a capital queniana secar até Abril de 2027. E a crise cambial do Malawi está a levar o sistema de saúde do país ao limite. Uma gran",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
       "published_on": "11/12/2026 17:21 (Boa Vista)",
       "image": "https://s.france24.com/media/display/9d4e99e0-f5a6-11f1-bd95-f11af202405b/w:1024/p:16x9/DL00006219-VOD-00023686-01.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques cibernéticos atingem a Austrália a cada seis minutos, dizem as autoridades",
+      "summary": "O primeiro-ministro Anthony Albanese disse que levantaria preocupações aos líderes da inteligência artificial na próxima semana no Grupo dos 20, após uma onda de ataques.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+      "published_on": "11/12/2026 16:26 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
