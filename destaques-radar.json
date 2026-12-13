@@ -1,7 +1,7 @@
 {
   "edition": "13/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-13T23:37:08.377071Z",
+  "checked_at": "2026-12-13T23:42:28.914105Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Autoridades do Irã desafiam enquanto os olhos dos EUA apertam as exportações de petróleo chinesas",
+      "summary": "A China reduziu o consumo e comprou de outros fornecedores, mas deverá retomar as importações iranianas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+      "published_on": "13/12/2026 11:41 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/AA-20260909-42422213-42422194-IRANS_OIL_TANKERS_OFF_BANDAR_ABBAS_IN_STRAIT_OF_HORMUZ-1788948409.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
       "summary": "Aviões da Ryanair no aeroporto de Weeze, na Alemanha Wolfgang Rattay/Reuters Três companhias aéreas europeias de baixo custo informaram que os dados de mais de 575 mil passageiros foram comprometidos em ataques cibernéticos, em meio a uma lista cada vez maior de incidentes de segurança cibernética em todo o mundo. A companhia aérea irlandesa Ryanair informou",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -83,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque a prisão no Iêmen mata mais de 50 pessoas, segundo o Ministério da Saúde Houthi",
-      "summary": "Os houthis culparam a Arábia Saudita pelo ataque mortal, que ocorreu dias após o grupo apoiado pelo Irã ter atacado um grande arranha-céu no coração da capital saudita.",
+      "title": "Chanceler do Irã faz visita histórica à Líbia em busca de laços africanos",
+      "summary": "O Ministro dos Negócios Estrangeiros do Irão, Abbas Araghchi, está a visitar a Líbia e o Níger, enquanto Teerão procura novos mercados no meio de um bloqueio naval dos EUA.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Economia",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "published_on": "12/12/2026 12:03 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+      "published_on": "13/12/2026 12:41 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797180008.jpg?resize=1624%2C1080&quality=80",
       "selection": "automatic"
     }
   ]
