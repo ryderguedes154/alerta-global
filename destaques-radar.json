@@ -1,8 +1,8 @@
 {
   "edition": "14/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-14T13:12:04.179078Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-14T13:17:29.185855Z",
+  "status": "checado",
   "items": [
     {
       "title": "Líder do Reino Unido culpa a Rússia por ciberataque ao setor de energia",
@@ -13,7 +13,7 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "published_on": "14/12/2026 08:49 (Boa Vista)",
+      "published_on": "14/12/2026 09:05 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
@@ -66,7 +66,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
       "published_on": "14/12/2026 08:36 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/337e/live/9a9e7420-f7ab-11f1-b26d-ad117c60d271.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Moradores de Teerã contam à Euronews sobre as lutas diárias enquanto o Irã enfrenta uma inflação de 91% e os preços dos alimentos sobem 114%",
-      "summary": "Os preços dos alimentos no Irão mais do que duplicaram durante o ano passado, forçando algumas famílias a reduzir o consumo de carne e lacticínios e outras a vender bens domésticos para fazer face às despesas.",
+      "title": "O mapa da expansão dos data centers na Europa: podem consumir tanta energia como a Alemanha e emitir tantos gases como a Bélgica",
+      "summary": "Uma investigação da qual o EL PAÍS participou revela as repercussões climáticas dos planos da UE para acelerar a construção dessas infraestruturas-chave para IA",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Geral",
       "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/tehran-residents-tell-euronews-of-daily-struggles-as-iran-faces-91-inflation-and-food-pric",
-      "published_on": "14/12/2026 07:20 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/03/09/99/696x392_cmsv2_b91606cb-8b65-539a-be2c-048c1cdba715-10030999.jpg",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+      "published_on": "14/12/2026 00:30 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/NCTJDR67VBAMVMVBQMBBP5R4WY.jpg?auth=9c2c170575db1a586aeae81b24a512904161763bd72741338aff17bf4b224b13",
       "selection": "automatic"
     }
   ]
