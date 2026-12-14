@@ -1,8 +1,8 @@
 {
   "edition": "13/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-14T00:14:14.859810Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-14T00:19:21.442100Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia pretende intensificar ataques de sabotagem na Europa, alerta chefe de defesa do Reino Unido",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataques hackers estão devastando o mundo… e a IA está apenas começando",
-      "summary": "Ciberataques derrubaram serviços, bancos de dados e sites ao redor do mundo; líderes pediram órgão para combater ameaças",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-hackers-estao-devastando-o-mundo-e-a-ia-esta-apenas-comecando/",
-      "published_on": "13/12/2026 09:25 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM21190-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Chanceler do Irã faz visita histórica à Líbia em busca de laços africanos",
       "summary": "O Ministro dos Negócios Estrangeiros do Irão, Abbas Araghchi, está a visitar a Líbia e o Níger, enquanto Teerão procura novos mercados no meio de um bloqueio naval dos EUA.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
       "published_on": "13/12/2026 12:41 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797180008.jpg?resize=1624%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Um bebê em Gaza nasce vivo, mas em estado crítico, depois que um ataque israelense mata sua mãe",
+      "summary": "DEIR AL BALAH, Gaza (AP) – Um recém-nascido palestino ficou em estado crítico com estilhaços perto do coração depois que os médicos realizaram uma operação de parto de emergência em sua mãe, que foi morta junto com o marido em um ataque israelense em Gaza na manhã de sábado, disseram autoridades de saúde. O bebê estava…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "12/12/2026 10:21 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/38ff0123f1aa45bdfe96c383f4ef558077d5879a/_large.webp",
       "selection": "automatic"
     }
   ]
