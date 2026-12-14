@@ -1,9 +1,35 @@
 {
   "edition": "13/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-13T23:58:31.922217Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-14T00:03:52.845147Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Rússia pretende intensificar ataques de sabotagem na Europa, alerta chefe de defesa do Reino Unido",
+      "summary": "Uma avaliação desclassificada da inteligência britânica diz que o Kremlin continuará a tentar minar o apoio da OTAN à Ucrânia no próximo ano.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "published_on": "13/12/2026 20:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Reino Unido diz que é “altamente provável” que a Rússia intensifique a guerra na Ucrânia e intensifique os ataques à Europa",
+      "summary": "É “altamente provável” que a Rússia intensifique a sua guerra na Ucrânia no próximo ano e “provavelmente” lance ataques cibernéticos cada vez mais agressivos, sabotagem e outros ataques contra o Reino Unido e outros aliados da NATO, de acordo com a inteligência britânica recentemente desclassificada.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "Sky News",
+      "url": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+      "published_on": "13/12/2026 18:20 (Boa Vista)",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-russia-moscow-red-square_7432561.jpg?20261213224809",
+      "selection": "automatic"
+    },
     {
       "title": "Ucrânia: ataques russos atingem um hospital em Zaporíjia e um local industrial na região de Chernihiv",
       "summary": "Pelo menos seis pessoas ficaram feridas e 29 pacientes foram transferidos para outras instalações médicas após um ataque russo atingir um hospital em Zaporíjia no domingo, 13 de dezembro de 2026. Um ataque separado provocou um grande incêndio industrial no norte da Ucrânia.",
@@ -15,32 +41,6 @@
       "url": "https://www.euronews.com/video/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv",
       "published_on": "13/12/2026 17:24 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/03/28/72/696x392_cmsv2_bae79833-e1a9-577f-9cfa-c104cf8767cb-10032872.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Premiê de Israel montará comissão de inquérito sobre ataque do Hamas",
-      "summary": "Anúncio de Gadi Eisenkot acontece após três anos de recusa por parte de Benjamin Netanyahu, agora ex-primeiro-ministro do país",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/premie-de-israel-montara-comissao-de-inquerito-sobre-ataque-do-hamas/",
-      "published_on": "13/12/2026 16:07 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/2026-10-25T204552Z_1_LOP300925102026RP1_RTRMADP_BASEIMAGE-960X540_ISRAEL-ELECTION-EISENKOT-EVENT.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "As alianças alteradas estão afetando a guerra na Ucrânia?",
-      "summary": "As relações diplomáticas entre os Estados Unidos, a Rússia e a Ucrânia estão a mudar.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-      "published_on": "13/12/2026 15:50 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797190424.jpg?resize=1920%2C1080&quality=80",
       "selection": "automatic"
     },
     {
