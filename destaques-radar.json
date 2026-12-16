@@ -1,8 +1,8 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T23:17:23.224256Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-16T23:22:34.172553Z",
+  "status": "checado",
   "items": [
     {
       "title": "Primeiro-ministro de Israel condena ataques 'racistas' contra árabes em protesto antigovernamental",
@@ -52,7 +52,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "published_on": "16/12/2026 18:58 (Boa Vista)",
+      "published_on": "16/12/2026 19:01 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=6ff90b9d58132fe182c0430c221f2a99",
       "selection": "automatic"
     },
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
+      "summary": "Diretor do Programa Nacional de Imunizações do Ministério da Saúde afirmou que o governo brasileiro também deve financiar o desenvolvimento nacional de uma vacina contra o vírus",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/politica/brasil-busca-japao-e-china-para-conseguir-novas-vacinas-contra-mpox/",
+      "published_on": "16/12/2026 19:11 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK7L0HZ-FILEDIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Xi e Trump, um a um",
       "summary": "Os líderes das duas grandes potências do mundo, mais preocupados consigo mesmos do que com as salvaguardas da inteligência artificial",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
       "published_on": "16/12/2026 10:18 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/SCOQSRQ2DRO7ZIN5E3EVHLEAUM.jpg?auth=7efbca207d0a438475223ca4a215dd7d4be37d8ab75a58a9ab746e3057514c56",
-      "selection": "automatic"
-    },
-    {
-      "title": "Alimentos, papel higiênico e dinheiro: neozelandeses são aconselhados a estocar itens essenciais em meio à onda de ataques cibernéticos",
-      "summary": "O primeiro comunicado oficial do governo surge após um aumento nos ciberataques a empresas e serviços na Nova Zelândia e em todo o mundo. Os neozelandeses foram incentivados a estocar alimentos, papel higiênico e dinheiro para três dias, a fim de garantir que estejam preparados para um ciberataque significativo, como parte do primeiro comunicado oficial do g",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "published_on": "15/12/2026 21:50 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1384a6d43b8f37d4c93e578f373ac256",
       "selection": "automatic"
     }
   ]
