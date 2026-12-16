@@ -1,7 +1,7 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T16:32:07.313697Z",
+  "checked_at": "2026-12-16T16:37:25.134260Z",
   "status": "checado",
   "items": [
     {
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Soldados de paz da ONU do Nepal mortos em ataque israelense na Síria",
+      "summary": "Os militares de Israel confirmaram que um projétil de artilharia atingiu uma instalação das Nações Unidas no sul da Síria, expressando pesar pelo “ataque não intencional”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+      "published_on": "16/12/2026 12:30 (Boa Vista)",
+      "image": "https://static.dw.com/image/80243843_6.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Diplomatas do Reino Unido pedem a divulgação do relatório da ONU sobre o papel dos Emirados Árabes Unidos na guerra civil no Sudão",
       "summary": "Relatório atrasado afirma que facções armadas e mercenários dos Emirados Árabes Unidos desafiam o embargo de armas da ONU A missão do Reino Unido nas Nações Unidas em Nova Iorque está a pressionar para a publicação urgente de um relatório preparado por especialistas em armas da ONU afirmando que os Emirados Árabes Unidos têm armado facções e mercenários na g",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "published_on": "16/12/2026 12:29 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fad2fea8961f1e89e68f16fc31a7db31",
-      "selection": "automatic"
-    },
-    {
-      "title": "Israelense diz que militares atingiram “inadvertidamente” posto da ONU na Síria, matando dois soldados da paz",
-      "summary": "Dois soldados da paz da ONU do Nepal morreram na quarta-feira depois que um ataque militar israelense atingiu um posto da ONU na Síria. Israel expressou pesar pelo incidente, que disse ter acontecido “inadvertidamente”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-      "published_on": "16/12/2026 12:24 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/3e3ca394-f96a-11f1-8e91-216aed18483f/w:1024/p:16x9/AP26314637376492.jpg",
       "selection": "automatic"
     },
     {
@@ -83,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Modi acusado de “claro conflito de interesses” sobre o financiamento do comício da diáspora",
-      "summary": "O patrocinador do rali de Toronto também lidera um conglomerado autorizado a adquirir o controle acionário de um grande banco indiano.",
+      "title": "União Europeia e Índia assinam acordo comercial ‘marco’",
+      "summary": "O acordo assinado entre a Índia e a UE regulará o comércio livre entre aproximadamente 2 mil milhões de pessoas, que representam cerca de 25% do PIB global. DW tem o que há de mais recente.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-      "published_on": "16/12/2026 08:49 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b226538-1797416248.jpg?resize=1920%2C1440",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+      "published_on": "16/12/2026 12:12 (Boa Vista)",
+      "image": "https://static.dw.com/image/80243881_6.jpg",
       "selection": "automatic"
     },
     {
