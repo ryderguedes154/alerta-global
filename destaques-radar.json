@@ -1,7 +1,7 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T15:59:22.717862Z",
+  "checked_at": "2026-12-16T16:04:51.842035Z",
   "status": "checado",
   "items": [
     {
@@ -28,6 +28,19 @@
       "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
       "published_on": "16/12/2026 11:49 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/PIP3IFMZ2FCZTEKROWN3F6IKLM.jpg?auth=beb0722e9c515d201bce433a6e6a15c0ef7700d41cb0a29a6abba650c3fbc907",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques híbridos: como a dependência dos sistemas dos EUA torna a Europa vulnerável",
+      "summary": "À medida que os ataques híbridos se tornam uma ameaça crescente à segurança e estabilidade na Europa, Armen Geogian, editor da France 24 para a Europa, analisa como a dependência do continente da tecnologia e infraestrutura dos EUA pode torná-lo especialmente vulnerável a ataques de hackers perturbadores.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
+      "published_on": "16/12/2026 11:23 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/54693ad8-f960-11f1-b718-b345180e84f4/w:1024/p:16x9/EN-20261216-140504-140955-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -70,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Modi acusado de “claro conflito de interesses” sobre o financiamento do comício da diáspora",
+      "summary": "O patrocinador do rali de Toronto também lidera um conglomerado autorizado a adquirir o controle acionário de um grande banco indiano.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+      "published_on": "16/12/2026 08:49 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b226538-1797416248.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Podemos quer ministério de peso para entrar no Lula 4 e presidente é cotada",
       "summary": "Negociações envolvem combo formado por Empreendedorismo, Geap Saúde e Sebrae",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,32 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/politica/podemos-quer-ministerio-de-peso-para-entrar-no-lula-4-e-presidente-e-cotada/",
       "published_on": "16/12/2026 11:34 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/ESPLANADA-DOS-MINISTERIOS-03-10-25.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Quatro estados processam gigantes de IA dos EUA e da China por supervisão de segurança",
-      "summary": "Estados pedem que OpenAI, Anthropic, Meta, Google e outros interrompam liberações sobre riscos para crianças e segurança pública, comparando IA a armas nucleares Um grupo de quatro estados dos EUA ⁠processou as principais empresas americanas e chinesas de IA ⁠na quarta-feira, alegando que o perigo de sua tecnologia é semelhante ao das armas nucleares, e pedi",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "published_on": "16/12/2026 11:25 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcad3d2f770b5e37ae4005aa1720c47",
-      "selection": "automatic"
-    },
-    {
-      "title": "Escolas, fábricas, empresas: Irã fecha sob crise energética",
-      "summary": "Graves défices energéticos estão a atingir o país, um grande produtor de gás, à medida que a guerra agrava décadas de erros políticos e subinvestimento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "published_on": "16/12/2026 10:54 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
