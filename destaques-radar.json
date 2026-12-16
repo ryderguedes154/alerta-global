@@ -1,7 +1,7 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T05:08:14.439302Z",
+  "checked_at": "2026-12-16T05:13:30.028510Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ciberataque deixa prateleiras vazias e interrompe as compras online nos supermercados Woolworths da Austrália",
+      "summary": "Os consumidores australianos estão enfrentando prateleiras vazias em algumas lojas da Woolworths após ciberataques terem exposto dados de clientes e interrompido a logística. O esforço da empresa para conter a violação de dados a forçou a interromper as compras online, prejudicou a distribuição de alimentos para os supermercados e lhe custou dezenas de milhõ",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "15/12/2026 01:31 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/3db2e8391551f02f817ba188519729dd9e2868a3/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
       "title": "Alimentos, papel higiênico e dinheiro: neozelandeses são aconselhados a estocar itens essenciais em meio à onda de ataques cibernéticos",
       "summary": "O primeiro comunicado oficial do governo surge após um aumento nos ciberataques a empresas e serviços na Nova Zelândia e em todo o mundo. Os neozelandeses foram incentivados a estocar alimentos, papel higiênico e dinheiro para três dias, a fim de garantir que estejam preparados para um ciberataque significativo, como parte do primeiro comunicado oficial do g",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
       "published_on": "15/12/2026 21:50 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1384a6d43b8f37d4c93e578f373ac256",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ciberataque deixa prateleiras vazias e interrompe as compras online nos supermercados Woolworths da Austrália",
-      "summary": "Os consumidores australianos estão enfrentando prateleiras vazias em algumas lojas da Woolworths após ciberataques terem exposto dados de clientes e interrompido a logística. O esforço da empresa para conter a violação de dados a forçou a interromper as compras online, prejudicou a distribuição de alimentos para os supermercados e lhe custou dezenas de milhõ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "published_on": "15/12/2026 05:30 (Boa Vista)",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7657x5105+0+0/resize/7657x5105!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5f%2F73%2F9befb36b4baa8103b04ead530579%2Fap26349215935660.jpg",
       "selection": "automatic"
     }
   ]
