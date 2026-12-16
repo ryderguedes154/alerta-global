@@ -1,20 +1,33 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T15:53:52.643699Z",
+  "checked_at": "2026-12-16T15:59:22.717862Z",
   "status": "checado",
   "items": [
     {
-      "title": "Militares israelenses disparam ‘inadvertidamente’ contra instalações da ONU no sul da Síria",
-      "summary": "Os militares israelenses dizem que suas forças dispararam um projétil de artilharia que “inadvertidamente” atingiu uma instalação da ONU na Síria.",
+      "title": "Sudão: ataques de drones paramilitares na fronteira com a Etiópia; Países do G7 e UE apelam à “desescalada”",
+      "summary": "A Etiópia, que partilha uma fronteira de quase 750 quilómetros com o Sudão no noroeste, é regularmente acusada de ser aliada aos paramilitares sudaneses das Forças de Apoio Rápido, contra o exército sudanês.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-      "published_on": "16/12/2026 11:42 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797435726.jpg?resize=1920%2C1080&quality=80",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
+      "published_on": "16/12/2026 11:51 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/14/0/0/5472/3648/1440/960/60/0/d16d60e_ftp-1-ltjul2oa1k7d-afp-e2fu763.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Exército israelense mata dois soldados da paz em ataque a missão da ONU no sul da Síria",
+      "summary": "Porta-vozes militares dizem que atingiram por engano uma instalação das Nações Unidas com um projétil de artilharia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
+      "published_on": "16/12/2026 11:49 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/PIP3IFMZ2FCZTEKROWN3F6IKLM.jpg?auth=beb0722e9c515d201bce433a6e6a15c0ef7700d41cb0a29a6abba650c3fbc907",
       "selection": "automatic"
     },
     {
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
-      "summary": "G20: Daniel Sousa diz que Trump tenta 'pressionar' presidente ucraniano O presidente da Ucrânia, Volodymyr Zelensky, disse que estaria disposto a renunciar ao cargo e não disputar a reeleição se isso significasse que a Rússia encerraria a guerra, mas acusou o líder do Kremlin, Vladimir Putin, de levantar questões \"absurdas\" sobre sua legitimidade apenas para",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russia-acabar-com-guerra-eua-estao-ajudando-putin-a-se-salvar.ghtml",
-      "published_on": "16/12/2026 08:49 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/XsFqBYkMYLxWDnc-seviHxULVUo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/B/wrjuAHSpydjL1GltFVhA/2026-12-15t191705z-2000227003-rc2g8pa2srmo-rtrmadp-3-ukraine-crisis-zelenskiy.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
       "summary": "Rússia teria milhares de militares na zona de guerra com a Ucrânia. Alexander Zemlianichenko/AFP Uma empresa russa de software utilizou indevidamente ferramentas de inteligência artificial e outros serviços tecnológicos da Anthropic, da OpenAI e da Meta para atrair homens da África, Ásia e América do Sul para lutar ao lado das forças russas na guerra da Ucrâ",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,6 +54,19 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
       "published_on": "15/12/2026 14:20 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/Ix1n8pSPl20jgAtVw8sm6InpdcQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/B/3BYv48TLKm31F4xR0q3g/77104309-1004.webp",
+      "selection": "automatic"
+    },
+    {
+      "title": "Um ataque cibernético derruba compras online na maior rede de supermercados da Austrália até 2027",
+      "summary": "Os invasores acessaram o banco de dados Woolworths, popularmente conhecido como ‘Woolies’, sistema que contava com 14 milhões de clientes cadastrados.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://cincodias.elpais.com/companias/2026-12-16/un-ciberataque-tumba-hasta-2027-la-compra-online-en-la-mayor-cadena-de-supermercados-de-australia.html",
+      "published_on": "16/12/2026 10:08 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/BNJN3DGCAFKJFIAD6B6W5JH3KY.jpg?auth=1544b27161cbc453f7913a1b878ace3bc886911ab50c46a1bfb1c48070a75f06",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
       "published_on": "16/12/2026 10:54 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Líderes da América Latina encerram G20 sem reunião com Trump",
-      "summary": "Representantes de Brasil, Argentina e México fecharam acordos paralelos mas não obtiveram avanços sobre as tarifas impostas pelos Estados Unidos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/lideres-da-america-latina-encerram-g20-sem-reuniao-com-trump/",
-      "published_on": "16/12/2026 09:58 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/quarto-hotel-ministro-armenia-g20-e1797425099254.png?w=200",
       "selection": "automatic"
     }
   ]
