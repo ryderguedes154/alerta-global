@@ -1,9 +1,22 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T16:04:51.842035Z",
+  "checked_at": "2026-12-16T16:10:21.256830Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Primeiro-ministro de Israel condena ataques 'racistas' contra árabes em protesto antigovernamental",
+      "summary": "Gadi Eisenkot diz que os manifestantes em Jerusalém ultrapassaram a “linha vermelha” ao atacar transeuntes e motoristas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "published_on": "16/12/2026 12:02 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Sudão: ataques de drones paramilitares na fronteira com a Etiópia; Países do G7 e UE apelam à “desescalada”",
       "summary": "A Etiópia, que partilha uma fronteira de quase 750 quilómetros com o Sudão no noroeste, é regularmente acusada de ser aliada aos paramilitares sudaneses das Forças de Apoio Rápido, contra o exército sudanês.",
@@ -41,19 +54,6 @@
       "url": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
       "published_on": "16/12/2026 11:23 (Boa Vista)",
       "image": "https://s.france24.com/media/display/54693ad8-f960-11f1-b718-b345180e84f4/w:1024/p:16x9/EN-20261216-140504-140955-CS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Diplomatas do Reino Unido pedem a divulgação do relatório da ONU sobre o papel dos Emirados Árabes Unidos na guerra civil no Sudão",
-      "summary": "Relatório atrasado afirma que facções armadas e mercenários dos Emirados Árabes Unidos desafiam o embargo de armas da ONU A missão do Reino Unido nas Nações Unidas em Nova Iorque está a pressionar para a publicação urgente de um relatório preparado por especialistas em armas da ONU afirmando que os Emirados Árabes Unidos têm armado facções e mercenários na g",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "published_on": "16/12/2026 10:40 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fad2fea8961f1e89e68f16fc31a7db31",
       "selection": "automatic"
     },
     {
