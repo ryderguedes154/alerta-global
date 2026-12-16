@@ -1,9 +1,22 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T05:45:05.577890Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-16T05:50:36.382224Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Rico em gás, mas com pouca energia, um Irã maltratado enfrenta uma crise de inverno",
+      "summary": "Graves défices energéticos estão a atingir o país, um grande produtor de gás, à medida que a guerra agrava décadas de erros políticos e subinvestimento.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "published_on": "16/12/2026 01:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Empresas de tecnologia dizem que interromperam campanha de recrutamento para a guerra da Rússia na Ucrânia",
       "summary": "A Anthropic, a OpenAI e a Meta afirmam que a rede usou seus serviços para recrutar cidadãos estrangeiros para o exército da Rússia.",
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "15/12/2026 01:31 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/3db2e8391551f02f817ba188519729dd9e2868a3/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Alimentos, papel higiênico e dinheiro: neozelandeses são aconselhados a estocar itens essenciais em meio à onda de ataques cibernéticos",
-      "summary": "O primeiro comunicado oficial do governo surge após um aumento nos ciberataques a empresas e serviços na Nova Zelândia e em todo o mundo. Os neozelandeses foram incentivados a estocar alimentos, papel higiênico e dinheiro para três dias, a fim de garantir que estejam preparados para um ciberataque significativo, como parte do primeiro comunicado oficial do g",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-      "published_on": "15/12/2026 21:50 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/ad0f5911d0fc5b1c359167d9056135826a1bdf2b/575_0_4080_3266/master/4080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1384a6d43b8f37d4c93e578f373ac256",
       "selection": "automatic"
     }
   ]
