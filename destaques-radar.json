@@ -1,7 +1,7 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-16T16:42:41.193286Z",
+  "checked_at": "2026-12-16T16:47:53.736133Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Soldados de paz da ONU do Nepal mortos em ataque israelense na Síria",
-      "summary": "Os militares de Israel confirmaram que um projétil de artilharia atingiu uma instalação das Nações Unidas no sul da Síria, expressando pesar pelo “ataque não intencional”.",
+      "title": "Diplomatas do Reino Unido pedem a divulgação do relatório da ONU sobre o papel dos Emirados Árabes Unidos na guerra civil no Sudão",
+      "summary": "Relatório atrasado afirma que facções armadas e mercenários dos Emirados Árabes Unidos desafiam o embargo de armas da ONU A missão do Reino Unido nas Nações Unidas em Nova Iorque está a pressionar para a publicação urgente de um relatório preparado por especialistas em armas da ONU afirmando que os Emirados Árabes Unidos têm armado facções e mercenários na g",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
-      "published_on": "16/12/2026 12:30 (Boa Vista)",
-      "image": "https://static.dw.com/image/80243843_6.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "published_on": "16/12/2026 12:31 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fad2fea8961f1e89e68f16fc31a7db31",
       "selection": "automatic"
     },
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O banco recomenda aos clientes afetados pelo ataque cibernético que renovem seus cartões",
+      "summary": "As entidades contêm o vazamento de dados de meio milhão de cartões na Redsys durante a Black Friday",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/economia/2026-12-16/la-banca-recomienda-a-los-clientes-afectados-por-el-ciberataque-que-renueven-sus-tarjetas.html",
+      "published_on": "16/12/2026 12:36 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/MQJJMVSOW5A5ZHLKKZPL56QJ2M.jpg?auth=4c189e17698039ba19863ce0ac01d7bd1b5d88e5868c21812ce77f168794eb9b",
+      "selection": "automatic"
+    },
+    {
       "title": "Um ataque cibernético derruba compras online na maior rede de supermercados da Austrália até 2027",
       "summary": "Os invasores acessaram o banco de dados Woolworths, popularmente conhecido como ‘Woolies’, sistema que contava com 14 milhões de clientes cadastrados.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://cincodias.elpais.com/companias/2026-12-16/un-ciberataque-tumba-hasta-2027-la-compra-online-en-la-mayor-cadena-de-supermercados-de-australia.html",
       "published_on": "16/12/2026 10:08 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/BNJN3DGCAFKJFIAD6B6W5JH3KY.jpg?auth=1544b27161cbc453f7913a1b878ace3bc886911ab50c46a1bfb1c48070a75f06",
-      "selection": "automatic"
-    },
-    {
-      "title": "Modi acusado de “claro conflito de interesses” sobre o financiamento do comício da diáspora",
-      "summary": "O patrocinador do rali de Toronto também lidera um conglomerado autorizado a adquirir o controle acionário de um grande banco indiano.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
-      "published_on": "16/12/2026 08:49 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b226538-1797416248.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
