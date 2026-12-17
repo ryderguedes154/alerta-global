@@ -1,7 +1,7 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T03:45:28.575302Z",
+  "checked_at": "2026-12-17T03:50:38.622714Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Atualizações ao vivo sobre ataques cibernéticos na Austrália: ANZ revela que o banco se defendeu do aumento de hackers enquanto o presidente diz que as empresas “nunca podem relaxa",
+      "summary": "Acompanhe hoje as últimas notícias sobre violações de dados. Inquérito parlamentar que avalia a preparação da Austrália em face de crises. O senador liberal Dave Sharma, que é o vice-presidente de um inquérito parlamentar sobre a preparação civil e resiliência do país, disse que a diversidade da oferta era importante. Na Austrália, temos um mercado relativam",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "published_on": "16/12/2026 23:46 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3620ddcd642bac548af5c9329703a070",
+      "selection": "automatic"
+    },
+    {
       "title": "Eisenkot condena ataques a árabes em protestos antigovernamentais em Israel",
       "summary": "O primeiro-ministro Gadi Eisenkot atribuiu a violência de terça-feira em Jerusalém ao “incitamento venenoso”. O seu antecessor, Benjamin Netanyahu, passou semanas a demonizar os partidos liderados pelos árabes.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
       "published_on": "16/12/2026 23:24 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Atualizações ao vivo sobre ataques cibernéticos na Austrália: ANZ revela que o banco se defendeu do aumento de hackers enquanto o presidente diz que as empresas “nunca podem relaxa",
-      "summary": "Acompanhe hoje as últimas notícias sobre violações de dados. Inquérito parlamentar que avalia a preparação da Austrália em face de crises. O senador liberal Dave Sharma, que é o vice-presidente de um inquérito parlamentar sobre a preparação civil e resiliência do país, disse que a diversidade da oferta era importante. Na Austrália, temos um mercado relativam",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "published_on": "16/12/2026 23:23 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3620ddcd642bac548af5c9329703a070",
       "selection": "automatic"
     },
     {
