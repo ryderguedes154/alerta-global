@@ -1,7 +1,7 @@
 {
   "edition": "17/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T17:59:31.761740Z",
+  "checked_at": "2026-12-17T21:51:20.256924Z",
   "status": "checado",
   "items": [
     {
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O Irã ataca o maior número de petroleiros em um único dia desde o início da guerra",
+      "summary": "Seis dos oito petroleiros atingidos no Golfo transportavam petróleo bruto.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "published_on": "17/12/2026 15:44 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Ataque às forças de paz da ONU: Por que as tropas israelenses estão na Síria?",
       "summary": "Um ataque israelita que matou quatro soldados nepaleses das forças de manutenção da paz da ONU na Síria está a levantar questões.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
       "published_on": "17/12/2026 13:37 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?resize=1620%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
-      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "published_on": "17/12/2026 13:17 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -70,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Oficial da Força Aérea dos EUA é o primeiro a ser dispensado por se opor à guerra no Irã",
-      "summary": "Um oficial da Força Aérea tornou-se o primeiro membro conhecido do serviço militar dos EUA a ser dispensado com honra por se opor à guerra do Irão.",
+      "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+      "summary": "Presidente da Rússia, Vladimir Putin (à esquerda), e secretário-geral da Otan, Mark Rutte. Reuters/Pavel Bednyakov/Kevin Lamarque A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há muito tempo\", após relatos da imprensa sobre operações de sabotagem cibernética de serviços de inteligência do norte da",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-      "published_on": "17/12/2026 10:47 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-US-OFFICER-1712-1797518777.png?resize=1920%2C1080&quality=80",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
+      "published_on": "17/12/2026 06:17 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/zkJZunUnH6JPlOBBQl2D7DuxAkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/p/wqzB26TkK3znhvsQfu6Q/design-sem-nome-2026-12-17t081734.846.jpg",
       "selection": "automatic"
     },
     {
