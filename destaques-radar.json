@@ -1,8 +1,8 @@
 {
   "edition": "17/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T17:54:22.356496Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-17T17:59:31.761740Z",
+  "status": "checado",
   "items": [
     {
       "title": "BCE aumenta taxas de juros novamente em meio à inflação energética da guerra no Irã",
@@ -15,6 +15,19 @@
       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
       "published_on": "17/12/2026 10:54 (Boa Vista)",
       "image": "https://static.dw.com/image/80255143_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataque às forças de paz da ONU: Por que as tropas israelenses estão na Síria?",
+      "summary": "Um ataque israelita que matou quatro soldados nepaleses das forças de manutenção da paz da ONU na Síria está a levantar questões.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "published_on": "17/12/2026 13:37 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797528717.jpg?resize=1620%2C1080&quality=80",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
       "published_on": "17/12/2026 10:47 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-US-OFFICER-1712-1797518777.png?resize=1920%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelensky recebe demonstração de apoio da UE após ataque de Trump",
-      "summary": "O ucraniano Volodymyr Zelensky disse na quinta-feira que deseja a paz em 2027 ao se reunir com os chefes da UE, depois de acusar o presidente dos EUA, Donald Trump, de \"tomar o lado da Rússia\" em seu último confronto sobre a guerra do Kremlin na Ucrânia. Atravessando agora o seu quinto ano, o conflito devastou grandes partes do leste e do sul da Ucrânia, dei",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside",
-      "published_on": "17/12/2026 10:16 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/7bc9b22c-fa16-11f1-b3c0-b345180e84f4/w:1024/p:16x9/EN-20261217-131152-131319-CS.jpg",
       "selection": "automatic"
     },
     {
