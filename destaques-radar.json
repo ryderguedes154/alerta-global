@@ -1,8 +1,8 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T03:24:42.242273Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-17T03:29:49.096907Z",
+  "status": "checado",
   "items": [
     {
       "title": "Microsoft e Amazon aderem ao acordo de IA de Trump, enquanto o líder do setor de tecnologia alerta para o aumento dos ataques cibernéticos",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published_on": "16/12/2026 22:58 (Boa Vista)",
+      "published_on": "16/12/2026 23:28 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
       "selection": "automatic"
     },
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Eisenkot condena ataques a árabes em protestos antigovernamentais em Israel",
+      "summary": "O primeiro-ministro Gadi Eisenkot atribuiu a violência de terça-feira em Jerusalém ao “incitamento venenoso”. O seu antecessor, Benjamin Netanyahu, passou semanas a demonizar os partidos liderados pelos árabes.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "published_on": "16/12/2026 23:24 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Rússia e Ucrânia trocam número recorde de prisioneiros de guerra",
       "summary": "A troca, que deverá levar mais de 3.000 prisioneiros a regressar a casa, foi intermediada pelos Estados Unidos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
       "published_on": "16/12/2026 22:52 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Por dentro da maior troca de prisioneiros entre a Ucrânia e a Rússia desde o início da guerra",
-      "summary": "Na Ucrânia, pais, filhos e irmãos voltaram para suas famílias na maior troca de prisioneiros de guerra em quase cinco anos de invasão russa. Aidan Stretch está lá.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
-      "published_on": "16/12/2026 20:32 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/72ff3d7c-e9cd-4e4a-bc18-d713793a92a9/thumbnail/1200x630/75e9dcd42ea1dea805083c56d6c22b08/cbsn-fusion-inside-largest-ukraine-russia-prisoner-swap-since-war-began-thumbnail.jpg",
       "selection": "automatic"
     },
     {
