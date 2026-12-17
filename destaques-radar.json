@@ -1,7 +1,7 @@
 {
   "edition": "17/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T10:48:38.015907Z",
+  "checked_at": "2026-12-17T10:54:07.973644Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
       "published_on": "16/12/2026 23:28 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataque israelense mata 4 integrantes da força de paz nepalesa em instalação da ONU na Síria",
+      "summary": "Na quarta-feira, as forças israelenses mataram quatro integrantes da força de paz da ONU do Nepal no que chamaram de ataque acidental dentro da Síria, o que representa um desafio inicial para o primeiro-ministro Gadi Eisenkot em seus esforços para reabilitar a posição do país no cenário mundial. Os assassinatos, ocorridos em uma área do sul da Síria ocupada ",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+      "published_on": "17/12/2026 06:52 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/9bd94c1a-fa04-11f1-afdf-b345180e84f4/w:1024/p:16x9/EN-20261217-101654-101836-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
       "published_on": "17/12/2026 06:03 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Eisenkot condena ataques a árabes em protestos antigovernamentais em Israel",
-      "summary": "O primeiro-ministro Gadi Eisenkot atribuiu a violência de terça-feira em Jerusalém ao “incitamento venenoso”. O seu antecessor, Benjamin Netanyahu, passou semanas a demonizar os partidos liderados pelos árabes.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "published_on": "16/12/2026 23:24 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
