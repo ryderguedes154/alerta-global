@@ -1,9 +1,22 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T03:40:11.781383Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-17T03:45:28.575302Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Microsoft e Amazon aderem ao pacto de IA de Trump enquanto chefe de tecnologia alerta sobre aumento de ataques cibernéticos",
+      "summary": "Acontece que o chefe da Microsoft, Brad Smith, disse à BBC que a indústria de tecnologia está “lutando contra ataques cibernéticos”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "published_on": "16/12/2026 23:28 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Primeiro-ministro de Israel condena ataques 'racistas' contra árabes em protesto antigovernamental",
       "summary": "Gadi Eisenkot diz que os manifestantes em Jerusalém ultrapassaram a “linha vermelha” ao atacar transeuntes e motoristas.",
@@ -28,6 +41,19 @@
       "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
       "published_on": "16/12/2026 23:24 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Atualizações ao vivo sobre ataques cibernéticos na Austrália: ANZ revela que o banco se defendeu do aumento de hackers enquanto o presidente diz que as empresas “nunca podem relaxa",
+      "summary": "Acompanhe hoje as últimas notícias sobre violações de dados. Inquérito parlamentar que avalia a preparação da Austrália em face de crises. O senador liberal Dave Sharma, que é o vice-presidente de um inquérito parlamentar sobre a preparação civil e resiliência do país, disse que a diversidade da oferta era importante. Na Austrália, temos um mercado relativam",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "published_on": "16/12/2026 23:23 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3620ddcd642bac548af5c9329703a070",
       "selection": "automatic"
     },
     {
@@ -80,32 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/politica/brasil-busca-japao-e-china-para-conseguir-novas-vacinas-contra-mpox/",
       "published_on": "16/12/2026 19:11 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK7L0HZ-FILEDIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Xi e Trump, um a um",
-      "summary": "Os líderes das duas grandes potências do mundo, mais preocupados consigo mesmos do que com as salvaguardas da inteligência artificial",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
-      "published_on": "16/12/2026 10:18 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/SCOQSRQ2DRO7ZIN5E3EVHLEAUM.jpg?auth=7efbca207d0a438475223ca4a215dd7d4be37d8ab75a58a9ab746e3057514c56",
-      "selection": "automatic"
-    },
-    {
-      "title": "Conclusões da cimeira do G20: Putin por vídeo, a divisão da IA ​​e o relacionamento de Trump com Xi",
-      "summary": "DORAL, Flórida (AP) – A cúpula do Grupo dos 20 foi um pouco como uma festa de Natal em família organizada por um tio rico: ele queria reunir as pessoas tanto quanto queria exibir sua riqueza. Os rivais apertaram as mãos. Os convidados discutiram sobre inteligência artificial. E havia aquele cara – o presidente russo…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "15/12/2026 17:55 (Boa Vista)",
-      "image": "",
       "selection": "automatic"
     }
   ]
