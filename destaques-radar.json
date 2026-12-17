@@ -1,8 +1,8 @@
 {
-  "edition": "16/12/2026",
+  "edition": "17/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T03:55:46.933699Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-17T10:48:38.015907Z",
+  "status": "checado",
   "items": [
     {
       "title": "Microsoft e Amazon aderem ao pacto de IA de Trump enquanto chefe de tecnologia alerta sobre aumento de ataques cibernéticos",
@@ -18,29 +18,42 @@
       "selection": "automatic"
     },
     {
-      "title": "Primeiro-ministro de Israel condena ataques 'racistas' contra árabes em protesto antigovernamental",
-      "summary": "Gadi Eisenkot diz que os manifestantes em Jerusalém ultrapassaram a “linha vermelha” ao atacar transeuntes e motoristas.",
+      "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+      "summary": "O presidente russo Vladimir Putin participa de sua coletiva de imprensa anual de fim de ano REUTERS/Ramil Sitdikov A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há muito tempo\", após relatos da imprensa sobre operações de sabotagem cibernética de serviços de inteligência do norte da Europa supostam",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "published_on": "16/12/2026 12:02 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
+      "published_on": "17/12/2026 06:17 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/21EfpxZGZVE07cPyqwjzkSgt1l8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/m/lrmemeTFivZ0vT3gA7kA/2026-12-10t095043z-911504123-rc2x4pamarjv-rtrmadp-3-russia-putin.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Atualizações ao vivo sobre ataques cibernéticos na Austrália: ANZ revela que o banco se defendeu do aumento de hackers enquanto o presidente diz que as empresas “nunca podem relaxa",
-      "summary": "Acompanhe hoje as últimas notícias sobre violações de dados. Inquérito parlamentar que avalia a preparação da Austrália em face de crises. O senador liberal Dave Sharma, que é o vice-presidente de um inquérito parlamentar sobre a preparação civil e resiliência do país, disse que a diversidade da oferta era importante. Na Austrália, temos um mercado relativam",
+      "title": "Ataque às forças de paz da ONU: por que as tropas israelenses estão na Síria?",
+      "summary": "A UNDOF monitora uma zona-tampão na Síria desde 1974, mas as tropas israelenses agora ocupam posições dentro dela.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
+      "category": "Conflitos",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "published_on": "16/12/2026 23:46 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3620ddcd642bac548af5c9329703a070",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "published_on": "17/12/2026 06:07 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b238d77eb8f-1797492087.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
+      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "published_on": "17/12/2026 06:03 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -57,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia e Ucrânia trocam número recorde de prisioneiros de guerra",
-      "summary": "A troca, que deverá levar mais de 3.000 prisioneiros a regressar a casa, foi intermediada pelos Estados Unidos.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "published_on": "16/12/2026 22:52 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "A rede australiana de supermercados Woolworths não reabrirá as compras online até 2027 após ataques cibernéticos",
       "summary": "WELLINGTON, Nova Zelândia (AP) — A maior rede de supermercados da Austrália não retomará as compras online e os serviços de entrega de compras de mercado este ano, enquanto trabalha para superar as consequências dos ataques cibernéticos à empresa, que expuseram os dados de milhões de clientes, disse seu diretor-executivo na quinta-feira. O...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -79,33 +79,33 @@
       "source": "Associated Press",
       "url": "https://apnews.com/article/woolworths-cyberattack-breach-australia-online-shopping-supermarket-dc18f0e74ef1e32b70edc18e8bb9b299?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "16/12/2026 22:13 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/9b565d801c1882e4ec25570bbada963309aea160/_large.jpeg",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/e683bf060e9d38127c9fc47a181cb03df1426b79/_large.webp",
       "selection": "automatic"
     },
     {
-      "title": "Departamento de Justiça dos EUA acusa grandes bancos de \"desbancarizar\" Trump e empresas alinhadas com o presidente – ao vivo",
-      "summary": "A promotora dos EUA, Jeanine Pirro, afirma que Trump e suas empresas relacionadas tiveram serviços bancários negados devido a \"crenças legais\", \"discurso legal\" e \"associações legais\". Inscreva-se para receber o e-mail de Últimas Notícias dos EUA. Também hoje, a Suprema Corte dos EUA decidiu que os juízes concordaram em ouvir um pedido do governo de Donald T",
+      "title": "Secretário de Trump enfrenta Senado dos EUA em meio a escândalo da Nvidia",
+      "summary": "Howard Lutnick se prepara para enfrentar uma série de críticas dos dois partidos durante a audiência de alto risco no Comitê Bancário do Senado, em meio a uma investigação sobre o desvio de chips americanos para a China",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "published_on": "16/12/2026 22:49 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=316200cdef0f2e0b03ddf3d88464dea5",
-      "selection": "automatic"
-    },
-    {
-      "title": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
-      "summary": "Diretor do Programa Nacional de Imunizações do Ministério da Saúde afirmou que o governo brasileiro também deve financiar o desenvolvimento nacional de uma vacina contra o vírus",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Tecnologia",
       "region": "Global",
       "country": "BR",
       "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/politica/brasil-busca-japao-e-china-para-conseguir-novas-vacinas-contra-mpox/",
-      "published_on": "16/12/2026 19:11 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2024binary_LYNXMPEK7L0HZ-FILEDIMAGE.jpg?w=200",
+      "url": "https://www.cnnbrasil.com.br/internacional/secretario-de-trump-enfrenta-senado-dos-eua-em-meio-a-escandalo-da-nvidia/",
+      "published_on": "17/12/2026 05:36 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM221J9-BASEIMAGE.jpg?w=1200&h=630&crop=1",
+      "selection": "automatic"
+    },
+    {
+      "title": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
+      "summary": "Chuvas nas unidades de São Paulo reduziram a disponibilidade de colheita e limitaram o processamento de cana; companhia destinou 52% do ATR à produção de etanol",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/agro/com-clima-no-radar-sao-martinho-encerra-moagem-de-cana-abaixo-do-esperado/",
+      "published_on": "17/12/2026 04:00 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXMPEM3D1BP-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
