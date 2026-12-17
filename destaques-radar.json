@@ -1,22 +1,9 @@
 {
   "edition": "16/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T03:29:49.096907Z",
+  "checked_at": "2026-12-17T03:35:01.561690Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Microsoft e Amazon aderem ao acordo de IA de Trump, enquanto o líder do setor de tecnologia alerta para o aumento dos ataques cibernéticos",
-      "summary": "Isso ocorre após o presidente da Microsoft, Brad Smith, ter dito à BBC que o setor de tecnologia está \"lutando contra ataques cibernéticos\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published_on": "16/12/2026 23:28 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Primeiro-ministro de Israel condena ataques 'racistas' contra árabes em protesto antigovernamental",
       "summary": "Gadi Eisenkot diz que os manifestantes em Jerusalém ultrapassaram a “linha vermelha” ao atacar transeuntes e motoristas.",
@@ -106,6 +93,19 @@
       "url": "https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html",
       "published_on": "16/12/2026 10:18 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/SCOQSRQ2DRO7ZIN5E3EVHLEAUM.jpg?auth=7efbca207d0a438475223ca4a215dd7d4be37d8ab75a58a9ab746e3057514c56",
+      "selection": "automatic"
+    },
+    {
+      "title": "Conclusões da cimeira do G20: Putin por vídeo, a divisão da IA ​​e o relacionamento de Trump com Xi",
+      "summary": "DORAL, Flórida (AP) – A cúpula do Grupo dos 20 foi um pouco como uma festa de Natal em família organizada por um tio rico: ele queria reunir as pessoas tanto quanto queria exibir sua riqueza. Os rivais apertaram as mãos. Os convidados discutiram sobre inteligência artificial. E havia aquele cara – o presidente russo…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "15/12/2026 17:55 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     }
   ]
