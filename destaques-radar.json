@@ -1,9 +1,35 @@
 {
   "edition": "17/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-17T11:41:53.786644Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-17T17:06:46.030419Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Romênia acusa Rússia de tentar recrutar sabotadores para ataque híbrido contra base aérea da Otan",
+      "summary": "O presidente russo Vladimir Putin participa de sua coletiva de imprensa anual de fim de ano REUTERS/Ramil Sitdikov As autoridades da Romênia impediram uma tentativa de sabotagem russa contra uma das principais bases aéreas da Otan no leste europeu, além de outras ameaças híbridas desde o fim de novembro, informou o Ministério da Defesa romeno nesta quinta-fe",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/17/romenia-acusa-russia-recrutar-sabotadores-ataque-hibrido-base-aerea-otan.ghtml",
+      "published_on": "17/12/2026 12:45 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/21EfpxZGZVE07cPyqwjzkSgt1l8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/m/lrmemeTFivZ0vT3gA7kA/2026-12-10t095043z-911504123-rc2x4pamarjv-rtrmadp-3-russia-putin.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
+      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "published_on": "17/12/2026 08:09 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Microsoft e Amazon aderem ao pacto de IA de Trump enquanto chefe de tecnologia alerta sobre aumento de ataques cibernéticos",
       "summary": "Acontece que o chefe da Microsoft, Brad Smith, disse à BBC que a indústria de tecnologia está “lutando contra ataques cibernéticos”.",
@@ -18,21 +44,8 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque israelense mata 4 integrantes da força de paz nepalesa em instalação da ONU na Síria",
-      "summary": "Na quarta-feira, as forças israelenses mataram quatro integrantes da força de paz da ONU do Nepal no que chamaram de ataque acidental dentro da Síria, o que representa um desafio inicial para o primeiro-ministro Gadi Eisenkot em seus esforços para reabilitar a posição do país no cenário mundial. Os assassinatos, ocorridos em uma área do sul da Síria ocupada ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
-      "published_on": "17/12/2026 06:52 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/9bd94c1a-fa04-11f1-afdf-b345180e84f4/w:1024/p:16x9/EN-20261217-101654-101836-CS.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
-      "summary": "O presidente russo Vladimir Putin participa de sua coletiva de imprensa anual de fim de ano REUTERS/Ramil Sitdikov A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há muito tempo\", após relatos da imprensa sobre operações de sabotagem cibernética de serviços de inteligência do norte da Europa supostam",
+      "summary": "Presidente da Rússia, Vladimir Putin (à esquerda), e secretário-geral da Otan, Mark Rutte. Reuters/Pavel Bednyakov/Kevin Lamarque A Rússia acusou nesta quinta-feira (17) os países europeus de travarem uma \"guerra híbrida\" contra Moscou \"há muito tempo\", após relatos da imprensa sobre operações de sabotagem cibernética de serviços de inteligência do norte da",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
@@ -40,33 +53,7 @@
       "source": "G1 Mundo",
       "url": "https://g1.globo.com/mundo/noticia/2026/12/17/kremlin-acusa-europa-de-travar-guerra-hibrida-contra-a-russia.ghtml",
       "published_on": "17/12/2026 06:17 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/21EfpxZGZVE07cPyqwjzkSgt1l8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/m/lrmemeTFivZ0vT3gA7kA/2026-12-10t095043z-911504123-rc2x4pamarjv-rtrmadp-3-russia-putin.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataque às forças de paz da ONU: por que as tropas israelenses estão na Síria?",
-      "summary": "A UNDOF monitora uma zona-tampão na Síria desde 1974, mas as tropas israelenses agora ocupam posições dentro dela.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-      "published_on": "17/12/2026 06:07 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b238d77eb8f-1797492087.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
-      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "published_on": "17/12/2026 06:03 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
+      "image": "https://s2-g1.glbimg.com/zkJZunUnH6JPlOBBQl2D7DuxAkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/p/wqzB26TkK3znhvsQfu6Q/design-sem-nome-2026-12-17t081734.846.jpg",
       "selection": "automatic"
     },
     {
@@ -83,29 +70,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Secretário de Trump enfrenta Senado dos EUA em meio a escândalo da Nvidia",
-      "summary": "Howard Lutnick se prepara para enfrentar uma série de críticas dos dois partidos durante a audiência de alto risco no Comitê Bancário do Senado, em meio a uma investigação sobre o desvio de chips americanos para a China",
+      "title": "Eisenkot condena ataques a árabes em protestos antigovernamentais em Israel",
+      "summary": "O primeiro-ministro Gadi Eisenkot atribuiu a violência de terça-feira em Jerusalém ao “incitamento venenoso”. O seu antecessor, Benjamin Netanyahu, passou semanas a demonizar os partidos liderados pelos árabes.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Conflitos",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/secretario-de-trump-enfrenta-senado-dos-eua-em-meio-a-escandalo-da-nvidia/",
-      "published_on": "17/12/2026 05:36 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM221J9-BASEIMAGE.jpg?w=1200&h=630&crop=1",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "published_on": "16/12/2026 23:24 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Com clima no radar, São Martinho encerra moagem de cana abaixo do esperado",
-      "summary": "Chuvas nas unidades de São Paulo reduziram a disponibilidade de colheita e limitaram o processamento de cana; companhia destinou 52% do ATR à produção de etanol",
+      "title": "Cinco países receberão os primeiros pagamentos do fundo climático da ONU",
+      "summary": "Armênia, Costa do Marfim, Jamaica, Somália e Vanuatu são selecionados entre 119 países por um fundo da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/agro/com-clima-no-radar-sao-martinho-encerra-moagem-de-cana-abaixo-do-esperado/",
-      "published_on": "17/12/2026 04:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportAgribusinessNews/tagreuters.com2026binary_LYNXMPEM3D1BP-BASEIMAGE.jpg?w=200",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published_on": "17/12/2026 12:38 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
       "selection": "automatic"
     }
   ]
