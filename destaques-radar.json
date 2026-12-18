@@ -1,8 +1,8 @@
 {
   "edition": "18/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-18T19:43:35.585034Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-18T19:49:03.054217Z",
+  "status": "checado",
   "items": [
     {
       "title": "BCE aumenta taxas de juros novamente em meio à inflação energética da guerra no Irã",
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ucrânia ataca novamente a ponte Kerch, na Crimeia, enquanto Zelenskyy pede um cessar-fogo prolongado",
+      "summary": "A Ucrânia lançou outro ataque aéreo à ponte Kerch, que liga a Rússia à península ocupada da Crimeia, forçando a suspensão do tráfego ferroviário durante horas, mas sem causar danos críticos à estrutura, disseram as autoridades. “Realizamos uma inspeção”, disse o vice-primeiro-ministro russo…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "18/12/2026 05:14 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/e79c702b79301b37da47171b5472036c177cfaa3/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
       "title": "Com olhar atento à China, Japão aumenta gastos militares para registrar US$ 410 bilhões",
       "summary": "A primeira-ministra Sanae Takaichi disse que o governo aumentaria os gastos em 54 por cento, parte de um esforço para conter o crescente poderio militar de Pequim.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,19 +80,6 @@
       "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
       "published_on": "18/12/2026 14:51 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Oleg Orlov, dissidente no exílio: “Embora seja um adversário de Putin, como cidadão russo, tenho a minha quota-parte de responsabilidade pela guerra atroz contra a Ucrânia”",
-      "summary": "Numa entrevista ao “Le Monde”, o adversário do presidente russo retrata o regime como a ditadura de “um homem”, que só poderia ser abalada por uma divisão na elite. Com vista a ajudar a Ucrânia “tanto quanto possível”, opõe-se a qualquer levantamento de sanções e defende uma Rússia livre do seu complexo imperial.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html",
-      "published_on": "18/12/2026 13:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2024/02/16/0/0/7000/4666/1440/960/60/0/901fb73_d0508c4112ce4bad8d3e6ba2ce8adc8c-0-e6c4d67cfbcb40ae8d29e253cab7b8e2.jpg",
       "selection": "automatic"
     },
     {
