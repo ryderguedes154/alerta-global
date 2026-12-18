@@ -1,22 +1,9 @@
 {
   "edition": "18/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-18T14:50:29.994752Z",
+  "checked_at": "2026-12-18T14:56:11.189379Z",
   "status": "checado",
   "items": [
-    {
-      "title": "BCE aumenta taxas de juros novamente em meio à inflação energética da guerra no Irã",
-      "summary": "O Banco Central Europeu aumentou as suas taxas de juro de referência para a zona euro pela terceira vez em 2026. Citou o “choque energético que começou em Março” no meio da eclosão do conflito entre o Irão e os EUA.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
-      "published_on": "17/12/2026 10:54 (Boa Vista)",
-      "image": "https://static.dw.com/image/80255143_6.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Chuvas recordes na Flórida e nevascas na China após terremoto causam caos",
       "summary": "Tornados varreram o leste dos EUA, enquanto nevascas na província de Gansu aumentaram os desafios para os deslocados. Um grande sistema de tempestades varreu o leste dos EUA na segunda e terça-feira, trazendo fortes chuvas, ventos fortes e alguns tornados, com a Flórida entre os mais atingidos. O Serviço Meteorológico Nacional emitiu 10 avisos de tempestades",
@@ -28,6 +15,19 @@
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "published_on": "18/12/2026 07:17 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
+      "selection": "automatic"
+    },
+    {
+      "title": "BCE aumenta taxas de juros novamente em meio à inflação energética da guerra no Irã",
+      "summary": "O Banco Central Europeu aumentou as suas taxas de juro de referência para a zona euro pela terceira vez em 2026. Citou o “choque energético que começou em Março” no meio da eclosão do conflito entre o Irão e os EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
+      "published_on": "17/12/2026 10:54 (Boa Vista)",
+      "image": "https://static.dw.com/image/80255143_6.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
-      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
+      "title": "Por que a Europa luta para acabar com a guerra paralela da Rússia",
+      "summary": "As autoridades ocidentais prevêem que os ataques “híbridos” aumentarão em 2027, especialmente à medida que a inteligência artificial cresce em sofisticação. Aqui está o que você precisa saber.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Tecnologia",
       "region": "Global",
       "country": "US",
       "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "published_on": "17/12/2026 13:17 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+      "published_on": "18/12/2026 05:41 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
