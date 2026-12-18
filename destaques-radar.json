@@ -1,22 +1,9 @@
 {
   "edition": "18/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-18T15:39:18.181548Z",
+  "checked_at": "2026-12-18T19:32:36.178445Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Chuvas recordes na Flórida e nevascas na China após terremoto causam caos",
-      "summary": "Tornados varreram o leste dos EUA, enquanto nevascas na província de Gansu aumentaram os desafios para os deslocados. Um grande sistema de tempestades varreu o leste dos EUA na segunda e terça-feira, trazendo fortes chuvas, ventos fortes e alguns tornados, com a Flórida entre os mais atingidos. O Serviço Meteorológico Nacional emitiu 10 avisos de tempestades",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "published_on": "18/12/2026 07:17 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
-      "selection": "automatic"
-    },
     {
       "title": "BCE aumenta taxas de juros novamente em meio à inflação energética da guerra no Irã",
       "summary": "O Banco Central Europeu aumentou as suas taxas de juro de referência para a zona euro pela terceira vez em 2026. Citou o “choque energético que começou em Março” no meio da eclosão do conflito entre o Irão e os EUA.",
@@ -31,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Chuvas recordes na Flórida e nevascas na China após terremoto causam caos",
+      "summary": "Tornados varreram o leste dos EUA, enquanto nevascas na província de Gansu aumentaram os desafios para os deslocados. Um grande sistema de tempestades varreu o leste dos EUA na segunda e terça-feira, trazendo fortes chuvas, ventos fortes e alguns tornados, com a Flórida entre os mais atingidos. O Serviço Meteorológico Nacional emitiu 10 avisos de tempestades",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "published_on": "18/12/2026 07:17 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
+      "selection": "automatic"
+    },
+    {
       "title": "Terremoto de magnitude 7.1 — East of Hokkaido, Japan",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,6 +41,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "published_on": "18/12/2026 08:54 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Com olhar atento à China, Japão aumenta gastos militares para registrar US$ 410 bilhões",
+      "summary": "A primeira-ministra Sanae Takaichi disse que o governo aumentaria os gastos em 54 por cento, parte de um esforço para conter o crescente poderio militar de Pequim.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+      "published_on": "18/12/2026 14:51 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
       "published_on": "18/12/2026 09:38 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1947c16990-1796818881.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
-      "summary": "Kremlin informou que os trabalhos de reparo após o ataque seriam concluídos o mais rápido possível, segundo a agência de notícias russa Interfax",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/ucrania-ataca-ponte-da-crimeia-dias-antes-de-cessar-fogo-de-natal/",
-      "published_on": "18/12/2026 08:55 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/01/GettyImages-1237767462.jpg?w=200",
       "selection": "automatic"
     },
     {
