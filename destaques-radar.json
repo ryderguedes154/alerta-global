@@ -1,8 +1,8 @@
 {
   "edition": "18/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-18T15:33:53.844397Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-18T15:39:18.181548Z",
+  "status": "checado",
   "items": [
     {
       "title": "Chuvas recordes na Flórida e nevascas na China após terremoto causam caos",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-      "summary": "Primeira-ministra japonesa, Sanae Takaichi, fala com repórteres com slide, ao fundo, de sua nova Estratégia de Segurança Nacional, em Tóquio, no Japão, em 18 de dezembro de 2026. Rie Kikuchi/Pool via REUTERS O Japão afirmou nesta sexta-feira (18) que preparará suas Forças Armadas, sua indústria e sua sociedade para um \"conflito prolongado\", tirando lições da",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml",
-      "published_on": "18/12/2026 07:16 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/9wNCq2TlHo58Mn_eNUIAYNNzSGc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/K/nBG1rzRsCN6eyuJvkyFQ/2026-12-18t105935z-1663129520-rc2aapazc01u-rtrmadp-3-japan-defence.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Por que a Europa luta para acabar com a guerra paralela da Rússia",
       "summary": "As autoridades ocidentais prevêem que os ataques “híbridos” aumentarão em 2027, especialmente à medida que a inteligência artificial cresce em sofisticação. Aqui está o que você precisa saber.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
       "published_on": "18/12/2026 05:41 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como o Irã usa bilhões em ouro para burlar as sanções dos EUA",
+      "summary": "O ouro é uma tábua de salvação financeira para Teerã. O Banco Central do Irã, os financiadores militares e as empresas ligadas ao líder supremo importam o metal precioso em grandes quantidades.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "published_on": "17/12/2026 13:17 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
