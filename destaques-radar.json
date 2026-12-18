@@ -1,7 +1,7 @@
 {
   "edition": "18/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-18T19:32:36.178445Z",
+  "checked_at": "2026-12-18T19:38:05.295722Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
       "published_on": "17/12/2026 10:54 (Boa Vista)",
       "image": "https://static.dw.com/image/80255143_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Rebeldes Houthi apoiados pelo Irã dizem que um ataque aéreo no Iêmen matou 2 crianças e outras notícias do Oriente Médio",
+      "summary": "Os rebeldes Houthi apoiados pelo Irã no Iêmen disseram que um ataque aéreo que atribuíram à Arábia Saudita matou duas crianças na província de Taiz, no sudoeste. As Nações Unidas alertaram que as condições em Taiz, onde os Houthis sitiaram uma cidade desde o início de Outubro, estão a deteriorar-se rapidamente. No leste do Irã,…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/yemen-houthis-saudis-iran-december-18-2026-90b75080b7fb8cd669023347c276a185?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "18/12/2026 12:46 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/1a487976f94441d5fd348b29fa30bf8ec7178183/_xlarge.jpeg",
       "selection": "automatic"
     },
     {
@@ -57,29 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque de Israel a forças de paz na Síria: o que a investigação mostra até agora",
-      "summary": "A Síria rejeitou as alegações de que o ataque foi um \"erro\", apontando para centenas de incursões israelenses recentes.",
+      "title": "Oleg Orlov, dissidente no exílio: “Embora seja um adversário de Putin, como cidadão russo, tenho a minha quota-parte de responsabilidade pela guerra atroz contra a Ucrânia”",
+      "summary": "Numa entrevista ao “Le Monde”, o adversário do presidente russo retrata o regime como a ditadura de “um homem”, que só poderia ser abalada por uma divisão na elite. Com vista a ajudar a Ucrânia “tanto quanto possível”, opõe-se a qualquer levantamento de sanções e defende uma Rússia livre do seu complexo imperial.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-      "published_on": "18/12/2026 09:45 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T053841Z_1482299720_RC25APAJIZ08_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-1797595761.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Por que o Irã está exigindo uma indenização de cinco países árabes pela guerra no Irã",
-      "summary": "Teerã também alertou que agirá contra qualquer país que apoie o bloqueio naval dos EUA a seus portos.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-      "published_on": "18/12/2026 09:38 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1947c16990-1796818881.jpg?resize=1920%2C1440",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/oleg-orlov-dissident-en-exil-bien-qu-opposant-a-poutine-en-tant-que-citoyen-russe-j-ai-ma-part-de-responsabilite-dans-la-guerre-atroce-contre-l-ukraine_6822865_3210.html",
+      "published_on": "18/12/2026 13:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2024/02/16/0/0/7000/4666/1440/960/60/0/901fb73_d0508c4112ce4bad8d3e6ba2ce8adc8c-0-e6c4d67cfbcb40ae8d29e253cab7b8e2.jpg",
       "selection": "automatic"
     },
     {
