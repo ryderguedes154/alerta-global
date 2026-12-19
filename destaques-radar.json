@@ -1,8 +1,8 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T04:16:29.650694Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-19T04:21:37.941447Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rebeldes Houthi apoiados pelo Irã dizem que um ataque aéreo no Iêmen matou 2 crianças e outras notícias do Oriente Médio",
@@ -44,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump indica plano para invasão de Cuba e diz que alguns regimes “não terão outra escolha a não ser cair”",
-      "summary": "Comentários do presidente americano acontecem em meio ao planejamento militar de alto nível para uma possível operação dos EUA na ilha caribenha",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-indica-plano-para-invasao-de-cuba-e-diz-que-alguns-regimes-nao-terao-outra-escolha-a-nao-ser-cair/",
-      "published_on": "18/12/2026 18:20 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2023binary_LYNXMPEJ480NF-FILEDIMAGE-e1761918169174.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "Terremoto de magnitude 7.1 — East of Hokkaido, Japan",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
       "published_on": "18/12/2026 08:54 (Boa Vista)",
       "image": "",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump indica plano para invasão de Cuba e diz que alguns regimes “não terão outra escolha a não ser cair”",
+      "summary": "Comentários do presidente americano acontecem em meio ao planejamento militar de alto nível para uma possível operação dos EUA na ilha caribenha",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/trump-indica-plano-para-invasao-de-cuba-e-diz-que-alguns-regimes-nao-terao-outra-escolha-a-nao-ser-cair/",
+      "published_on": "18/12/2026 18:20 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2023binary_LYNXMPEJ480NF-FILEDIMAGE-e1761918169174.jpg?w=200",
       "selection": "automatic"
     },
     {

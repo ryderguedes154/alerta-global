@@ -2,6 +2,22 @@
   "month": "2026-12",
   "items": [
     {
+      "title": "Terremoto de magnitude 4.6 — 16 km S of Nyaungdon, Burma (Myanmar)",
+      "title_pt": "Terremoto de magnitude 4.6 — 16 km S of Nyaungdon, Burma (Myanmar)",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "summary_pt": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "category": "Clima e desastres",
+      "region": "16 km S of Nyaungdon, Burma (Myanmar)",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+      "date": "2026-12-19T04:00:35.529000Z",
+      "forcedSev": "low",
+      "lat": 16.9002,
+      "lon": 95.6609,
+      "depth_km": 10.0
+    },
+    {
       "title": "Rubio says Somalis without permanent residence can be deported",
       "title_pt": "Rubio diz que somalis sem residência permanente podem ser deportados",
       "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.",
@@ -497,6 +513,19 @@
       "date": "2026-12-19T00:36:39Z",
       "lang": "pt",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-15T023258Z_1_LOP559015122026RP1_RTRMADP_BASEIMAGE-960X540_NORTHKOREA-NUCLEAR-1.jpg?w=200"
+    },
+    {
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "title_pt": "Trump diz que Bessent e Lutnick \"resolveram\" a disputa sobre a exportação de chips da China",
+      "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute Reuters",
+      "summary_pt": "Trump diz que Bessent e Lutnick \"resolveram\" a disputa sobre a exportação de chips da China Reuters",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GLOBAL",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+      "date": "2026-12-19T00:34:13Z",
+      "lang": "en"
     },
     {
       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
@@ -167210,20 +167239,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg",
       "title_pt": "Líder da oposição exilado Edmundo González retorna à Venezuela",
       "summary_pt": "Ele é visto por muitos como o legítimo vencedor das disputadas eleições de 2024, reivindicadas por Nicolás Maduro."
-    },
-    {
-      "title": "AI enables mass surveillance and profiling of the public, study warns",
-      "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-      "date": "2026-12-04T04:20:32Z",
-      "lang": "en",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307446459-1796345582_2d79cf-1796346301.jpg?resize=1200%2C630&quality=80",
-      "title_pt": "IA permite vigilância em massa e criação de perfis do público, alerta estudo",
-      "summary_pt": "Os agentes da IA ​​estão a desgastar a “obscuridade prática” que tornou a vigilância em massa impraticável no passado, dizem os investigadores."
     }
   ]
 }
