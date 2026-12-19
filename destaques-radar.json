@@ -1,9 +1,35 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T11:00:43.496317Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-19T11:06:01.530271Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Ucrânia acusa suspeito de carro-bomba em Kyiv que matou um comandante militar",
+      "summary": "QUIIV, Ucrânia (AP) – O serviço de segurança da Ucrânia acusou um homem de organizar um atentado bombista no centro de Kiev que matou um comandante ucraniano condecorado e três outras pessoas. O Serviço de Segurança da Ucrânia, conhecido como SBU, disse em comunicado no sábado que o suspeito havia plantado o carro-bomba em ...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "19/12/2026 06:35 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/452b17c346b6647bb08f57b1619d5c72c05994b1/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra na Ucrânia: empregos enganosos atraem os asiáticos do sudeste para a linha de frente da Rússia",
+      "summary": "Numa sessão de recrutamento para o exército russo, foi prometido ao guarda de segurança filipino Juan um bom salário e segurança em troca de \"trabalho geral\" cavando trincheiras, reparando bunkers e possivelmente cuidando de um gato.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+      "published_on": "19/12/2026 07:04 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/ab5f8b70-fb9b-11f1-bdd8-b345180e84f4/w:1024/p:16x9/capture-7042072e.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Democratas desafiam narrativa de Trump sobre invasão do Capitólio; entenda",
       "summary": "Presidente americano tem tentado retratar responsáveis por invasão de 6 de janeiro de 2021 como vítimas de perseguição injusta; oposição questiona envolvimento do republicano",
@@ -15,32 +41,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/democratas-desafiam-narrativa-de-trump-sobre-invasao-do-capitolio-entenda/",
       "published_on": "19/12/2026 06:00 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBG1FV-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Israel lança \"operação militar\" em grande escala na Cisjordânia ocupada",
-      "summary": "As forças israelenses lançaram ataques em toda a Cisjordânia ocupada, perturbando a vida de mais de dois milhões de pessoas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-      "published_on": "19/12/2026 04:41 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797669573.jpg?resize=1920%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "\"Você tem que continuar dançando\": na Ucrânia, curtindo raves em meio à guerra",
-      "summary": "Em muitas cidades da Ucrânia – incluindo Kiev e Carcóvia – as festas techno ainda atraem um grande número de pessoas, apesar dos bombardeios russos, dos constantes alertas de ataques aéreos e de um toque de recolher que forçou o movimento a acontecer durante o dia. Soldados de licença e civis estão usando a pista de dança para tentar esquecer a guerra que pa",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
-      "published_on": "19/12/2026 04:33 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump ameaça retirar as tropas dos EUA da Coreia do Sul por causa do déficit comercial",
-      "summary": "O presidente dos EUA afirma que vai retirar as tropas, a menos que os dois países consigam chegar a um acordo sobre comércio e custos militares.",
+      "title": "Notícias da Alemanha: Berlim marca 10 anos desde o ataque ao mercado de Natal",
+      "summary": "A Alemanha está a homenagear as vítimas de um ataque islâmico a foliões de Natal há 10 anos, e o chanceler Merz afirmou que o ataque \"deixou feridas profundas\". Berlim também garantiu a propriedade parcial do fabricante de tanques franco-alemão KNDS.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "published_on": "19/12/2026 04:55 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+      "published_on": "19/12/2026 06:48 (Boa Vista)",
+      "image": "https://static.dw.com/image/80212978_6.jpg",
       "selection": "automatic"
     }
   ]
