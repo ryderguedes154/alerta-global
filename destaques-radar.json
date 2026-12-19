@@ -1,9 +1,22 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T16:36:06.982049Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-19T19:34:23.087434Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
+      "summary": "Ofensiva com mísseis e drones mira rota alternativa que permitiu uma retomada parcial do fluxo com apoio das Forças Armadas dos Estados Unidos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-e-ameaca-sufocar-fornecimento-de-petroleo/",
+      "published_on": "19/12/2026 15:12 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB822F-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "“Contrato da morte”: Os imigrantes do sul da Ásia enganados para lutar pela Rússia na guerra com a Ucrânia",
       "summary": "Homens do sul asiatico relatam terem sido convencidos a ir para o país com promessas de emprego na área de construção civil, porém, poucos dias após chegarem em território russo, foram levados para o campo de guerra com a Ucrânia",
@@ -18,29 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Ucrânia acusa suspeito de carro-bomba em Kyiv que matou um comandante militar",
-      "summary": "QUIIV, Ucrânia (AP) – O serviço de segurança da Ucrânia acusou um homem de organizar um atentado bombista no centro de Kiev que matou um comandante ucraniano condecorado e três outras pessoas. O Serviço de Segurança da Ucrânia, conhecido como SBU, disse em comunicado no sábado que o suspeito havia plantado o carro-bomba em ...",
+      "title": "Nepal e Síria exigem investigação independente da ONU sobre o ataque israelense que matou quatro integrantes da força de paz",
+      "summary": "O ministro das Relações Exteriores do Nepal e seu homólogo sírio pediram no sábado uma investigação liderada pelas Nações Unidas sobre o ataque israelense que matou quatro integrantes da força de paz nepalesa na Síria na quarta-feira. Desde a queda de Bashar al-Assad em 2024, Israel enviou tropas para uma zona-tampão monitorada pela ONU entre a Síria e os Al",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "19/12/2026 06:35 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/452b17c346b6647bb08f57b1619d5c72c05994b1/_large.jpeg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+      "published_on": "19/12/2026 14:57 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Outro Natal de guerra na Ucrânia",
-      "summary": "Já se passaram quase cinco anos desde que a invasão da Ucrânia pela Rússia começou. Aidan Stretch conversou com cidadãos de Kiev sobre as condições do tempo de guerra, à medida que um cessar-fogo temporário de férias se aproxima.",
+      "title": "Ucrânia acusa homem por carro-bomba em Kiev que matou comandante militar",
+      "summary": "Um homem de 66 anos, nascido na Rússia, que fugiu para a Bielorrússia, é suspeito de ter levado um veículo para a Ucrânia seguindo instruções da Rússia. O Serviço de Segurança da Ucrânia acusou um homem de organizar um atentado a bomba no centro de Kiev no início deste mês, que matou um comandante ucraniano condecorado e outras três pessoas, disseram autorid",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/another-wartime-christmas-in-ukraine/",
-      "published_on": "19/12/2026 12:05 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/24c1e317-080e-4a3f-b7a7-980a2c70457b/thumbnail/1200x630/c046197bfede20e81c3dd5011b9bc1cc/cbsn-fusion-another-wartime-christmas-in-ukraine-thumbnail.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "published_on": "19/12/2026 14:33 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
       "selection": "automatic"
     },
     {
@@ -70,16 +83,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A administração Trump alega que milhares de refugiados somalis são uma ameaça para os Estados Unidos e ordena a sua deportação",
-      "summary": "A medida, que pode afetar quase 5 mil pessoas, representa uma nova peça na política de expulsões da Casa Branca.",
+      "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
+      "summary": "Medida atinge mais de 4 mil cidadãos da Somália sem residência permanente após determinação do Departamento de Estado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Geral",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
-      "published_on": "19/12/2026 11:43 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/KVZFML54YNL2XIPIIIXO3BGIFM.jpg?auth=ab19b73455642e445bb05efaaf200d6f49c74862f093f511472925c4e6e062f1",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/governo-trump-abre-caminho-para-deportar-milhares-de-refugiados-somalis/",
+      "published_on": "19/12/2026 13:53 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/LIBERIA-IMIGRANTES.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
       "published_on": "18/12/2026 05:41 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A GLS sofre um ciberataque que expõe os dados dos destinatários de encomendas em plena campanha de Natal",
-      "summary": "A empresa de logística comunicou a violação à Autoridade de Proteção de Dados e pede aos seus clientes que desconfiem de mensagens que solicitem dinheiro ou dados pessoais.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-      "published_on": "19/12/2026 08:53 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca",
       "selection": "automatic"
     }
   ]
