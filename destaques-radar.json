@@ -1,8 +1,8 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T20:27:04.608669Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-19T22:49:36.022543Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
@@ -18,32 +18,6 @@
       "selection": "automatic"
     },
     {
-      "title": "“Contrato da morte”: Os imigrantes do sul da Ásia enganados para lutar pela Rússia na guerra com a Ucrânia",
-      "summary": "Homens do sul asiatico relatam terem sido convencidos a ir para o país com promessas de emprego na área de construção civil, porém, poucos dias após chegarem em território russo, foram levados para o campo de guerra com a Ucrânia",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/contrato-da-morte-os-imigrantes-do-sul-da-asia-enganados-para-lutar-pela-russia-na-guerra-com-a-ucrania/",
-      "published_on": "19/12/2026 10:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/03/GettyImages-1239291452.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia acusa suspeito do carro-bomba em Kiev que matou um comandante militar",
-      "summary": "QUIIV, Ucrânia (AP) – O serviço de segurança da Ucrânia acusou um homem de organizar um atentado à bomba no centro de Kiev no início deste mês, que matou um comandante ucraniano condecorado e três outras pessoas, disseram autoridades no sábado. O Serviço de Segurança da Ucrânia, conhecido como SBU, disse em comunicado que o…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "19/12/2026 06:35 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/452b17c346b6647bb08f57b1619d5c72c05994b1/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
       "title": "Nepal e Síria exigem investigação independente da ONU sobre o ataque israelense que matou quatro integrantes da força de paz",
       "summary": "O ministro das Relações Exteriores do Nepal e seu homólogo sírio pediram no sábado uma investigação liderada pelas Nações Unidas sobre o ataque israelense que matou quatro integrantes da força de paz nepalesa na Síria na quarta-feira. Desde a queda de Bashar al-Assad em 2024, Israel enviou tropas para uma zona-tampão monitorada pela ONU entre a Síria e os Al",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,6 +28,32 @@
       "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
       "published_on": "19/12/2026 14:57 (Boa Vista)",
       "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ucrânia acusa homem por carro-bomba em Kiev que matou comandante militar",
+      "summary": "Um homem de 66 anos, nascido na Rússia, que fugiu para a Bielorrússia, é suspeito de ter levado um veículo para a Ucrânia seguindo instruções da Rússia. O Serviço de Segurança da Ucrânia acusou um homem de organizar um atentado a bomba no centro de Kiev no início deste mês, que matou um comandante ucraniano condecorado e outras três pessoas, disseram autorid",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "published_on": "19/12/2026 14:33 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
+      "selection": "automatic"
+    },
+    {
+      "title": "A Romênia acusa a Rússia de ataques de drones no Mar Negro; a UE condena \"essas ações irresponsáveis\"",
+      "summary": "Na sexta-feira, três navios mercantes foram atingidos por drones no Mar Negro, perto da costa romena, provocando um incêndio a bordo de um deles e o desaparecimento do seu capitão.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
+      "published_on": "19/12/2026 12:39 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/19/0/0/6628/4418/1440/960/60/0/aa19acf_ftp-1-sjiaraqaphgf-2026-12-19t121436z-659578757-rc2yapawoi8i-rtrmadp-3-ukraine-crisis-romania-blacksea.JPG",
       "selection": "automatic"
     },
     {
@@ -83,29 +83,29 @@
       "selection": "automatic"
     },
     {
-      "title": "A administração Trump alega que milhares de refugiados somalis são uma ameaça para os Estados Unidos e ordena a sua deportação",
-      "summary": "A medida, que pode afetar quase 5 mil pessoas, representa uma nova peça na política de expulsões da Casa Branca.",
+      "title": "Em Cuba, a energia solar ganha impulso diante do embargo petrolífero dos EUA",
+      "summary": "O sol se tornou uma tábua de salvação em Cuba, onde a transição para a energia solar foi acelerada enquanto a ilha comunista devastada pela crise tenta lidar com o embargo petrolífero imposto por Washington.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Geral",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
-      "published_on": "19/12/2026 11:43 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/KVZFML54YNL2XIPIIIXO3BGIFM.jpg?auth=ab19b73455642e445bb05efaaf200d6f49c74862f093f511472925c4e6e062f1",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+      "published_on": "19/12/2026 10:20 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Por que a Europa luta para acabar com a guerra paralela da Rússia",
-      "summary": "As autoridades ocidentais prevêem que os ataques “híbridos” aumentarão em 2027, especialmente à medida que a inteligência artificial cresce em sofisticação. Aqui está o que você precisa saber.",
+      "title": "Operadora ferroviária espanhola é alvo de ciberataque, comprometendo dados pessoais",
+      "summary": "A Renfe não confirmou quantos clientes foram afetados, mas pediu aos usuários do site que tomassem precauções.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-      "published_on": "18/12/2026 05:41 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "published_on": "19/12/2026 16:24 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
       "selection": "automatic"
     }
   ]
