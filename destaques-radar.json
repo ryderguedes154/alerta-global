@@ -1,7 +1,7 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T23:16:00.751600Z",
+  "checked_at": "2026-12-19T23:21:17.575646Z",
   "status": "checado",
   "items": [
     {
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Chuvas recordes na Flórida e nevascas na China após terremoto causam caos",
-      "summary": "Tornados varreram o leste dos EUA, enquanto nevascas na província de Gansu aumentaram os desafios para os deslocados. Um grande sistema de tempestades varreu o leste dos EUA na segunda e terça-feira, trazendo fortes chuvas, ventos fortes e alguns tornados, com a Flórida entre os mais atingidos. O Serviço Meteorológico Nacional emitiu 10 avisos de tempestades",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "published_on": "18/12/2026 07:17 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/9f39ce876a0dd3687b5a081926d01acd201bb57b/32_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7213d6781054b9f8ad20d1da7e58d823",
-      "selection": "automatic"
-    },
-    {
       "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
       "summary": "Medida atinge mais de 4 mil cidadãos da Somália sem residência permanente após determinação do Departamento de Estado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
       "published_on": "19/12/2026 16:24 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
+      "title": "A GLS sofre um ciberataque que expõe os dados dos destinatários de encomendas em plena campanha de Natal",
+      "summary": "A empresa de logística comunicou a violação à Autoridade de Proteção de Dados e pede aos seus clientes que desconfiem de mensagens que solicitem dinheiro ou dados pessoais.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+      "published_on": "19/12/2026 08:53 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/2V3EBOLJ5NEYZF7ZILS3HJK2R4.jpg?auth=2c882f4c1f4935e6e53959ed55e1f691a49f204c9feb2cd593c99fd5134b9fca",
       "selection": "automatic"
     }
   ]
