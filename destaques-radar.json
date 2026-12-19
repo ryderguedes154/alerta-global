@@ -1,8 +1,8 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T23:10:43.575831Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-19T23:16:00.751600Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
@@ -15,6 +15,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-e-ameaca-sufocar-fornecimento-de-petroleo/",
       "published_on": "19/12/2026 15:12 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB822F-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Raves em meio à guerra: por dentro da cena techno da Ucrânia em tempos de guerra",
+      "summary": "Na Ucrânia em tempos de guerra, a pista de dança se tornou um lugar de resistência. De Kiev a Carcóvia, apesar dos ataques aéreos, apagões e toques de recolher, civis e soldados estão encontrando refúgio na música techno. Mélina Huet e Assiya Hamza, da France 24, foram explorar a cena musical underground da Ucrânia, com a batida pulsando enquanto a guerra se",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+      "published_on": "19/12/2026 18:56 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/c51a8f4e-fbfd-11f1-b268-216aed18483f/w:1024/p:16x9/capture-0edea05e.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
       "published_on": "19/12/2026 14:33 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
-      "selection": "automatic"
-    },
-    {
-      "title": "A Romênia acusa a Rússia de ataques de drones no Mar Negro; a UE condena \"essas ações irresponsáveis\"",
-      "summary": "Na sexta-feira, três navios mercantes foram atingidos por drones no Mar Negro, perto da costa romena, provocando um incêndio a bordo de um deles e o desaparecimento do seu capitão.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
-      "published_on": "19/12/2026 12:39 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/19/0/0/6628/4418/1440/960/60/0/aa19acf_ftp-1-sjiaraqaphgf-2026-12-19t121436z-659578757-rc2yapawoi8i-rtrmadp-3-ukraine-crisis-romania-blacksea.JPG",
       "selection": "automatic"
     },
     {
