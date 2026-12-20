@@ -1,8 +1,8 @@
 {
   "edition": "20/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T14:50:21.717333Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T14:55:32.387859Z",
+  "status": "checado",
   "items": [
     {
       "title": "Novos ataques na ponte de Putin na Crimeia interrompem o tráfego ferroviário, diz Ucrânia",
@@ -41,6 +41,19 @@
       "url": "https://apnews.com/article/nato-challenges-rutte-russia-hybrid-campaign-spending-5420cc0de7ed3d46e10c2e1cdbb03515?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "20/12/2026 02:00 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/a4474f243bbbc9cae40c4715a2c6f65f33071bf0/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O Irã fechará suas administrações na terça-feira para “economizar energia” devido à escassez de gás",
+      "summary": "Medidas semelhantes já haviam sido tomadas em invernos anteriores. Mas a crise aprofundou-se com o conflito regional desencadeado no final de Fevereiro por Israel e pelos Estados Unidos, após bombardeamentos contra a infra-estrutura energética do país, especialmente o gás.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
+      "published_on": "20/12/2026 10:50 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/11/29/0/0/5500/3666/1440/960/60/0/d047982_ftp-1-xj91fjuaccd1-2026-11-29t144042z-1802460734-rc20xoa4zlpi-rtrmadp-3-iran-crisis-poweroutage.JPG",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "20/12/2026 05:05 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/a232b0691a48878aa503914a987931b70039f015/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A Confederação Indiana de Críquete afirma que os fundos foram recuperados após um ataque cibernético ao banco",
-      "summary": "O Bank of Maharashtra recupera 39,2 milhões de rúpias debitadas de sua conta durante o ataque.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-      "published_on": "20/12/2026 09:01 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2015/02/4d54c8307aa04ed7b6462b530682e6c3_18.jpeg?resize=1200%2C675",
       "selection": "automatic"
     }
   ]
