@@ -1,9 +1,22 @@
 {
   "edition": "20/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T15:00:50.013896Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T19:06:42.866422Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
+      "summary": "Até o momento, ataques tiveram efeito modesto sobre os preços do petróleo, mas estratégia revela como país tenta exercer pressão sobre o mercado de energia sem retomar conflito direto",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-ameacando-restringir-o-abastecimento-global-de-petroleo/",
+      "published_on": "20/12/2026 11:01 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBF122-BASEIMAGE.jpg?w=800&h=533&crop=1",
+      "selection": "automatic"
+    },
     {
       "title": "Novos ataques na ponte de Putin na Crimeia interrompem o tráfego ferroviário, diz Ucrânia",
       "summary": "Os serviços através da ponte foram suspensos enquanto as autoridades inspecionam a estrutura em busca de danos.",
@@ -13,7 +26,7 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_on": "20/12/2026 10:42 (Boa Vista)",
+      "published_on": "20/12/2026 11:50 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
       "selection": "automatic"
     },
@@ -27,20 +40,20 @@
       "source": "Associated Press",
       "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "20/12/2026 06:47 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/5216b8fd3f736bf5dc783c5a77cac24605674f8b/_xlarge.png",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/ec14cac20fcb1efcd1d6fdc742dbe75726d0f4b8/_xlarge.jpeg",
       "selection": "automatic"
     },
     {
-      "title": "Nem em guerra nem em paz, a OTAN avalia as necessidades de segurança em seu flanco oriental à medida que novos desafios se aproximam",
-      "summary": "BRUXELAS (AP) — Foi um ano tumultuado para a OTAN. À medida que 2026 se aproxima do fim, os comandantes militares estão reforçando as defesas no flanco oriental, em áreas fronteiriças próximas à Rússia, à Bielorrússia e à Ucrânia, devastada pela guerra. Desafios novos e talvez mais complexos se avizinham em 2027. Autoridades da OTAN e do Ocidente acusam...",
+      "title": "Ataques de drones matam dezenas de pessoas em campo de deslocados no Sudão, segundo a ONU",
+      "summary": "Ataques de drones a um campo de deslocados perto da cidade sudanesa de Nyala teriam matado dezenas de pessoas, incluindo várias crianças, disseram as Nações Unidas no domingo. Nyala, a capital do estado sudanês de Darfur do Sul, é controlada pelas Forças de Apoio Rápido (RSF) paramilitares e tem sido alvo de repetidos ataques de drones atribuídos ao exército",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/nato-challenges-rutte-russia-hybrid-campaign-spending-5420cc0de7ed3d46e10c2e1cdbb03515?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "20/12/2026 02:00 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/a4474f243bbbc9cae40c4715a2c6f65f33071bf0/_large.jpeg",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+      "published_on": "20/12/2026 13:53 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
       "selection": "automatic"
     },
     {
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
       "published_on": "20/12/2026 10:50 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/11/29/0/0/5500/3666/1440/960/60/0/d047982_ftp-1-xj91fjuaccd1-2026-11-29t144042z-1802460734-rc20xoa4zlpi-rtrmadp-3-iran-crisis-poweroutage.JPG",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã ordena paralisação de um dia do governo para economizar energia",
-      "summary": "O país, que abriga algumas das maiores reservas de gás do mundo, tem enfrentado escassez de gás e energia nos últimos anos — especialmente no inverno.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-      "published_on": "20/12/2026 10:09 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Jordânia executa 9 pessoas, incluindo 3 condenadas por ataque a igreja e outras notícias do Oriente Médio",
-      "summary": "A Jordânia executou nove pessoas condenadas por acusações de terrorismo, incluindo três homens considerados responsáveis ​​por um ataque mortal a uma igreja que abalou o país. Autoridades de saúde em Gaza disseram que quatro pessoas foram mortas em ataques israelenses no último dia. E o primeiro-ministro de Israel condenou a violência em um…",
+      "title": "Diretor-geral da OMS pede cessar-fogo durante visita ao leste da RDC, região afetada pelo ebola",
+      "summary": "O diretor-geral da OMS pede um cessar-fogo durante sua visita a um distrito afetado pelo Ebola no leste da República Democrática do Congo.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Saúde",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "20/12/2026 05:05 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/a232b0691a48878aa503914a987931b70039f015/_large.jpeg",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "published_on": "20/12/2026 13:39 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?resize=1620%2C1080&quality=80",
       "selection": "automatic"
     }
   ]
