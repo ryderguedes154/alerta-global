@@ -1,8 +1,8 @@
 {
   "edition": "20/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T19:54:33.248249Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T19:59:50.573919Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Irã ordena paralisação de um dia do governo para economizar energia",
+      "summary": "O país, que abriga algumas das maiores reservas de gás do mundo, tem enfrentado escassez de gás e energia nos últimos anos — especialmente no inverno.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
+      "published_on": "20/12/2026 15:57 (Boa Vista)",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Ucrânia diz que novos ataques na ponte da Crimeia cortaram totalmente o transporte",
       "summary": "A Ucrânia afirma que os seus últimos ataques ajudaram a cortar totalmente as ligações de transporte entre a Rússia e a Crimeia ocupada pela Rússia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
       "published_on": "20/12/2026 15:04 (Boa Vista)",
       "image": "https://static.dw.com/image/80268379_6.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Irã fechará suas administrações na terça-feira para “economizar energia” devido à escassez de gás",
-      "summary": "Medidas semelhantes já haviam sido tomadas em invernos anteriores. Mas a crise aprofundou-se com o conflito regional desencadeado no final de Fevereiro por Israel e pelos Estados Unidos, após bombardeamentos contra a infra-estrutura energética do país, especialmente o gás.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/20/l-iran-fermera-ses-administrations-mardi-afin-d-economiser-l-energie-en-raison-des-penuries-de-gaz_6823755_3210.html",
-      "published_on": "20/12/2026 10:50 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/11/29/0/0/5500/3666/1440/960/60/0/d047982_ftp-1-xj91fjuaccd1-2026-11-29t144042z-1802460734-rc20xoa4zlpi-rtrmadp-3-iran-crisis-poweroutage.JPG",
       "selection": "automatic"
     },
     {
