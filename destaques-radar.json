@@ -1,8 +1,8 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-19T23:42:26.418423Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T01:43:16.406612Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
@@ -15,6 +15,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-e-ameaca-sufocar-fornecimento-de-petroleo/",
       "published_on": "19/12/2026 15:12 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMB822F-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra no Irã ao vivo: Teerã alerta os EUA sobre riscos \"maiores\" se os combates forem retomados",
+      "summary": "O alerta ocorre no momento em que a Síria e o Nepal exigem que Israel preste contas por um ataque que matou quatro integrantes nepaleses da força de paz.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_on": "19/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T070516Z_483173335_RC2GZOAI0V1L_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796334901.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -31,42 +44,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Nepal e Síria exigem investigação independente da ONU sobre o ataque israelense que matou quatro integrantes da força de paz",
-      "summary": "O ministro das Relações Exteriores do Nepal e seu homólogo sírio pediram no sábado uma investigação liderada pelas Nações Unidas sobre o ataque israelense que matou quatro integrantes da força de paz nepalesa na Síria na quarta-feira. Desde a queda de Bashar al-Assad em 2024, Israel enviou tropas para uma zona-tampão monitorada pela ONU entre a Síria e os Al",
+      "title": "Ucrânia acusa suspeito do carro-bomba em Kiev que matou um comandante militar",
+      "summary": "QUIIV, Ucrânia (AP) – O serviço de segurança da Ucrânia acusou um homem de organizar um atentado à bomba no centro de Kiev no início deste mês, que matou um comandante ucraniano condecorado e três outras pessoas, disseram autoridades no sábado. O Serviço de Segurança da Ucrânia, conhecido como SBU, disse em comunicado que o…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-      "published_on": "19/12/2026 14:57 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia acusa homem por carro-bomba em Kiev que matou comandante militar",
-      "summary": "Um homem de 66 anos, nascido na Rússia, que fugiu para a Bielorrússia, é suspeito de ter levado um veículo para a Ucrânia seguindo instruções da Rússia. O Serviço de Segurança da Ucrânia acusou um homem de organizar um atentado a bomba no centro de Kiev no início deste mês, que matou um comandante ucraniano condecorado e outras três pessoas, disseram autorid",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "published_on": "19/12/2026 14:33 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0b46509d62d53c04cabd0a440c5bcbf",
-      "selection": "automatic"
-    },
-    {
-      "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
-      "summary": "Medida atinge mais de 4 mil cidadãos da Somália sem residência permanente após determinação do Departamento de Estado",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/governo-trump-abre-caminho-para-deportar-milhares-de-refugiados-somalis/",
-      "published_on": "19/12/2026 13:53 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/LIBERIA-IMIGRANTES.jpg?w=200",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "19/12/2026 06:35 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/452b17c346b6647bb08f57b1619d5c72c05994b1/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -80,6 +67,19 @@
       "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
       "published_on": "19/12/2026 10:20 (Boa Vista)",
       "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
+      "summary": "Medida atinge mais de 4 mil cidadãos da Somália sem residência permanente após determinação do Departamento de Estado",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/governo-trump-abre-caminho-para-deportar-milhares-de-refugiados-somalis/",
+      "published_on": "19/12/2026 13:53 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/LIBERIA-IMIGRANTES.jpg?w=200",
       "selection": "automatic"
     },
     {
