@@ -1,8 +1,8 @@
 {
   "edition": "20/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T08:29:38.337458Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T08:35:11.318126Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Terremoto de magnitude 5,7 atinge leste da Turquia",
+      "summary": "Imagens de vigilância capturaram o momento em que um terremoto de magnitude 5,7 atingiu a província de Van, em Turkiye, na manhã de domingo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "published_on": "19/12/2026 23:32 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797737513.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
       "title": "Home Affairs, Aldi e Kmart estão entre as últimas empresas afetadas por ciberataques, enquanto a Austrália se prepara para mais ataques",
       "summary": "O departamento governamental informou que colocou alguns formulários e portais online offline no domingo, à medida que as consequências dos ataques de hackers generalizados continuam. Receba nosso e-mail de notícias de última hora, aplicativo gratuito ou podcast diário de notícias. O departamento de assuntos internos colocou alguns serviços offline, enquanto",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "published_on": "20/12/2026 01:14 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9ae3a5fa430a3711e38763940709b08",
-      "selection": "automatic"
-    },
-    {
-      "title": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
-      "summary": "Pesquisa internacional mostra que 48% dos trabalhadores brasileiros utilizam inteligência artificial frequentemente; avanço da tecnologia levanta discussões sobre responsabilidades jurídicas e proteção de dados nas empresas",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/brasil-supera-eua-e-china-no-uso-frequente-de-ia-no-trabalho-aponta-estudo/",
-      "published_on": "20/12/2026 03:10 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/IMAGEM-PUBLI-1920X1080-2.png?w=200",
       "selection": "automatic"
     }
   ]
