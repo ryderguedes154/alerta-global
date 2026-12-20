@@ -1,8 +1,8 @@
 {
   "edition": "20/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T19:43:54.286618Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T19:49:15.129547Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O governo Trump toma medidas para deportar refugiados somalis: por que isso causou alarme?",
-      "summary": "A medida pode afetar mais de 4.400 somalis que entraram no país como refugiados, de acordo com a Casa Branca.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-      "published_on": "20/12/2026 09:13 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/2025-12-11T124539Z_1493693040_RC2NCIAVCH4B_RTRMADP_3_USA-SOMALIA-DIPLOMACY-1767167777.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Um ciberataque ao banco francês Crédit Mutuel Arkéa causa prejuízos de 220 milhões de euros",
       "summary": "Há nove réus, segundo a Promotoria de Paris, que abriu uma investigação por ciberataque, roubo por quadrilha organizada e lavagem de dinheiro.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "published_on": "20/12/2026 15:07 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9ae3a5fa430a3711e38763940709b08",
+      "selection": "automatic"
+    },
+    {
+      "title": "Diretor-geral da OMS pede cessar-fogo durante visita ao leste da RDC, região afetada pelo ebola",
+      "summary": "O diretor-geral da OMS pede um cessar-fogo durante sua visita a um distrito afetado pelo Ebola no leste da República Democrática do Congo.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "published_on": "20/12/2026 13:39 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797788349.jpg?resize=1620%2C1080&quality=80",
       "selection": "automatic"
     }
   ]
