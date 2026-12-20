@@ -1,8 +1,8 @@
 {
   "edition": "19/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-20T02:20:10.663342Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-20T02:25:19.519614Z",
+  "status": "checado",
   "items": [
     {
       "title": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Em Cuba, a energia solar ganha impulso diante do embargo petrolífero dos EUA",
-      "summary": "O sol se tornou uma tábua de salvação em Cuba, onde a transição para a energia solar foi acelerada enquanto a ilha comunista devastada pela crise tenta lidar com o embargo petrolífero imposto por Washington.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "FR",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
-      "published_on": "19/12/2026 10:20 (Boa Vista)",
-      "image": "https://s.france24.com/media/display/13568af6-fbb7-11f1-9a84-c96e65c7c051/w:1024/p:16x9/capture-772e69ea.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Governo Trump abre caminho para deportar milhares de refugiados da Somália",
       "summary": "Medida atinge mais de 4 mil cidadãos da Somália sem residência permanente após determinação do Departamento de Estado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,6 +67,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/governo-trump-abre-caminho-para-deportar-milhares-de-refugiados-somalis/",
       "published_on": "19/12/2026 13:53 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/LIBERIA-IMIGRANTES.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "A administração Trump alega que milhares de refugiados somalis são uma ameaça para os Estados Unidos e ordena a sua deportação",
+      "summary": "A medida, que pode afetar quase 5 mil pessoas, representa uma nova peça na política de expulsões da Casa Branca.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
+      "published_on": "19/12/2026 11:43 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/KVZFML54YNL2XIPIIIXO3BGIFM.jpg?auth=ab19b73455642e445bb05efaaf200d6f49c74862f093f511472925c4e6e062f1",
       "selection": "automatic"
     },
     {
