@@ -1,7 +1,7 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-21T22:01:11.372603Z",
+  "checked_at": "2026-12-21T22:06:25.881359Z",
   "status": "checado",
   "items": [
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "China detém 60 pessoas em escândalo de carne suína doente",
+      "summary": "Porcos doentes e moribundos foram vendidos com desconto a matadouros em Harbin, descobriu um jornal local.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "published_on": "21/12/2026 01:06 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Trump chama os chips de Taiwan de \"made in China\", levantando questões sobre a política dos EUA",
       "summary": "A mídia estatal chinesa vê isso como um alinhamento com a visão de Pequim de que Taiwan faz parte da China. O Ministério das Relações Exteriores de Taiwan insiste que \"Made in Taiwan é Made in Taiwan\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
       "published_on": "21/12/2026 08:00 (Boa Vista)",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A OMS está monitorando o surgimento de três casos do coronavírus MERS na China, um dos quais resultou em óbito",
-      "summary": "As autoridades desconhecem a origem das infecções e não identificaram nenhum vínculo epidemiológico direto entre as pessoas afetadas. Este vírus já causou quase mil mortes desde 2012",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
-      "published_on": "21/12/2026 07:06 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/YETAT4DEXBDLBG6MKGQFW6BXJA.jpg?auth=a2b80fd316216c17e4ba65a48c13033cb1c6b9731f2f7e9e3af1dfa663101cf3",
       "selection": "automatic"
     }
   ]
