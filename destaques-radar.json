@@ -1,7 +1,7 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-21T22:11:40.325493Z",
+  "checked_at": "2026-12-21T22:16:55.441940Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Congresso dos EUA aprova restrições à exportação de chips direcionadas à China",
+      "summary": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para reforçar os controles de exportação de chips semicondutores cruciais para a tecnologia de inteligência artificial. O projeto de lei, aprovado por ampla maioria em ambas as",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+      "published_on": "21/12/2026 18:13 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
       "summary": "Previsão de chuvas abaixo da média e temperaturas elevadas nas próximas semanas aumentam as incertezas sobre o potencial produtivo da safra brasileira",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
       "published_on": "21/12/2026 08:00 (Boa Vista)",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "A OMS está monitorando o surgimento de três casos do coronavírus MERS na China, um dos quais resultou em óbito",
-      "summary": "As autoridades desconhecem a origem das infecções e não identificaram nenhum vínculo epidemiológico direto entre as pessoas afetadas. Este vírus já causou quase mil mortes desde 2012",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
-      "published_on": "21/12/2026 07:06 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/YETAT4DEXBDLBG6MKGQFW6BXJA.jpg?auth=a2b80fd316216c17e4ba65a48c13033cb1c6b9731f2f7e9e3af1dfa663101cf3",
       "selection": "automatic"
     }
   ]
