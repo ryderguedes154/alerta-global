@@ -1,8 +1,8 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-21T21:45:25.653163Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-21T21:50:40.858038Z",
+  "status": "checado",
   "items": [
     {
       "title": "Em meio à pressão dos EUA, presidente do México pede para que não haja intervenção militar em Cuba",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
-      "summary": "Confissão de suspeito preso por ataque hacker detalha esquema que desviou mais de R$ 540 milhões Fantástico Nove pessoas foram indiciadas e cinco tiveram a prisão preventiva decretada por suspeita de participação em um ciberataque ao banco francês Crédit Mutuel Arkéa. Os criminosos conseguiram roubar parte dos recursos da própria instituição, em uma ação iné",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
-      "published_on": "21/12/2026 05:45 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/3IrbBy9eF7hMiNhI0-IArqSocAE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/k/8/9I4w4QSuiddUtsptYDcw/videoframe-2551619.png",
-      "selection": "automatic"
-    },
-    {
       "title": "Trump chama os chips de Taiwan de \"made in China\", levantando questões sobre a política dos EUA",
       "summary": "A mídia estatal chinesa vê isso como um alinhamento com a visão de Pequim de que Taiwan faz parte da China. O Ministério das Relações Exteriores de Taiwan insiste que \"Made in Taiwan é Made in Taiwan\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
       "published_on": "21/12/2026 08:00 (Boa Vista)",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A OMS está monitorando o surgimento de três casos do coronavírus MERS na China, um dos quais resultou em óbito",
+      "summary": "As autoridades desconhecem a origem das infecções e não identificaram nenhum vínculo epidemiológico direto entre as pessoas afetadas. Este vírus já causou quase mil mortes desde 2012",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+      "published_on": "21/12/2026 07:06 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/YETAT4DEXBDLBG6MKGQFW6BXJA.jpg?auth=a2b80fd316216c17e4ba65a48c13033cb1c6b9731f2f7e9e3af1dfa663101cf3",
       "selection": "automatic"
     }
   ]
