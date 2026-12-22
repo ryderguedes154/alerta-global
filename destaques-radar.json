@@ -1,9 +1,22 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T19:33:39.085942Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T19:39:00.823349Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "O senador Jack Reed convoca Hegseth para testemunhar sobre a guerra do Irã em 12 de janeiro",
+      "summary": "O secretário da Defesa, Pete Hegseth, não aparece publicamente perante o Congresso desde julho.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
+      "published_on": "22/12/2026 15:23 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Os EUA realizam exercícios militares perto de Cuba enquanto Trump continua a aumentar a pressão sobre Havana",
       "summary": "Trump disse recentemente que acredita que \"algo muito dramático e positivo vai acontecer com Cuba\" nos próximos dois anos.",
@@ -28,19 +41,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/china-e-russia-nao-defenderiam-cuba-de-uma-invasao-dos-eua-avalia-professor/",
       "published_on": "22/12/2026 13:59 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/decoracao-natal-cuba-2026.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Democratas convocam Pete Hegseth para depor perante o Congresso sobre o manejo da guerra com o Irã",
-      "summary": "Milhares de pessoas foram mortas desde que o governo Trump e Israel iniciaram a guerra contra o Irã em fevereiro Política dos EUA em tempo real – últimas notícias Pete Hegseth, o secretário de Defesa dos EUA, está em rota de colisão com o próximo Congresso controlado pelos democratas, depois que o futuro presidente do Comitê de Serviços Armados do Senado o c",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
-      "published_on": "22/12/2026 13:11 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/4d8d0c361fd5e8ba518d7a7099062b665768e34c/467_0_6882_5504/master/6882.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5440077f46687b379a310cf9f0040493",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "China alerta sobre contramedidas se os EUA prosseguirem com os controles de exportação de IA aprovados pelo Congresso",
-      "summary": "BANGKOK (AP) – A China alertou sobre possíveis contramedidas para proteger suas empresas e interesses contra as restrições “frenéticas” dos EUA à inteligência artificial depois que o Congresso aprovou na segunda-feira um projeto de lei que aumentaria as restrições contra a China e restringiria ainda mais seu acesso a computadores avançados…",
+      "title": "Austrália, alvo de uma onda de ataques cibernéticos em escala sem precedentes",
+      "summary": "Desde o início de dezembro, mais de 90 incidentes cibernéticos, cujos autores se pensa estarem ligados ao crime organizado, afetaram empresas e administrações públicas. Entre eles, gigantes do varejo, bancos, o Ministério do Interior e a polícia de Nova Gales do Sul.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Economia",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "22/12/2026 05:17 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/0bf53ef656dcbea62b83c25618fd7294bc7e4cdb/_large.webp",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
+      "published_on": "22/12/2026 13:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/16/0/0/6000/4000/1440/960/60/0/5f2517e_ftp-1-772nuqw2izqs-afp-e2ng437.jpg",
       "selection": "automatic"
     }
   ]
