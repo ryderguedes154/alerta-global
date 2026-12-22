@@ -1,7 +1,7 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T11:41:08.677745Z",
+  "checked_at": "2026-12-22T11:46:21.065727Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/iran-iraq-us-drone-strike-hezbollah-militia-058cf9a85800b18c3d2d453c118da459?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "22/12/2026 05:40 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/8a7157d14a4346a346854c0de84e2eea9649c8b6/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Irã alerta sobre “vingança dolorosa” após ataques no Iraque e em Teerã",
+      "summary": "As principais autoridades de segurança do Irã prometeram “vingança dolorosa” contra os “inimigos” de Teerã depois que ataques no Iraque e em Teerã mataram vários iranianos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
+      "published_on": "22/12/2026 07:39 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/6b94c2bf-031b-4af6-b78f-60d9ed34166b/thumbnail/1200x630/da0d7dbfc6e971d2c1eb81eed217f845/gettyimages-2310447349.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://elpais.com/internacional/2026-12-22/iran-cierra-oficinas-colegios-y-universidades-por-tercera-vez-en-un-mes-para-ahorrar-energia.html",
       "published_on": "22/12/2026 06:45 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/ZV2TNGPQ5VLXPNP4TLO52YNGFM.jpg?auth=c36ce599d17b4fe2ecfc03354e9a46f9349bb8301db7dbcceac9fd039f20cd92",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os ataques russos trazem frio e demissões ao \"coração de aço\" da Ucrânia",
-      "summary": "A cidade natal do presidente Volodymyr Zelensky está se preparando para a possível perda de milhares de empregos em uma siderúrgica que se tornou alvo de uma guerra econômica.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "published_on": "22/12/2026 06:37 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
