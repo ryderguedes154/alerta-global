@@ -1,8 +1,8 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T11:56:50.668350Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T18:51:32.049890Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã culpa os EUA por um raro ataque de drone no Iraque que matou três iranianos e um iraquiano",
@@ -18,42 +18,42 @@
       "selection": "automatic"
     },
     {
-      "title": "Irã alerta sobre “vingança dolorosa” após ataques no Iraque e em Teerã",
-      "summary": "As principais autoridades de segurança do Irã prometeram “vingança dolorosa” contra os “inimigos” de Teerã depois que ataques no Iraque e em Teerã mataram vários iranianos.",
+      "title": "Os EUA realizam exercícios militares perto de Cuba enquanto Trump continua a aumentar a pressão sobre Havana",
+      "summary": "Trump disse recentemente que acredita que \"algo muito dramático e positivo vai acontecer com Cuba\" nos próximos dois anos.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-      "published_on": "22/12/2026 07:39 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/6b94c2bf-031b-4af6-b78f-60d9ed34166b/thumbnail/1200x630/da0d7dbfc6e971d2c1eb81eed217f845/gettyimages-2310447349.jpg",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+      "published_on": "22/12/2026 14:32 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/04/55/72/696x392_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Os Estados Unidos querem restringir as exportações de chips de computador, a Europa denuncia um “ataque massivo” à sua “soberania política e económica”",
-      "summary": "Na segunda-feira, 21 de dezembro, o Congresso americano adotou um projeto de lei que visa limitar as exportações de semicondutores, a fim de desacelerar a China na corrida global pela inteligência artificial. O texto impõe restrições semelhantes aos aliados dos EUA.",
+      "title": "China e Rússia não defenderiam Cuba de uma invasão dos EUA, avalia professor",
+      "summary": "Pesquisador de Harvard e professor da UFF Vitelio Brustolin avalia, ao CNN Novo Dia, que nenhum dos dois países faria intervenção militar para proteger a ilha diante de uma ação americana",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/china-e-russia-nao-defenderiam-cuba-de-uma-invasao-dos-eua-avalia-professor/",
+      "published_on": "22/12/2026 13:59 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/decoracao-natal-cuba-2026.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Os Estados Unidos estão endurecendo o controle das exportações de chips eletrônicos para conter a China na corrida pela inteligência artificial",
+      "summary": "Na segunda-feira, 21 de dezembro, o Congresso dos Estados Unidos aprovou um texto que visa reforçar as restrições à exportação de chips de empresas americanas, bem como dos equipamentos necessários para sua fabricação. Pequim ameaça tomar medidas de retaliação.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
       "country": "FR",
       "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
-      "published_on": "22/12/2026 07:38 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/21/0/0/8256/5504/1440/960/60/0/0bcba09_ftp-1-bn0hqvidupvu-afp-e37k6we.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Irã fecha escritórios, escolas e universidades pela terceira vez neste mês para economizar energia",
-      "summary": "A escassez de combustível, agravada pelas sanções internacionais e pela guerra, causa apagões diários de várias horas em diferentes regiões do país.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-22/iran-cierra-oficinas-colegios-y-universidades-por-tercera-vez-en-un-mes-para-ahorrar-energia.html",
-      "published_on": "22/12/2026 06:45 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/ZV2TNGPQ5VLXPNP4TLO52YNGFM.jpg?auth=c36ce599d17b4fe2ecfc03354e9a46f9349bb8301db7dbcceac9fd039f20cd92",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+      "published_on": "22/12/2026 13:38 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/03/0/0/6000/4000/1440/960/60/0/e6905f3_ftp-1-ctxg6dsjra2n-2026-12-03t152249z-1824973995-rc2f0pazkvp7-rtrmadp-3-nvidia-ceo-congress.JPG",
       "selection": "automatic"
     },
     {
@@ -70,16 +70,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
-      "summary": "Contratos futuros do barril Brent fecharam a US$ 90,61, alta de 0,66%, após terem caído brevemente para território negativo durante o pregão",
+      "title": "Um terremoto de magnitude 4,7, com epicentro no oeste de Granada, foi sentido em grande parte do leste da Andaluzia",
+      "summary": "Às 17h33, um tremor, do qual não foram relatados danos, lembrou aos moradores de Granada o episódio deste verão e obrigou o governo da Andaluzia a ativar o plano de pré-emergência.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
+      "category": "Clima e desastres",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta/",
-      "published_on": "21/12/2026 19:32 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2284677460.jpg?w=200",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
+      "published_on": "22/12/2026 14:13 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/JLVWJSZX5BB7TMPY4325T3E6LQ.jpg?auth=6e69337db85870fa8c2ba2334bb41d8cc7eb6e2b9583a0e6fdf077c1882dfb49",
+      "selection": "automatic"
+    },
+    {
+      "title": "A origem dos casos do vírus da Mers na China permanece inexplicada",
+      "summary": "Nenhuma ligação entre as pessoas infectadas foi identificada, levando os cientistas a afirmar que o surto precisa ser controlado com cuidado.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "published_on": "22/12/2026 14:28 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "published_on": "22/12/2026 06:12 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "China alerta sobre contramedidas se os EUA prosseguirem com os controles de exportação de IA aprovados pelo Congresso",
-      "summary": "BANGKOK (AP) – A China alertou sobre possíveis contramedidas para proteger suas empresas e interesses contra as restrições “frenéticas” dos EUA à inteligência artificial depois que o Congresso aprovou na segunda-feira um projeto de lei que aumentaria as restrições contra a China e restringiria ainda mais seu acesso a computadores avançados…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "22/12/2026 05:17 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/0bf53ef656dcbea62b83c25618fd7294bc7e4cdb/_large.webp",
       "selection": "automatic"
     }
   ]
