@@ -1,8 +1,8 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T19:23:08.269871Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T19:28:24.066545Z",
+  "status": "checado",
   "items": [
     {
       "title": "Os EUA realizam exercícios militares perto de Cuba enquanto Trump continua a aumentar a pressão sobre Havana",
@@ -41,19 +41,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
       "published_on": "22/12/2026 13:11 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/4d8d0c361fd5e8ba518d7a7099062b665768e34c/467_0_6882_5504/master/6882.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5440077f46687b379a310cf9f0040493",
-      "selection": "automatic"
-    },
-    {
-      "title": "Os Estados Unidos estão endurecendo o controle das exportações de chips eletrônicos para conter a China na corrida pela inteligência artificial",
-      "summary": "Na segunda-feira, 21 de dezembro, o Congresso dos Estados Unidos aprovou um texto que visa reforçar as restrições à exportação de chips de empresas americanas, bem como dos equipamentos necessários para sua fabricação. Pequim ameaça tomar medidas de retaliação.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-      "published_on": "22/12/2026 13:38 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/03/0/0/6000/4000/1440/960/60/0/e6905f3_ftp-1-ctxg6dsjra2n-2026-12-03t152249z-1824973995-rc2f0pazkvp7-rtrmadp-3-nvidia-ceo-congress.JPG",
       "selection": "automatic"
     },
     {
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "published_on": "22/12/2026 06:12 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China alerta sobre contramedidas se os EUA prosseguirem com os controles de exportação de IA aprovados pelo Congresso",
+      "summary": "BANGKOK (AP) – A China alertou sobre possíveis contramedidas para proteger suas empresas e interesses contra as restrições “frenéticas” dos EUA à inteligência artificial depois que o Congresso aprovou na segunda-feira um projeto de lei que aumentaria as restrições contra a China e restringiria ainda mais seu acesso a computadores avançados…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "22/12/2026 05:17 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/0bf53ef656dcbea62b83c25618fd7294bc7e4cdb/_large.webp",
       "selection": "automatic"
     }
   ]
