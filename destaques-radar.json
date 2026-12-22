@@ -1,7 +1,7 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T11:46:21.065727Z",
+  "checked_at": "2026-12-22T11:51:41.358235Z",
   "status": "checado",
   "items": [
     {
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Centenas de milhares ficam sem energia nos EUA enquanto uma tempestade de inverno ameaça as viagens de Natal",
-      "summary": "Mais chuva, neve e ventos fortes estão previstos para terça-feira, enquanto milhões de pessoas tentam viajar para o Natal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "22/12/2026 06:46 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/e7fa0070-fdf2-11f1-aeca-836e7cd560a6.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "A HMRC nega ter \"encobertado\" um ataque hacker que roubou os dados de 8,5 milhões de pessoas",
       "summary": "O deputado do Reform UK, Robert Jenrick, exigiu que o HMRC explicasse publicamente \"por que optou por esconder isso do público\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "published_on": "22/12/2026 06:12 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China alerta sobre contramedidas se os EUA prosseguirem com os controles de exportação de IA aprovados pelo Congresso",
+      "summary": "BANGKOK (AP) – A China alertou sobre possíveis contramedidas para proteger suas empresas e interesses contra as restrições “frenéticas” dos EUA à inteligência artificial depois que o Congresso aprovou na segunda-feira um projeto de lei que aumentaria as restrições contra a China e restringiria ainda mais seu acesso a computadores avançados…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "22/12/2026 05:17 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/0bf53ef656dcbea62b83c25618fd7294bc7e4cdb/_large.webp",
       "selection": "automatic"
     }
   ]
