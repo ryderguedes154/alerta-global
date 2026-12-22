@@ -1,7 +1,7 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T03:04:11.247964Z",
+  "checked_at": "2026-12-22T03:09:27.688700Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataques israelenses em Gaza matam sete, dizem autoridades de saúde, depois que Eisenkot se reúne com o Conselho de Paz",
+      "summary": "Os militares de Israel dizem que tinham como alvo os combatentes do Hamas nos ataques, um dos quais matou uma criança que estava abrigada num edifício fechado de escritórios da ONU.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published_on": "21/12/2026 18:44 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Legisladores dos EUA comemoram a aprovação esmagadora do projeto de lei sobre exportação de chips de IA, enquanto o apoio de Trump à medida é incerto – como tudo aconteceu",
       "summary": "Este blog ao vivo está encerrado agora. A Câmara dos Representantes aprova projeto de lei de controle de exportações em uma reprimenda enfática a Trump. Cadastre-se para receber o e-mail de Últimas Notícias dos EUA. A OpenAI e a Anthropic estão planejando oferecer às empresas acordos multimilionários para acessar seus modelos de IA não lançados, de acordo co",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
       "published_on": "21/12/2026 20:22 (Boa Vista)",
       "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
-      "summary": "Previsão de chuvas abaixo da média e temperaturas elevadas nas próximas semanas aumentam as incertezas sobre o potencial produtivo da safra brasileira",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/agro/soja-avanca-199-em-chicago-com-preocupacoes-sobre-clima-no-brasil/",
-      "published_on": "21/12/2026 16:44 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/milho.jpg?w=200",
       "selection": "automatic"
     }
   ]
