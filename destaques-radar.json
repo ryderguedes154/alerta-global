@@ -1,9 +1,22 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T19:44:18.225863Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T23:42:18.910967Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Capital da Ucrânia enfrenta ataques russos com mísseis balísticos, diz prefeito",
+      "summary": "Explosões atingem a cidade; outro ataque que durou cerca de três horas deixou ao menos seis mortos em Zaporizhzhia. Bombardeios ocorrem a poucos dias da trégua de fim de ano com a Rússia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/capital-da-ucrania-enfrenta-ataques-russos-com-misseis-balisticos-diz-prefeito/",
+      "published_on": "22/12/2026 17:19 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBJ0DJ-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "O senador Jack Reed convoca Hegseth para testemunhar sobre a guerra do Irã em 12 de janeiro",
       "summary": "O secretário da Defesa, Pete Hegseth, não aparece publicamente perante o Congresso desde julho.",
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "China e Rússia não defenderiam Cuba de uma invasão dos EUA, avalia professor",
-      "summary": "Pesquisador de Harvard e professor da UFF Vitelio Brustolin avalia, ao CNN Novo Dia, que nenhum dos dois países faria intervenção militar para proteger a ilha diante de uma ação americana",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/china-e-russia-nao-defenderiam-cuba-de-uma-invasao-dos-eua-avalia-professor/",
-      "published_on": "22/12/2026 13:59 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/decoracao-natal-cuba-2026.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "A IA pode ajudar a salvar o clima ou vai manter o petróleo fluindo?",
       "summary": "Os líderes do setor de tecnologia já promoveram a IA como uma ferramenta poderosa contra o aquecimento global. Mas as empresas petrolíferas agora estão usando a IA para produzir combustíveis fósseis de forma mais rápida e barata, o que ameaça aumentar as emissões.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +54,6 @@
       "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
       "published_on": "22/12/2026 06:01 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/18/climate/00cli-ai-oil-new/00cli-ai-oil-new-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Um terremoto de magnitude 4,7, com epicentro no oeste de Granada, foi sentido em grande parte do leste da Andaluzia",
-      "summary": "Às 17h33, um tremor, do qual não foram relatados danos, lembrou aos moradores de Granada o episódio deste verão e obrigou o governo da Andaluzia a ativar o plano de pré-emergência.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
-      "published_on": "22/12/2026 15:08 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/JLVWJSZX5BB7TMPY4325T3E6LQ.jpg?auth=6e69337db85870fa8c2ba2334bb41d8cc7eb6e2b9583a0e6fdf077c1882dfb49",
       "selection": "automatic"
     },
     {
@@ -83,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A energia solar em pequena escala encontra um grande obstáculo",
+      "summary": "O governador de Nova York vetou um projeto de lei sobre energia solar conectada à rede, um vídeo enganoso de Howard Lutnick, o secretário de Comércio, e outras notícias sobre o clima.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+      "published_on": "22/12/2026 14:46 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "A HMRC nega ter \"encobertado\" um ataque hacker que roubou os dados de 8,5 milhões de pessoas",
       "summary": "O deputado do Reform UK, Robert Jenrick, exigiu que o HMRC explicasse publicamente \"por que optou por esconder isso do público\".",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Austrália, alvo de uma onda de ataques cibernéticos em escala sem precedentes",
-      "summary": "Desde o início de dezembro, mais de 90 incidentes cibernéticos, cujos autores se pensa estarem ligados ao crime organizado, afetaram empresas e administrações públicas. Entre eles, gigantes do varejo, bancos, o Ministério do Interior e a polícia de Nova Gales do Sul.",
+      "title": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
+      "summary": "Imóvel em Washington foi negociado por valor muito abaixo do preço de mercado sem concorrência pública; acordo de 25 milhões de dólares envolve a sede da organização avaliada em até 200 milhões por especialistas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
-      "published_on": "22/12/2026 13:00 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/16/0/0/6000/4000/1440/960/60/0/5f2517e_ftp-1-772nuqw2izqs-afp-e2ng437.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/analise-por-que-a-tomada-hostil-do-predio-da-cruz-vermelha-por-trump-deveria-acender-alertas-de-corrupcao/",
+      "published_on": "22/12/2026 18:37 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBF1AM-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
