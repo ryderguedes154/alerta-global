@@ -1,8 +1,8 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T03:35:28.514781Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T03:40:39.868537Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia e Ucrânia intensificam os combates antes do cessar-fogo planejado para o Natal",
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Milhares sem energia no noroeste dos EUA enquanto a tempestade de inverno ameaça as viagens de Natal",
+      "summary": "Mais chuva, neve e ventos fortes estão no horizonte para os EUA esta semana, enquanto milhões de pessoas viajam para o Natal.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "21/12/2026 23:36 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e11e/live/72fe1520-fdb8-11f1-8746-d5eb850fe69a.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Ataques israelenses em Gaza matam sete, dizem autoridades de saúde, depois que Eisenkot se reúne com o Conselho de Paz",
       "summary": "Os militares de Israel dizem que tinham como alvo os combatentes do Hamas nos ataques, um dos quais matou uma criança que estava abrigada num edifício fechado de escritórios da ONU.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "published_on": "21/12/2026 18:44 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Milhares sem energia no noroeste dos EUA enquanto a tempestade de inverno ameaça as viagens de Natal",
-      "summary": "Mais chuva, neve e ventos fortes estão no horizonte para os EUA esta semana, enquanto milhões de pessoas viajam para o Natal.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "21/12/2026 15:12 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
       "selection": "automatic"
     },
     {
