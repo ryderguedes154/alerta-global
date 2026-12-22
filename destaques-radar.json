@@ -1,8 +1,8 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-22T11:35:58.516378Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T11:41:08.677745Z",
+  "status": "checado",
   "items": [
     {
       "title": "O Irã culpa os EUA por um raro ataque de drone no Iraque que matou três iranianos e um iraquiano",
@@ -15,6 +15,19 @@
       "url": "https://apnews.com/article/iran-iraq-us-drone-strike-hezbollah-militia-058cf9a85800b18c3d2d453c118da459?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
       "published_on": "22/12/2026 05:40 (Boa Vista)",
       "image": "https://ic-cdn.flipboard.com/apnews.com/8a7157d14a4346a346854c0de84e2eea9649c8b6/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Os Estados Unidos querem restringir as exportações de chips de computador, a Europa denuncia um “ataque massivo” à sua “soberania política e económica”",
+      "summary": "Na segunda-feira, 21 de dezembro, o Congresso americano adotou um projeto de lei que visa limitar as exportações de semicondutores, a fim de desacelerar a China na corrida global pela inteligência artificial. O texto impõe restrições semelhantes aos aliados dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+      "published_on": "22/12/2026 07:38 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/21/0/0/8256/5504/1440/960/60/0/0bcba09_ftp-1-bn0hqvidupvu-afp-e37k6we.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "published_on": "22/12/2026 06:12 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "China alerta sobre contramedidas se os EUA prosseguirem com os controles de exportação de IA aprovados pelo Congresso",
-      "summary": "BANGKOK (AP) – A China alertou sobre possíveis contramedidas para proteger suas empresas e interesses contra as restrições “frenéticas” dos EUA à inteligência artificial depois que o Congresso aprovou na segunda-feira um projeto de lei que aumentaria as restrições contra a China e restringiria ainda mais seu acesso a computadores avançados…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "22/12/2026 05:17 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/0bf53ef656dcbea62b83c25618fd7294bc7e4cdb/_large.webp",
       "selection": "automatic"
     }
   ]
