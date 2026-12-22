@@ -1,9 +1,48 @@
 {
   "edition": "21/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-21T22:22:10.998760Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-22T03:04:11.247964Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "Rússia e Ucrânia intensificam os combates antes do cessar-fogo planejado para o Natal",
+      "summary": "Os ataques russos provocaram a queda de energia em várias regiões da Ucrânia na segunda-feira, à medida que o inverno se instalava e todos aguardavam o cessar-fogo do fim de semana de Natal. Aidan Stretch tem mais informações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/",
+      "published_on": "21/12/2026 20:41 (Boa Vista)",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/5aad1c06-cb0f-4117-afed-a9cdfe2d5a9b/thumbnail/1200x630/04ef2142be2fa00028aca01a1b293dd6/cbsn-fusion-russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire-thumbnail.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Guerra do Irã ao vivo: IRGC reivindica ataque no Kuwait; Três iranianos mortos em ataque no Iraque",
+      "summary": "O IRGC afirma ter como alvo mísseis Patriot na base aérea do Kuwait, enquanto o Iraque condena o ataque mortal de drones ao sul de Bagdá.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "published_on": "21/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261220__E3332WH__v1__HighRes__IraqIranUsConflictHezbollah-1797896944_cf80bc-1797897190.jpg?resize=1200%2C630&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
+      "summary": "Contratos futuros do barril Brent fecharam a US$ 90,61, alta de 0,66%, após terem caído brevemente para território negativo durante o pregão",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-fecha-em-alta-com-ataques-no-oriente-medio-se-sobrepondo-a-preocupacoes-com-excesso-de-oferta/",
+      "published_on": "21/12/2026 19:32 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GettyImages-2284677460.jpg?w=200",
+      "selection": "automatic"
+    },
     {
       "title": "Em meio à pressão dos EUA, presidente do México pede para que não haja intervenção militar em Cuba",
       "summary": "Claudia Sheinbaum defende o diálogo pela ONU e a autodeterminação dos povos diante da pressão de Washington sobre Havana",
@@ -15,32 +54,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/em-meio-a-pressao-dos-eua-presidente-do-mexico-pede-para-que-nao-haja-intervencao-militar-em-cuba/",
       "published_on": "21/12/2026 16:19 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBA1HD-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Análise: Trump e Eisenkot podem transformar ganhos militares em acordos diplomáticos?",
-      "summary": "Premiê israelense recém-empossado se reunirá com o presidente americano em seu resort Mar-a-Lago na Flórida. Encontro busca transformar vitórias militares de Israel e dos Estados Unidos em acordos diplomáticos duradouros na região",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/analise-trump-e-eisenkot-podem-transformar-ganhos-militares-em-acordos-diplomaticos/",
-      "published_on": "21/12/2026 15:44 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Eisenkot-conversa-com-Trump-em-meio-a-tentativa-de-tirar-Netanyahu-do-poder-1.png?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Em despedida, Macron 'celebra' aniversário com militares no Líbano dias antes da retirada das forças da ONU no país",
-      "summary": "O presidente francês, Emmanuel Macron, durante visita a tropas francesas no Líbano, em 21 de dezembro de 2026. Yoan Valat/ pool via Reuters O presidente francês, Emmanuel Macron, completou 49 anos nesta segunda-feira (21) e vai passar a data ao lado de militares franceses destacados no Líbano. A viagem faz parte de uma tradição de Natal do chefe de Estado fr",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/21/macron-celebra-aniversario-com-militares-no-libano-em-meio-a-tensoes-com-hezbollah.ghtml",
-      "published_on": "21/12/2026 11:40 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/bWXY5qjaCzDttL6V19PanyK-NGo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/h/qks3BUSPK9o05yF92fVg/2026-12-21t142846z-1652358664-rc2dcpav96ao-rtrmadp-3-lebanon-france-macron.jpg",
       "selection": "automatic"
     },
     {
@@ -57,29 +70,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque de drone interrompe o bombeamento de petróleo em Bassorá, enquanto a Guarda Revolucionária Iraniana informa explosões em petroleiros no Estreito de Ormuz",
-      "summary": "O bombeamento de petróleo bruto em Basra foi temporariamente suspenso depois que um drone atingiu um petroleiro em águas iraquianas, com destroços atingindo um segundo navio. Separadamente, a Guarda Revolucionária do Irã relatou explosões e incêndios em outros dois petroleiros no Estreito de Ormuz.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-      "published_on": "20/12/2026 14:04 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/04/25/90/696x392_cmsv2_f2785728-f854-5b44-b832-46b476d1bb35-10042590.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Congresso dos EUA aprova restrições à exportação de chips direcionadas à China",
-      "summary": "O logotipo da Nvidia é exibido em um painel durante a conferência Nvidia. Mark Schiefelbein / AP O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para reforçar os controles de exportação de chips semicondutores cruciais para a tecnologia de inteligência artificial. O projeto de lei, aprovado por ampla maioria em ambas as",
+      "title": "Legisladores dos EUA comemoram a aprovação esmagadora do projeto de lei sobre exportação de chips de IA, enquanto o apoio de Trump à medida é incerto – como tudo aconteceu",
+      "summary": "Este blog ao vivo está encerrado agora. A Câmara dos Representantes aprova projeto de lei de controle de exportações em uma reprimenda enfática a Trump. Cadastre-se para receber o e-mail de Últimas Notícias dos EUA. A OpenAI e a Anthropic estão planejando oferecer às empresas acordos multimilionários para acessar seus modelos de IA não lançados, de acordo co",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
-      "published_on": "21/12/2026 18:13 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "published_on": "21/12/2026 20:59 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=c448949ca9738cc66ad5137d942bd78c",
+      "selection": "automatic"
+    },
+    {
+      "title": "Legisladores dos EUA aprovam projeto de lei que restringe as exportações de chips de IA para a China",
+      "summary": "A Câmara dos Representantes dos EUA aprovou por unanimidade legislação que reforça os controlos sobre as exportações de chips semicondutores avançados para a China, levando Pequim a ameaçar medidas retaliatórias e a União Europeia a alertar contra restrições aos aliados dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+      "published_on": "21/12/2026 20:22 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/agro/soja-avanca-199-em-chicago-com-preocupacoes-sobre-clima-no-brasil/",
       "published_on": "21/12/2026 16:44 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/milho.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump chama os chips de Taiwan de \"made in China\", levantando questões sobre a política dos EUA",
-      "summary": "A mídia estatal chinesa vê isso como um alinhamento com a visão de Pequim de que Taiwan faz parte da China. O Ministério das Relações Exteriores de Taiwan insiste que \"Made in Taiwan é Made in Taiwan\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "published_on": "21/12/2026 08:00 (Boa Vista)",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
       "selection": "automatic"
     }
   ]
