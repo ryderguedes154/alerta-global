@@ -1,22 +1,9 @@
 {
   "edition": "23/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-23T05:33:24.956795Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-23T05:38:37.250769Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Rússia e Ucrânia intensificam ataques a pontes antes do primeiro cessar-fogo de Natal",
-      "summary": "Os ataques às pontes ocorrem no momento em que a Ucrânia afirma ter lançado com sucesso um novo míssil balístico produzido internamente.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published_on": "22/12/2026 17:32 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-      "selection": "automatic"
-    },
     {
       "title": "Trump afirma que os EUA e Israel não têm \"planos imediatos\" de lançar novos ataques contra o Irã",
       "summary": "Republicano elogia o novo primeiro-ministro israelense: \"Ele é um grande guerreiro\"",
@@ -41,6 +28,19 @@
       "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
       "published_on": "22/12/2026 19:21 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/04/56/66/696x392_cmsv2_7c63316d-c592-54f8-9f65-f03550f2c869-10045666.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Rússia ataca Kyiv antes do cessar-fogo de Natal, diz prefeito",
+      "summary": "Os ataques russos na cidade de Zaporizhzhia, no sul da Ucrânia, mataram seis pessoas e feriram outras nove, incluindo uma criança, informou o Serviço Estatal de Emergência da Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+      "published_on": "22/12/2026 17:59 (Boa Vista)",
+      "image": "https://static.dw.com/image/80282612_6.jpg",
       "selection": "automatic"
     },
     {
