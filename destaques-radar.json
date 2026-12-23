@@ -1,8 +1,8 @@
 {
   "edition": "22/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-23T00:24:21.176532Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-23T00:29:35.958381Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia e Ucrânia intensificam ataques a pontes antes do primeiro cessar-fogo de Natal",
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A origem dos casos do vírus da Mers na China permanece inexplicada",
-      "summary": "Nenhuma ligação entre as pessoas infectadas foi identificada, levando os cientistas a afirmar que o surto precisa ser controlado com cuidado.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "published_on": "22/12/2026 14:28 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "A energia solar em pequena escala encontra um grande obstáculo",
       "summary": "O governador de Nova York vetou um projeto de lei sobre energia solar conectada à rede, um vídeo enganoso de Howard Lutnick, o secretário de Comércio, e outras notícias sobre o clima.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,6 +67,19 @@
       "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
       "published_on": "22/12/2026 14:46 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A origem dos casos do vírus da Mers na China permanece inexplicada",
+      "summary": "Nenhuma ligação entre as pessoas infectadas foi identificada, levando os cientistas a afirmar que o surto precisa ser controlado com cuidado.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+      "published_on": "22/12/2026 14:28 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
       "selection": "automatic"
     },
     {
