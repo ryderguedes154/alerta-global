@@ -1,9 +1,22 @@
 {
   "edition": "23/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-23T13:14:20.340095Z",
+  "checked_at": "2026-12-23T13:19:37.643425Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem",
+      "summary": "A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. A breve trégua, que deve começar na noite de quarta-feira, é a primeira das três estabelecidas entre Moscou",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml",
+      "published_on": "23/12/2026 09:15 (Boa Vista)",
+      "image": "https://g1.globo.com/mundo/noticia/2026/12/23/None",
+      "selection": "automatic"
+    },
     {
       "title": "Presidente de Cuba alerta sobre impacto de sanções e acusa EUA de tentarem minar soberania",
       "summary": "Miguel Díaz-Canel afirmou que ação do governo americano prejudicou as cadeias de suprimentos da ilha, elevou os custos comerciais e atrasou diversos projetos",
@@ -28,19 +41,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-nao-ha-situacao-imediata-que-exija-acao-militar-contra-cuba-mas-mantem-ameaca/",
       "published_on": "23/12/2026 08:04 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Presidente-americano.webp?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "O senador Jack Reed convoca Hegseth para testemunhar sobre a guerra do Irã em 12 de janeiro",
-      "summary": "O secretário da Defesa, Pete Hegseth, não aparece publicamente perante o Congresso desde julho.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-      "published_on": "22/12/2026 15:23 (Boa Vista)",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/7da79f46-ac83-4b6e-8ea7-e1942c6664ae/thumbnail/1200x630g2/4bd65e4b52778796dcf967dca498934b/ap26202765796275.jpg",
       "selection": "automatic"
     },
     {
