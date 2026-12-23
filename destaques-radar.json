@@ -1,7 +1,7 @@
 {
   "edition": "23/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-23T19:48:20.575502Z",
+  "checked_at": "2026-12-23T19:53:38.260059Z",
   "status": "checado",
   "items": [
     {
@@ -28,6 +28,19 @@
       "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
       "published_on": "23/12/2026 15:07 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/7a914b9d-a7fb-4a49-b5b3-bdcad3c72488/thumbnail/1200x630/3f1660eeacae5d57847ed09665acd452/gettyimages-2310605321.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "O governo Trump foi impedido de deportar imigrantes somalis admitidos como refugiados",
+      "summary": "Juiz de Boston suspende temporariamente a medida até janeiro enquanto analisa a contestação jurídica apresentada por grupos de defesa. Um juiz federal dos EUA impediu temporariamente o governo Trump de submeter à deportação mais de 4.400 imigrantes somalis que foram admitidos como refugiados. Em uma decisão emitida na quarta-feira, o juiz distrital dos EUA M",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "published_on": "23/12/2026 15:33 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/tempestade-nos-eua-causa-mais-de-200-mil-interrupcoes-no-fornecimento-de-energia/",
       "published_on": "23/12/2026 12:01 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/danos-tempestades-maryland-estados-unidos-dia-de-acao-de-gracas.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "A SpaceX afirma que reduziu a velocidade da Starlink na Ucrânia devido ao uso não autorizado de drones",
-      "summary": "A questão é a distinção entre a Starlink, um serviço comercial de Internet, e a Starshield, um serviço militar. A SpaceX informou na quarta-feira que impôs limites de velocidade ao seu serviço de Internet via satélite Starlink na Ucrânia em outubro devido a suspeitas de uso não autorizado de drones, uma medida que, segundo autoridades ucranianas, atrapalhou ",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "published_on": "23/12/2026 15:28 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ccff89c097e316378d1eb2241f9f9557",
       "selection": "automatic"
     }
   ]
