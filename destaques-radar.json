@@ -1,8 +1,8 @@
 {
   "edition": "23/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-23T20:41:15.912178Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-23T23:58:53.029337Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preço do petróleo cai depois de Trump dizer que não há planos imediatos para ataques ao Irão",
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O governo Trump foi impedido de deportar imigrantes somalis admitidos como refugiados",
+      "summary": "Juiz de Boston suspende temporariamente a medida até janeiro enquanto analisa a contestação jurídica apresentada por grupos de defesa. Um juiz federal dos EUA impediu temporariamente o governo Trump de submeter à deportação mais de 4.400 imigrantes somalis que foram admitidos como refugiados. Em uma decisão emitida na quarta-feira, o juiz distrital dos EUA M",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "published_on": "23/12/2026 16:55 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
+      "selection": "automatic"
+    },
+    {
       "title": "Juiz suspende temporariamente ordem de Trump para expulsar refugiados da Somália dos EUA",
       "summary": "Decisão atende a pedido de entidades que consideram a medida do governo inconstitucional e vale até janeiro",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -80,19 +93,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/juiz-suspende-temporariamente-ordem-de-trump-para-expulsar-refugiados-da-somalia-dos-eua/",
       "published_on": "23/12/2026 15:58 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/soldado-guerra-ucrania-starlink-1-e1792190615625.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "O governo Trump foi impedido de deportar imigrantes somalis admitidos como refugiados",
-      "summary": "Juiz de Boston suspende temporariamente a medida até janeiro enquanto analisa a contestação jurídica apresentada por grupos de defesa. Um juiz federal dos EUA impediu temporariamente o governo Trump de submeter à deportação mais de 4.400 imigrantes somalis que foram admitidos como refugiados. Em uma decisão emitida na quarta-feira, o juiz distrital dos EUA M",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "published_on": "23/12/2026 15:33 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
       "selection": "automatic"
     },
     {
