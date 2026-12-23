@@ -2,6 +2,18 @@
   "month": "2026-12",
   "items": [
     {
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+      "category": "Geral",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "date": "2026-12-23T05:01:07Z",
+      "lang": "en",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-japan-pronatal-pfgh/22int-japan-pronatal-pfgh-mediumSquareAt3X.jpg"
+    },
+    {
       "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
       "title_pt": "Durante décadas, ele desobstruiu os esgotos da Cidade do México. Ninguém quer substituí-lo.",
       "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
@@ -40,7 +52,8 @@
       "source": "El País",
       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-23/navidad-en-manos-del-ice.html",
       "date": "2026-12-23T04:45:01Z",
-      "lang": "es"
+      "lang": "es",
+      "image": "https://imagenes.elpais.com/resizer/v2/ZOAIW2YSENGSLLRG2EYTYAITR4.png?auth=6417f76172ce09f5106b53e2105addbbd702d0fb207ab9fcfc9e520ebe0df7af&width=1200"
     },
     {
       "title": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
@@ -1461,6 +1474,22 @@
       "date": "2026-12-23T00:07:16Z",
       "lang": "pt",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/Bandeira-dos-EUA-e1753399234294.jpg?w=200"
+    },
+    {
+      "title": "Terremoto de magnitude 4.7 — 62 km NW of Abra Pampa, Argentina",
+      "title_pt": "Terremoto de magnitude 4.7 — 62 km NW of Abra Pampa, Argentina",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "summary_pt": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "category": "Clima e desastres",
+      "region": "62 km NW of Abra Pampa, Argentina",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+      "date": "2026-12-23T00:05:05.160000Z",
+      "forcedSev": "low",
+      "lat": -22.3661,
+      "lon": -66.1691,
+      "depth_km": 266.679
     },
     {
       "title": "US Homeland Security gives Somali refugees two months to leave",
@@ -157883,36 +157912,6 @@
       "date": "2026-12-08T05:27:04Z",
       "lang": "pt",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/01/ONU.jpg?w=200"
-    },
-    {
-      "title": "Terremoto de magnitude 5.0 — 120 km SSW of Kokopo, Papua New Guinea",
-      "title_pt": "Terremoto de magnitude 5.0 — 120 km SSW of Kokopo, Papua New Guinea",
-      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "summary_pt": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
-      "category": "Clima e desastres",
-      "region": "120 km SSW of Kokopo, Papua New Guinea",
-      "country": "GLOBAL",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
-      "date": "2026-12-08T05:12:04.543000Z",
-      "forcedSev": "med",
-      "lat": -5.2975,
-      "lon": 151.7435,
-      "depth_km": 57.432
-    },
-    {
-      "title": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
-      "summary": "Selon un projet de note du ministère de la défense américain, obtenu par le « Wall Street Journal », le Pentagone se prépare à l’éventualité de ne plus soutenir Kiev si le Congrès ne parvient pas à éviter, avant l’échéance de vendredi, une paralysie budgétaire de l’administration fédérale.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
-      "date": "2026-12-08T05:11:33Z",
-      "lang": "fr",
-      "image": "https://img.lemde.fr/2026/11/30/43/0/2456/1228/1440/720/60/0/3c3b058_ftp-1-d0xaphoghsy7-2026-11-30t201324z-1900162202-rc2kyoa5trff-rtrmadp-3-usa-turkey.JPG",
-      "title_pt": "AO VIVO, guerra na Ucrânia: governo Trump ameaça suspender a ajuda dos EUA em caso de paralisação",
-      "summary_pt": "De acordo com um rascunho de memorando do Departamento de Defesa dos EUA obtido pelo \"Wall Street Journal\", o Pentágono está se preparando para a possibilidade de não mais apoiar Kiev se o Congresso não conseguir evitar, antes do prazo de sexta-feira, um impasse orçamentário no governo federal."
     }
   ]
 }
