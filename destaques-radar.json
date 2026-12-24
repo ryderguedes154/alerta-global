@@ -1,8 +1,8 @@
 {
   "edition": "24/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-24T20:31:38.616562Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-24T20:36:56.230090Z",
+  "status": "checado",
   "items": [
     {
       "title": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Venezuelanos vivem Natal de luto meses após terremoto que deixou mais de 6.500 mortos",
-      "summary": "Famílias de La Guaira tentam celebrar as festas de final de ano enquanto buscam corpos nos escombros do duplo terremoto que ocorreu em junho",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/venezuelanos-vivem-natal-de-luto-meses-apos-terremoto-que-deixou-mais-de-6-500-mortos/",
-      "published_on": "24/12/2026 10:32 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/terremoto-4-6-venezuela-usgs.png?w=200",
-      "selection": "automatic"
-    },
-    {
       "title": "O governo Trump foi impedido de deportar imigrantes somalis admitidos como refugiados",
       "summary": "Juiz de Boston suspende temporariamente a medida até janeiro enquanto analisa a contestação jurídica apresentada por grupos de defesa. Um juiz federal dos EUA impediu temporariamente o governo Trump de submeter à deportação mais de 4.400 imigrantes somalis que foram admitidos como refugiados. Em uma decisão emitida na quarta-feira, o juiz distrital dos EUA M",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "published_on": "23/12/2026 16:55 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
+      "selection": "automatic"
+    },
+    {
+      "title": "Venezuelanos vivem Natal de luto meses após terremoto que deixou mais de 6.500 mortos",
+      "summary": "Famílias de La Guaira tentam celebrar as festas de final de ano enquanto buscam corpos nos escombros do duplo terremoto que ocorreu em junho",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/venezuelanos-vivem-natal-de-luto-meses-apos-terremoto-que-deixou-mais-de-6-500-mortos/",
+      "published_on": "24/12/2026 10:32 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/terremoto-4-6-venezuela-usgs.png?w=200",
       "selection": "automatic"
     }
   ]
