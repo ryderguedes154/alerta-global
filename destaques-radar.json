@@ -1,9 +1,22 @@
 {
   "edition": "24/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-24T20:10:29.878311Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-24T20:15:46.426665Z",
+  "status": "checado",
   "items": [
+    {
+      "title": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
+      "summary": "Ao separar o caso cubano do venezuelano, presidente dos EUA admite que uma intervenção na ilha não traria ganho evidente, mas mantém a pressão sobre Havana",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
+      "published_on": "24/12/2026 15:48 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBC0BK-BASEIMAGE-e1797265746463.jpg?w=800&h=451&crop=1",
+      "selection": "automatic"
+    },
     {
       "title": "Da quase guerra nuclear à ameaça de invasão: A cronologia da relação tensa entre Cuba e EUA",
       "summary": "Washington e Havana compartilham, uma história muito mais longa de colonialismo, independência e revolução; agora, risco de operação militar faz temor pairar pelo continente",
@@ -93,19 +106,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "published_on": "23/12/2026 16:55 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
-      "selection": "automatic"
-    },
-    {
-      "title": "EUA e China concordam em estender a trégua comercial por seis meses",
-      "summary": "A medida ocorre enquanto Trump considera impor restrições mais rígidas aos chips nos EUA, uma medida criticada por Pequim.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_on": "24/12/2026 10:25 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
       "selection": "automatic"
     }
   ]
