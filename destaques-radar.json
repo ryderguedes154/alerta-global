@@ -1,7 +1,7 @@
 {
   "edition": "24/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-24T20:42:12.079552Z",
+  "checked_at": "2026-12-24T23:56:59.961231Z",
   "status": "checado",
   "items": [
     {
@@ -57,29 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Donald Trump diz que decidirá \"nas próximas semanas\" sobre uma possível intervenção militar dos Estados Unidos contra Cuba",
-      "summary": "Questionado na sexta-feira sobre a possibilidade de derrubar os líderes de Havana, o presidente dos Estados Unidos declarou que \"algo muito espetacular e positivo\" aconteceria em Cuba nos próximos dois anos, ou talvez \"mais cedo\".",
+      "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal",
+      "summary": "Zelensky denuncia ataques com drones russos, mas afirma que maior parte da linha de frente permanece \"calma\"; não há registro de grandes ofensivas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
-      "published_on": "24/12/2026 15:39 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/23/0/0/6109/4072/1440/960/60/0/d339627_ftp-1-evispaqb1u1a-afp-e3c33zx.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Bancos canadenses buscam amenizar as preocupações com a escassez de dinheiro após o alerta de ciberataque",
-      "summary": "Alguns canadenses relataram problemas para sacar dinheiro após Ottawa ter aconselhado os moradores a manterem um pouco de dinheiro em mãos para o caso de um ciberataque ou uma interrupção digital interromper os serviços bancários online.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "published_on": "24/12/2026 15:16 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal/",
+      "published_on": "24/12/2026 16:58 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB91AF-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -96,16 +83,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Tempestade nos EUA atrasa 2.900 voos e deixa mais de 248 mil pontos sem energia",
-      "summary": "Estado de Nova York registrava mais de 43 mil interrupções no fornecimento de energia; outros 460 voos foram cancelados",
+      "title": "EUA e China concordam em estender a trégua comercial por seis meses",
+      "summary": "A medida ocorre enquanto Trump considera impor restrições mais rígidas aos chips nos EUA, uma medida criticada por Pequim.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
+      "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/tempestade-nos-eua-cancela-1-300-voos-e-deixa-mais-de-200-mil-pontos-sem-energia/",
-      "published_on": "24/12/2026 10:58 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/FILAS-EM-AEROPORTOS-DOS-EUA-NA-ACAO-DE-GRACAS.png?w=200",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_on": "24/12/2026 10:25 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Donald Trump não vetará a lei que restringe as exportações de chips de computador",
+      "summary": "O presidente dos Estados Unidos vinha expressando há muito tempo suas reservas sobre a restrição às exportações de chips e deixando pairar a dúvida sobre um possível veto a essa lei, aprovada pelo Congresso na segunda-feira.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+      "published_on": "24/12/2026 15:23 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/23/0/0/3624/2416/1440/960/60/0/1d36765_ftp-1-4g1ddzbzcrsx-a1464ba06bdc4dbcbf0d328898be8311-0-0a8a8cd27f644c5580744b7f0c39dc55.jpg",
       "selection": "automatic"
     }
   ]
