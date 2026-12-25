@@ -1,7 +1,7 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T05:20:07.744594Z",
+  "checked_at": "2026-12-25T05:25:30.072291Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
       "published_on": "24/12/2026 15:48 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBC0BK-BASEIMAGE-e1797265746463.jpg?w=800&h=451&crop=1",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump não descarta uma ação militar dos EUA contra Cuba",
+      "summary": "O presidente cubano, Miguel Díaz-Canel, alerta para uma resposta contundente a qualquer ataque, enquanto Trump afirma que considera que Cuba não pode possuir armas que ameacem a segurança dos EUA.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "published_on": "25/12/2026 00:29 (Boa Vista)",
+      "image": "https://static.dw.com/image/79997891_6.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published_on": "24/12/2026 08:52 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal",
-      "summary": "Zelensky denuncia ataques com drones russos, mas afirma que maior parte da linha de frente permanece \"calma\"; não há registro de grandes ofensivas",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal/",
-      "published_on": "24/12/2026 16:58 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB91AF-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
