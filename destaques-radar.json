@@ -1,8 +1,8 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T13:28:20.467845Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-25T13:33:32.185638Z",
+  "status": "checado",
   "items": [
     {
       "title": "Israel diz que soldado provavelmente foi morto por ataques israelenses após ser sequestrado pelo Hamas e outras notícias do Oriente Médio",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Rússia afirma manter cessar-fogo enquanto ambos os lados relatam milhares de violações",
+      "summary": "A Ucrânia relata 4.000 drones kamikaze em 24 horas, enquanto a Rússia acusa Kiev de mais de 3.000 violações da trégua de Natal.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "published_on": "25/12/2026 09:23 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "Ataques russos matam duas pessoas na Ucrânia em meio a alegações de violações da trégua de Natal",
       "summary": "Moscou e Kiev se acusam mutuamente de violações, mas o primeiro de três cessar-fogos durante o período de festas de fim de ano, que em grande parte conteve os ataques russos à Ucrânia, matou duas pessoas e feriu outras oito, enquanto Moscou e Kiev continuam a se acusar mutuamente de violar o primeiro de uma série de acordos de cessar-fogo de 48 horas planeja",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
       "published_on": "25/12/2026 07:58 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ec490f41677cc253b2b5fbafb4e23361",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump diz que conversou com Zelensky e Putin durante cessar-fogo de Natal",
-      "summary": "Presidente dos Estados Unidos afirmou que trégua é \"algo excelente\", mas demonstrou cautela quanto à manutenção da pausa dos combates",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-conversou-com-zelensky-e-putin-durante-cessar-fogo-de-natal/",
-      "published_on": "25/12/2026 07:11 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Donald-Trump-e-Vladimir-Putin.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para reação",
-      "summary": "Projeto foi aprovado por unanimidade nas duas casas do Congresso, depois que parlamentares de ambos os partidos criticaram a forma como o governo Trump lidou com as vendas de chips da Nvidia para a China",
+      "title": "Trump diz que assinará um projeto de lei que restringirá o acesso da China a chips de computação avançados dos EUA",
+      "summary": "WASHINGTON (AP) – O presidente Donald Trump disse na quinta-feira que assinará uma legislação abrangente que restringiria ainda mais o acesso da China a poderosos chips de computação, mas também usará o poder discricionário presidencial, conforme permitido pelo projeto de lei, para decidir quais chips vender. “Vou assinar”, disse Trump, depois de…",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-reacao/",
-      "published_on": "25/12/2026 09:05 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBM0SS-BASEIMAGE.jpg?w=200",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "25/12/2026 04:08 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/09eddd9e363a90870595a67bc1f6ab63e6afc71d/_large.jpeg",
       "selection": "automatic"
     }
   ]
