@@ -1,22 +1,9 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T14:04:39.770331Z",
+  "checked_at": "2026-12-25T19:36:04.026961Z",
   "status": "checado",
   "items": [
-    {
-      "title": "Israel diz que soldado provavelmente foi morto por ataques israelenses após ser sequestrado pelo Hamas e outras notícias do Oriente Médio",
-      "summary": "O exército de Israel disse que um dos seus soldados feito refém quando o Hamas atacou Israel em 7 de outubro de 2023 foi provavelmente morto por ataques israelenses em Gaza no início da guerra. Entretanto, os palestinianos estão a recuperar das consequências dos ataques aéreos israelitas que atingiram diversas áreas da Faixa de Gaza. Aqui está o…",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "25/12/2026 05:46 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/953ae46ebbd8f2d03e07a23e3c6dc5184ae73ba0/_large.webp",
-      "selection": "automatic"
-    },
     {
       "title": "Rússia afirma manter cessar-fogo enquanto ambos os lados relatam milhares de violações",
       "summary": "A Ucrânia relata 4.000 drones kamikaze em 24 horas, enquanto a Rússia acusa Kiev de mais de 3.000 violações da trégua de Natal.",
@@ -44,16 +31,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Restrições dos EUA podem fortalecer indústria chinesa e prejudicar economia global, dizem especialistas",
-      "summary": "Projeto aprovado sem votos contrários no Congresso americano limita exportações de chips avançados e ameaça a trégua comercial entre Washington e Pequim",
+      "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos",
+      "summary": "Começa cessa-fogo entre Ucrânia e Rússia Ataques russos e ucranianos deixaram civis mortos e feridos ao longo da linha de frente nesta sexta-feira (25), segundo autoridades de ambos os países. Kiev e Moscou trocaram acusações sobre a violação do cessar-fogo de dois dias estabelecido para o Natal. A trégua, mediada pelos Estados Unidos, estava programada para",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal-ataques-deixam-mortos-e-feridos.ghtml",
+      "published_on": "25/12/2026 06:44 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/-C4WDLoH8AVgD50upQeRJVM4ej8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/M/89on88SNKDMfzQLA7cQg/ap26358614252467.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como o Irã está exportando petróleo apesar do bloqueio naval dos EUA?",
+      "summary": "Os EUA afirmam que o bloqueio naval interrompe as exportações de petróleo bruto do Irã, enquanto Teerã explora rotas não oficiais e diversifica as exportações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/restricoes-dos-eua-podem-fortalecer-industria-chinesa-e-prejudicar-economia-global-dizem-especialistas/",
-      "published_on": "25/12/2026 03:42 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBM0SS-BASEIMAGE.jpg?w=200",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "published_on": "25/12/2026 14:18 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/getty_6ab52cdea8-1790258398.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -70,16 +70,29 @@
       "selection": "automatic"
     },
     {
-      "title": "Um Natal de luto para as famílias da Venezuela seis meses após o terremoto",
-      "summary": "Seis meses após os terremotos mortais, as famílias venezuelanas voltaram às ruínas na véspera de Natal para lembrar seus entes queridos.",
+      "title": "Forte tempestade de Natal nos EUA causa falta de energia e atrapalha viagens",
+      "summary": "Voos atrasados ou cancelados enquanto meteorologistas alertam para a queda das temperaturas após fortes chuvas no centro e no leste dos EUA. Mais de 230 mil residências e empresas ficaram sem energia no nordeste dos EUA na manhã de Natal, e mais de 1.200 voos estão atrasados e 320 foram cancelados em todo o país, após uma forte tempestade de inverno ter atin",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Clima e desastres",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "published_on": "25/12/2026 04:46 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e2d3f-1798188351.jpg?resize=1920%2C1440",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "published_on": "25/12/2026 11:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/09ef1bf29588139a33bf9e724ecf7d83607ed436/251_0_7562_6048/master/7562.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=deed40491990cfb285f107ca1a09d522",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ações caem no Japão e na China com tensões sobre exportação de chips de IA",
+      "summary": "Proposta restringe a venda de microchips avançados para a China e outros países considerados ameaças à indústria americana",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/acoes-caem-no-japao-e-na-china-no-pregao-de-natal/",
+      "published_on": "25/12/2026 13:06 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXNPEMBD1VT-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-reacao/",
       "published_on": "25/12/2026 09:05 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBM0SS-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "China ameaça EUA com “contramedidas resolutas” após Trump sinalizar apoio ao controle de venda de chips",
-      "summary": "Pequim afirma que legislação se distancia significativamente do entendimento comum estabelecido entre os dois países para trégua na guerra tarifária",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-ameaca-eua-com-contramedidas-resolutas-apos-trump-sinalizar-apoio-ao-controle-de-venda-de-chips/",
-      "published_on": "25/12/2026 08:28 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2H0V0-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
