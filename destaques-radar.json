@@ -1,7 +1,7 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T05:51:59.287180Z",
+  "checked_at": "2026-12-25T05:57:25.285814Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
       "published_on": "24/12/2026 15:48 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBC0BK-BASEIMAGE-e1797265746463.jpg?w=800&h=451&crop=1",
+      "selection": "automatic"
+    },
+    {
+      "title": "‘Estamos em constante alerta de combate’: Natal inquieto perto da linha de frente da Ucrânia quando o cessar-fogo começa",
+      "summary": "As tropas perto de Sumy disseram à BBC que não hesitarão em agir se as forças russas parecerem estar se preparando para atacar.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published_on": "24/12/2026 16:56 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
       "published_on": "24/12/2026 23:58 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Zelenskyy e líderes europeus pedem extensão do cessar-fogo Rússia-Ucrânia",
-      "summary": "A proposta de cessar-fogo de Natal de duas semanas ocorre no momento em que Kiev e Moscou se acusam mutuamente de violar a trégua inicial",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "published_on": "24/12/2026 22:59 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=213ed52a2c8f29484c737aafbe6ab181",
       "selection": "automatic"
     },
     {
