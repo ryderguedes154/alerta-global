@@ -1,8 +1,8 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T13:59:25.877299Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-25T14:04:39.770331Z",
+  "status": "checado",
   "items": [
     {
       "title": "Israel diz que soldado provavelmente foi morto por ataques israelenses após ser sequestrado pelo Hamas e outras notícias do Oriente Médio",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "A China ameaça com retaliações após Trump afirmar que vai assinar a lei de controle de chips",
-      "summary": "Trump reconheceu que a legislação \"provavelmente causaria uma guerra comercial em grande escala e coisas piores\".",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 08:50 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para reação",
       "summary": "Projeto foi aprovado por unanimidade nas duas casas do Congresso, depois que parlamentares de ambos os partidos criticaram a forma como o governo Trump lidou com as vendas de chips da Nvidia para a China",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-reacao/",
       "published_on": "25/12/2026 09:05 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBM0SS-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "China ameaça EUA com “contramedidas resolutas” após Trump sinalizar apoio ao controle de venda de chips",
+      "summary": "Pequim afirma que legislação se distancia significativamente do entendimento comum estabelecido entre os dois países para trégua na guerra tarifária",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-ameaca-eua-com-contramedidas-resolutas-apos-trump-sinalizar-apoio-ao-controle-de-venda-de-chips/",
+      "published_on": "25/12/2026 08:28 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2H0V0-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
