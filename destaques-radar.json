@@ -1,8 +1,8 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T19:56:57.298008Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-25T20:02:04.797548Z",
+  "status": "checado",
   "items": [
     {
       "title": "Israel diz que o soldado provavelmente foi morto por seus ataques no início da guerra em Gaza e outras notícias do Oriente Médio",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "China alerta sobre caos econômico global devido à lei de chips dos EUA",
-      "summary": "Trump reconheceu que a legislação “provavelmente causaria uma guerra comercial em grande escala, e pior”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 10:01 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Forte tempestade de Natal nos EUA causa falta de energia e atrapalha viagens",
       "summary": "Voos atrasados ou cancelados enquanto meteorologistas alertam para a queda das temperaturas após fortes chuvas no centro e no leste dos EUA. Mais de 230 mil residências e empresas ficaram sem energia no nordeste dos EUA na manhã de Natal, e mais de 1.200 voos estão atrasados e 320 foram cancelados em todo o país, após uma forte tempestade de inverno ter atin",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
       "published_on": "25/12/2026 11:00 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/09ef1bf29588139a33bf9e724ecf7d83607ed436/251_0_7562_6048/master/7562.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=deed40491990cfb285f107ca1a09d522",
+      "selection": "automatic"
+    },
+    {
+      "title": "China alerta sobre caos econômico global devido à lei de chips dos EUA",
+      "summary": "Trump reconheceu que a legislação “provavelmente causaria uma guerra comercial em grande escala, e pior”.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published_on": "25/12/2026 10:01 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "selection": "automatic"
     }
   ]
