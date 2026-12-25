@@ -1,7 +1,7 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T23:49:23.740360Z",
+  "checked_at": "2026-12-25T23:54:31.088261Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Tempestades nos EUA deixam milhares sem energia elétrica e interrompem viagens no dia de Natal",
-      "summary": "O Nordeste foi o mais afetado, e mais de 2.700 voos sofreram atrasos e 400 foram cancelados até o momento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 17:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "selection": "automatic"
-    },
-    {
       "title": "Velas e balões brancos entre os escombros: venezuelanos lamentam as vítimas do terremoto no Natal",
       "summary": "Famílias em Caraballeda, na Venezuela, comemoram o Natal em meio aos escombros, homenageando os entes queridos mortos nos terremotos de junho que custaram pelo menos 6.500 vidas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published_on": "25/12/2026 10:01 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Forte tempestade de Natal nos EUA causa falta de energia e atrapalha viagens",
+      "summary": "Voos atrasados ou cancelados enquanto meteorologistas alertam para a queda das temperaturas após fortes chuvas no centro e no leste dos EUA. Mais de 230 mil residências e empresas ficaram sem energia no nordeste dos EUA na manhã de Natal, e mais de 1.200 voos estão atrasados e 320 foram cancelados em todo o país, após uma forte tempestade de inverno ter atin",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "published_on": "25/12/2026 11:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/09ef1bf29588139a33bf9e724ecf7d83607ed436/251_0_7562_6048/master/7562.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=deed40491990cfb285f107ca1a09d522",
       "selection": "automatic"
     }
   ]
