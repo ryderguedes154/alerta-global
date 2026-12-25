@@ -1,7 +1,7 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T23:44:15.874044Z",
+  "checked_at": "2026-12-25T23:49:23.740360Z",
   "status": "checado",
   "items": [
     {
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Rússia retoma ataques com mísseis contra Ucrânia horas após o fim da trégua de Natal",
+      "summary": "Prefeito de Kiev relatou explosões e alertou que a capital ucraniana estava sob ataque balístico; trégua foi a primeira de três acordadas para as celebrações de fim de ano",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/russia-retoma-ataques-com-misseis-contra-ucrania-horas-apos-o-fim-da-tregua-de-natal/",
+      "published_on": "25/12/2026 19:29 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-02T152723Z_2_LOP280302122026RP1_RTRMADP_BASEIMAGE-960X540_UKRAINE-CRISIS-ATTACK-KYIV-CENTRE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "O Irã ameaça a infraestrutura de IA dos EUA se a guerra for retomada. O que está em jogo?",
       "summary": "O porta-voz do Irã ameaça a infraestrutura de IA ligada aos EUA no Golfo e alerta contra novas ações militares.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
       "published_on": "25/12/2026 18:13 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Um grupo iraquiano pró-Irã reivindica o ataque realizado na quinta-feira no Kuwait",
-      "summary": "Os grupos iraquianos pró-Irã, que Washington classifica como \"organizações terroristas\", têm atacado regularmente os interesses dos Estados Unidos no Iraque.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "FR",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
-      "published_on": "25/12/2026 18:12 (Boa Vista)",
-      "image": "https://img.lemde.fr/2026/12/20/0/0/6492/4328/1440/960/60/0/b74273a_ftp-1-6bnywvttakma-afp-e3334nt.jpg",
       "selection": "automatic"
     },
     {
