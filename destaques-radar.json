@@ -1,8 +1,8 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T13:43:49.476438Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-25T13:49:00.786741Z",
+  "status": "checado",
   "items": [
     {
       "title": "Israel diz que soldado provavelmente foi morto por ataques israelenses após ser sequestrado pelo Hamas e outras notícias do Oriente Médio",
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump diz que assinará um projeto de lei que restringirá o acesso da China a chips de computação avançados dos EUA",
-      "summary": "WASHINGTON (AP) – O presidente Donald Trump disse na quinta-feira que assinará uma legislação abrangente que restringiria ainda mais o acesso da China a poderosos chips de computação, mas também usará o poder discricionário presidencial, conforme permitido pelo projeto de lei, para decidir quais chips vender. “Vou assinar”, disse Trump, depois de…",
+      "title": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para reação",
+      "summary": "Projeto foi aprovado por unanimidade nas duas casas do Congresso, depois que parlamentares de ambos os partidos criticaram a forma como o governo Trump lidou com as vendas de chips da Nvidia para a China",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Tecnologia",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "25/12/2026 04:08 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/09eddd9e363a90870595a67bc1f6ab63e6afc71d/_large.jpeg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-reacao/",
+      "published_on": "25/12/2026 09:05 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBM0SS-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
