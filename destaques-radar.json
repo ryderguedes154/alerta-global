@@ -1,8 +1,8 @@
 {
-  "edition": "24/12/2026",
+  "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-25T00:49:22.531308Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-25T05:20:07.744594Z",
+  "status": "checado",
   "items": [
     {
       "title": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
@@ -15,32 +15,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/cuba-nao-tem-petroleo-diz-trump-que-ve-menos-ganho-na-ilha-mas-avalia-acao-militar/",
       "published_on": "24/12/2026 15:48 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXNPEMBC0BK-BASEIMAGE-e1797265746463.jpg?w=800&h=451&crop=1",
-      "selection": "automatic"
-    },
-    {
-      "title": "Preço do petróleo cai depois de Trump dizer que não há planos imediatos para ataques ao Irão",
-      "summary": "O preço do petróleo Brent caiu cerca de 3%, para US$ 91,01 o barril, encerrando uma série de cinco dias de aumento dos preços",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-      "published_on": "23/12/2026 10:22 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dd6d746fd01a98878b2e40569c6154f0",
-      "selection": "automatic"
-    },
-    {
-      "title": "A SpaceX de Musk afirma ter restringido as velocidades dos satélites na Ucrânia devido à guerra de drones",
-      "summary": "Em um comunicado, a empresa justificou sua decisão alegando que a Ucrânia havia se envolvido em \"extensas\" atividades não autorizadas com drones.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published_on": "24/12/2026 08:52 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
       "selection": "automatic"
     },
     {
@@ -57,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A SpaceX de Musk afirma ter restringido as velocidades dos satélites na Ucrânia devido à guerra de drones",
+      "summary": "Em um comunicado, a empresa justificou sua decisão alegando que a Ucrânia havia se envolvido em \"extensas\" atividades não autorizadas com drones.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published_on": "24/12/2026 08:52 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal",
       "summary": "Zelensky denuncia ataques com drones russos, mas afirma que maior parte da linha de frente permanece \"calma\"; não há registro de grandes ofensivas",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-trocam-acusacoes-de-violacao-do-cessar-fogo-de-natal/",
       "published_on": "24/12/2026 16:58 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMB91AF-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "A China acusa os Estados Unidos de \"usar o comércio como arma\", enquanto Trump assina um projeto de lei sobre a exportação de chips",
+      "summary": "A embaixada de Pequim alerta para \"contramedidas resolutas\", enquanto Trump afirma que vai assinar um projeto de lei que restringirá as vendas de chips de IA para a China.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "published_on": "25/12/2026 00:52 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A China usa espiões, empresas de fachada e contrabandistas em sua busca por chips de Taiwan",
+      "summary": "Para atrair os engenheiros de Taiwan e roubar seus chips, a China usa um manual de estratégias de aliciamento, contrabando e espionagem.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "published_on": "25/12/2026 01:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "EUA e China concordam em estender a trégua comercial por seis meses",
       "summary": "A medida ocorre enquanto Trump considera impor restrições mais rígidas aos chips nos EUA, uma medida criticada por Pequim.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "published_on": "24/12/2026 10:25 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump diz que assinará lei que restringe exportação de chips avançados de IA",
-      "summary": "Medida aprovada pelo Congresso impõe restrições à exportação de chips avançados de inteligência artificial para países como China, Rússia e Irã",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/trump-diz-que-assinara-lei-que-restringe-exportacao-de-chips-avancados-de-ia/",
-      "published_on": "24/12/2026 16:41 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/BR_CNN_221226_ZOOM_MARCELO_PECHARA_frame_28121.jpeg?w=200",
       "selection": "automatic"
     }
   ]
