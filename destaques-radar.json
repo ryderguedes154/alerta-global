@@ -1,9 +1,22 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T21:39:21.652983Z",
+  "checked_at": "2026-12-26T21:44:39.443370Z",
   "status": "checado",
   "items": [
+    {
+      "title": "O principal comandante militar do Hezbollah foi alvo de ataque aéreo, diz Israel",
+      "summary": "Este é o ataque israelita mais significativo ao Hezbollah desde que Gadi Eisenkot se tornou primeiro-ministro no início deste mês.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_on": "26/12/2026 17:38 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+      "selection": "automatic"
+    },
     {
       "title": "Israel afirma ter como alvo um oficial do Hezbollah no primeiro ataque perto da capital libanesa em meses",
       "summary": "BEIRUTE (AP) — As Forças Armadas israelenses disseram ter atacado um membro de alto escalão da ala militar do Hezbollah na região do Monte Líbano, perto de Beirute, no sábado, o ataque israelense mais próximo da capital libanesa em vários meses. Imagens que circularam nas redes sociais mostravam fumaça saindo de um apartamento...",
@@ -18,29 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Ucrânia acusa a Rússia de disparar mísseis norte-coreanos contra uma usina de energia em Kiev",
-      "summary": "Zelensky alerta que Moscou está acumulando mísseis para um novo ataque \"massivo\" antes do final do ano.",
+      "title": "EUA exibem poderio militar enquanto Trump avalia possível ataque a Cuba",
+      "summary": "Navio de guerra da Marinha americana foi avistado por passageiros de um cruzeiro na costa cubana em meio à crescente pressão sobre a ilha",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "published_on": "26/12/2026 14:44 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia martela Kyiv após fim do cessar-fogo no Natal",
-      "summary": "A trégua, negociada pela administração Trump, foi a primeira de três planeadas para a época festiva.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "published_on": "26/12/2026 13:51 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-exibem-poderio-militar-enquanto-trump-avalia-possivel-ataque-a-cuba/",
+      "published_on": "26/12/2026 17:24 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Navio-de-guerra-USS-Hershel-Woody-Williams-no-Ocenao-Atlantico-em-2020.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -54,6 +54,19 @@
       "url": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
       "published_on": "26/12/2026 05:50 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/5QZMJTUEMVHPFBGNKM2FF5N7VM.jpg?auth=d143523c7f4a650ceca568d1710c6bfe64c79a33bba7343a8e2e7a2d20ea020e",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques israelenses em Gaza matam pelo menos 11, incluindo crianças",
+      "summary": "Os ataques israelenses em Gaza no sábado mataram pelo menos 11 pessoas, incluindo uma criança, elevando para pelo menos 78 o número de palestinos mortos desde que o novo governo de Gadi Eisenkot tomou posse em 10 de dezembro, segundo o ministério da saúde do território.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "published_on": "26/12/2026 14:17 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
       "selection": "automatic"
     },
     {
@@ -83,29 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Especialista diz que um “vírus coríntio” se espalhou por Washington no governo Trump; entenda",
-      "summary": "Colunas desta arquitetura da Grécia antiga viraram uma marca da administração do atual presidente, que inclui os pilares na grande maioria dos seus projetos arquitetônicos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/especialista-diz-que-um-virus-corintio-se-espalhou-por-washington-no-governo-trump-entenda/",
-      "published_on": "26/12/2026 11:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/Trump-apresenta-imagens-do-salaao-de-baile-da-Casa-Branca.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "As dificuldades econômicas aumentam enquanto o presidente da Nigéria, ‘T-Pain’, busca a reeleição",
-      "summary": "Custo de vida, deterioração da segurança e cortes de energia entre as frustrações dos eleitores sob a administração de Bola Tinubu Numa recente manhã de terça-feira, o sargento domingo fez sinal para um carro particular na fronteira dos estados nigerianos de Rivers e Bayelsa. O policial estava buscando uma carona gratuita do posto de segurança até um mercado",
+      "title": "Navio de guerra dos EUA avistado na costa de Cuba em meio a tensões crescentes",
+      "summary": "O navio de guerra norte-americano Hershel “Woody” Williams foi avistado na costa cubana durante as férias de Natal por passageiros de navios de cruzeiro, à medida que as tensões entre Washington e Havana continuam a aumentar. O avistamento ocorre depois que o presidente dos EUA, Donald Trump, disse na quinta-feira que decidiria “nas próximas semanas” se lanç",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published_on": "26/12/2026 08:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a53afdf5245b2603b7140741fe26a4d6",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "published_on": "26/12/2026 07:11 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
       "selection": "automatic"
     }
   ]
