@@ -1,7 +1,7 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T11:39:46.251740Z",
+  "checked_at": "2026-12-26T11:44:54.404944Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Tempestades nos EUA deixam milhares sem energia elétrica e interrompem viagens no dia de Natal",
-      "summary": "O Nordeste foi o mais afetado, e mais de 2.700 voos sofreram atrasos e 400 foram cancelados até o momento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 17:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "selection": "automatic"
-    },
-    {
       "title": "A Arábia Saudita sofre o maior abalo econômico em cinco anos devido ao Estreito de Ormuz e aos ataques dos houthis",
       "summary": "A economia irá cair significativamente este ano e o regime vê os seus sonhos megalomaníacos serem cerceados, adiados ou mesmo abandonados.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
       "published_on": "25/12/2026 05:03 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/04/80/90/696x392_cmsv2_4cebb086-e928-5253-813f-36401f53be14-10048090.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China ameaça retaliar EUA após Trump anunciar apoio à restrição de chips de IA",
+      "summary": "Projeto aprovado por unanimidade no Congresso americano prevê limitar exportação de chips avançados a adversários como China e Rússia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/china-ameaca-retaliar-eua-apos-trump-anunciar-apoio-a-restricao-de-chips-de-ia/",
+      "published_on": "25/12/2026 20:02 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBL0VJ-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
