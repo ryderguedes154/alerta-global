@@ -1,8 +1,8 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T00:09:59.235173Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-26T00:15:09.553711Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia lança ataque com mísseis contra Kiev após o término do cessar-fogo de Natal",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+      "summary": "Imagem mostra a região onde a Força Aérea Finlandesa interceptou uma aeronave não tripulada suspeita, perto de Pihtipudas, em dezembro de 2026. Força Aérea Finlandesa/Divulgação via Reuters A Finlândia informou sua suspeita de que a Rússia tenha cometido uma nova violação de seu espaço aéreo nesta sexta-feira (25), após anunciar que um artefato derrubado sob",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "published_on": "25/12/2026 20:09 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/eiXKyWJez6Oa2OPrWRLso1zQTCY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/A/AkBiH6RPAmlBhsEZtwcQ/2026-12-25t112831z-1875917162-rc2qdpazcqn9-rtrmadp-3-ukraine-crisis-finland-russia.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Rússia retoma ataques com mísseis contra Ucrânia horas após o fim da trégua de Natal",
       "summary": "Prefeito de Kiev relatou explosões e alertou que a capital ucraniana estava sob ataque balístico; trégua foi a primeira de três acordadas para as celebrações de fim de ano",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/russia-retoma-ataques-com-misseis-contra-ucrania-horas-apos-o-fim-da-tregua-de-natal/",
       "published_on": "25/12/2026 19:29 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-02T152723Z_2_LOP280302122026RP1_RTRMADP_BASEIMAGE-960X540_UKRAINE-CRISIS-ATTACK-KYIV-CENTRE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Irã ameaça a infraestrutura de IA dos EUA se a guerra for retomada. O que está em jogo?",
-      "summary": "O porta-voz do Irã ameaça a infraestrutura de IA ligada aos EUA no Golfo e alerta contra novas ações militares.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "published_on": "25/12/2026 18:13 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
