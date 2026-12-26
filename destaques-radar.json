@@ -1,8 +1,8 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T21:49:44.887233Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-26T21:54:52.594405Z",
+  "status": "checado",
   "items": [
     {
       "title": "O principal comandante militar do Hezbollah foi alvo de ataque aéreo, diz Israel",
@@ -83,19 +83,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Trump diz que assinará projeto de lei restringindo exportações de chips para a China; Pentágono avalia ação em Cuba",
-      "summary": "O presidente Trump diz que planeja assinar um projeto de lei que restringiria ainda mais o acesso da China a chips de computador avançados. Isto ocorre num momento em que a administração Trump considera uma possível ação militar em Cuba. Olivia Rinaldi tem mais.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
-      "published_on": "26/12/2026 11:50 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/806d53ba-7e74-406a-9e43-b0b6d3a16ca0/thumbnail/1200x630/d43054179ff7e0464d6bac53a28ffb93/cbsn-fusion-trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba-thumbnail.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Navio de guerra dos EUA avistado na costa de Cuba em meio a tensões crescentes",
       "summary": "O navio de guerra norte-americano Hershel “Woody” Williams foi avistado na costa cubana durante as férias de Natal por passageiros de navios de cruzeiro, à medida que as tensões entre Washington e Havana continuam a aumentar. O avistamento ocorre depois que o presidente dos EUA, Donald Trump, disse na quinta-feira que decidiria “nas próximas semanas” se lanç",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
       "published_on": "26/12/2026 07:11 (Boa Vista)",
       "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump diz que assinará projeto de lei restringindo exportações de chips para a China; Pentágono avalia ação em Cuba",
+      "summary": "O presidente Trump diz que planeja assinar um projeto de lei que restringiria ainda mais o acesso da China a chips de computador avançados. Isto ocorre num momento em que a administração Trump considera uma possível ação militar em Cuba. Olivia Rinaldi tem mais.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+      "published_on": "26/12/2026 11:50 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/806d53ba-7e74-406a-9e43-b0b6d3a16ca0/thumbnail/1200x630/d43054179ff7e0464d6bac53a28ffb93/cbsn-fusion-trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba-thumbnail.jpg",
       "selection": "automatic"
     }
   ]
