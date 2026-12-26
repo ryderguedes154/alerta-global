@@ -1,8 +1,8 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T11:55:12.102190Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-26T12:00:19.193297Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia retoma ataques em toda a Ucrânia após o fim do cessar-fogo",
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Grupo extremista aliado ao Irã alerta vizinhos à embaixada dos EUA no Iraque sobre ataque",
+      "summary": "O Kataib Hezbollah, um poderoso grupo armado iraquiano apoiado pelo Irã, alertou os moradores próximos à embaixada dos EUA em Bagdá para que se afastassem e ameaçou os parceiros comerciais do primeiro-ministro Ali al-Zaidi em um comunicado divulgado neste sábado. Al-Zaidi tem procurado exercer maior controle estatal no Iraque.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
+      "published_on": "26/12/2026 07:53 (Boa Vista)",
+      "image": "https://g1.globo.com/mundo/noticia/2026/12/26/None",
+      "selection": "automatic"
+    },
+    {
       "title": "Rússia martela Kyiv após fim do cessar-fogo no Natal",
       "summary": "A trégua, negociada pela administração Trump, foi a primeira de três planeadas para a época festiva.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
       "published_on": "26/12/2026 07:36 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia ataca Kiev com mísseis após o fim do cessar-fogo, diz prefeito",
-      "summary": "A Rússia lançou um ataque com mísseis contra a capital ucraniana, Kiev, após o término de um breve cessar-fogo de dois dias por ocasião do Natal, informou o prefeito de Kiev.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-      "published_on": "26/12/2026 07:15 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
       "selection": "automatic"
     },
     {
