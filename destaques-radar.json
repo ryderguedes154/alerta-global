@@ -1,7 +1,7 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T11:29:14.466818Z",
+  "checked_at": "2026-12-26T11:34:35.178494Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Guerra e inflação definem perspectivas futuras incertas para os iranianos",
+      "summary": "A perda de empregos, as crises energéticas e a escassez de alimentos amplificam as dificuldades dos iranianos apanhados num ciclo de instabilidade económica.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "published_on": "26/12/2026 02:26 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ebb43be69-1798224707.jpg?resize=1920%2C1440",
+      "selection": "automatic"
+    },
+    {
       "title": "A mensagem do rei na véspera de Natal foi a menos assistida da história, embora tenha tido a melhor audiência desde a pandemia",
       "summary": "O canal La 1 foi o mais escolhido para assistir ao discurso, que alcançou sua maior audiência em Aragão, Madri e Andaluzia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
       "published_on": "26/12/2026 05:50 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/5QZMJTUEMVHPFBGNKM2FF5N7VM.jpg?auth=d143523c7f4a650ceca568d1710c6bfe64c79a33bba7343a8e2e7a2d20ea020e",
-      "selection": "automatic"
-    },
-    {
-      "title": "Tempestades nos EUA deixam milhares sem energia elétrica e interrompem viagens no dia de Natal",
-      "summary": "O Nordeste foi o mais afetado, e mais de 2.700 voos sofreram atrasos e 400 foram cancelados até o momento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 17:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "selection": "automatic"
     },
     {
