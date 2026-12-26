@@ -1,20 +1,33 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T18:17:44.763929Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-26T21:28:58.481543Z",
+  "status": "checado",
   "items": [
     {
-      "title": "Rússia atinge Kyiv com mísseis após o fim da trégua de Natal, matando 1",
-      "summary": "QUIIV, Ucrânia (AP) – Os ataques com mísseis russos em Kiev mataram uma pessoa e feriram mais de uma dúzia logo após o fim do cessar-fogo de Natal, disseram as autoridades ucranianas. Entretanto, a Finlândia disse que um avião militar russo pode ter violado o seu espaço aéreo, dias depois de o país ter abatido o que se acreditava…",
+      "title": "Israel afirma ter como alvo um oficial do Hezbollah no primeiro ataque perto da capital libanesa em meses",
+      "summary": "BEIRUTE (AP) — As Forças Armadas israelenses disseram ter atacado um membro de alto escalão da ala militar do Hezbollah na região do Monte Líbano, perto de Beirute, no sábado, o ataque israelense mais próximo da capital libanesa em vários meses. Imagens que circularam nas redes sociais mostravam fumaça saindo de um apartamento...",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "US",
       "source": "Associated Press",
-      "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "26/12/2026 04:32 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/80d68c86d42b373e43d25d320d650ba47091d2c2/_large.webp",
+      "url": "https://apnews.com/article/israel-strike-hezbollah-6258d868814cc80d84033723ce013083?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "26/12/2026 15:59 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/2e9e99362808ce3ddbfb90dff66708063f7c4411/_large.jpeg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A Ucrânia acusa a Rússia de disparar mísseis norte-coreanos contra uma usina de energia em Kiev",
+      "summary": "Zelensky alerta que Moscou está acumulando mísseis para um novo ataque \"massivo\" antes do final do ano.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "published_on": "26/12/2026 14:44 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Ucrânia: Zelenskyy alerta sobre grandes ataques russos antes do Ano Novo",
-      "summary": "O presidente ucraniano alertou que ataques “massivos” russos são possíveis antes da véspera de Ano Novo. Os ataques com mísseis cortaram o fornecimento de aquecimento a mais de 3.000 edifícios de apartamentos em Kiev. DW tem mais.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "DE",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-      "published_on": "26/12/2026 13:10 (Boa Vista)",
-      "image": "https://static.dw.com/image/80298288_6.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "A mensagem do rei na véspera de Natal foi a menos assistida da história, embora tenha tido a melhor audiência desde a pandemia",
       "summary": "O canal La 1 foi o mais escolhido para assistir ao discurso, que alcançou sua maior audiência em Aragão, Madri e Andaluzia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,6 +57,32 @@
       "selection": "automatic"
     },
     {
+      "title": "Ataques israelenses em Gaza matam pelo menos 11 pessoas, incluindo uma criança",
+      "summary": "Os ataques israelenses em Gaza no sábado mataram pelo menos 11 pessoas, incluindo uma criança, elevando para pelo menos 78 o número de palestinos mortos desde que o novo governo de Gadi Eisenkot assumiu o cargo em 10 de dezembro, de acordo com o Ministério da Saúde do território.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "published_on": "26/12/2026 14:17 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Os EUA podem bloquear o acesso da China a chips de IA?",
+      "summary": "Trump diz que vai assinar um projeto de lei que torna os controles de exportação mais rígidos.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "published_on": "26/12/2026 15:04 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
       "title": "Trump diz que assinará projeto de lei restringindo exportações de chips para a China; Pentágono avalia ação em Cuba",
       "summary": "O presidente Trump diz que planeja assinar um projeto de lei que restringiria ainda mais o acesso da China a chips de computador avançados. Isto ocorre num momento em que a administração Trump considera uma possível ação militar em Cuba. Olivia Rinaldi tem mais.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,32 +93,6 @@
       "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
       "published_on": "26/12/2026 11:50 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/806d53ba-7e74-406a-9e43-b0b6d3a16ca0/thumbnail/1200x630/d43054179ff7e0464d6bac53a28ffb93/cbsn-fusion-trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba-thumbnail.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Especialista diz que um “vírus coríntio” se espalhou por Washington no governo Trump; entenda",
-      "summary": "Colunas desta arquitetura da Grécia antiga viraram uma marca da administração do atual presidente, que inclui os pilares na grande maioria dos seus projetos arquitetônicos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/especialista-diz-que-um-virus-corintio-se-espalhou-por-washington-no-governo-trump-entenda/",
-      "published_on": "26/12/2026 11:00 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/Trump-apresenta-imagens-do-salaao-de-baile-da-Casa-Branca.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Velas e balões brancos entre os escombros: venezuelanos lamentam as vítimas do terremoto no Natal",
-      "summary": "Famílias em Caraballeda, na Venezuela, comemoram o Natal em meio aos escombros, homenageando os entes queridos mortos nos terremotos de junho que custaram pelo menos 6.500 vidas.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "EU",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
-      "published_on": "25/12/2026 05:03 (Boa Vista)",
-      "image": "https://images.euronews.com/articles/stories/10/04/80/90/696x392_cmsv2_4cebb086-e928-5253-813f-36401f53be14-10048090.jpg",
       "selection": "automatic"
     },
     {
