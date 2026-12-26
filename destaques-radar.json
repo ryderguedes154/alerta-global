@@ -1,8 +1,8 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T12:20:49.585617Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-26T17:25:57.143330Z",
+  "status": "checado",
   "items": [
     {
       "title": "Rússia retoma ataques em toda a Ucrânia após o fim do cessar-fogo",
@@ -13,47 +13,34 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published_on": "26/12/2026 05:35 (Boa Vista)",
+      "published_on": "26/12/2026 09:05 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
       "selection": "automatic"
     },
     {
-      "title": "As primárias de Murdoch: os ataques do magnata ameaçam a tentativa de Vance de suceder Trump",
-      "summary": "A Fox News e o Wall Street Journal intensificaram os ataques ao vice-presidente – poderia isso abrir a porta a Marco Rubio? O novo filme de Danny Boyle, Ink, um drama sobre o primeiro ano de Rupert Murdoch como proprietário do jornal britânico Sun, inclui uma cena em que o empresário de mídia australiano diz ao seu editor Larry Lamb: \"Talvez seja necessário ",
+      "title": "Ucrânia: Zelenskyy alerta sobre grandes ataques russos antes do Ano Novo",
+      "summary": "O presidente ucraniano alertou que ataques “massivos” russos são possíveis antes da véspera de Ano Novo. Os ataques com mísseis cortaram o fornecimento de aquecimento a mais de 3.000 edifícios de apartamentos em Kiev. DW tem mais.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-      "published_on": "26/12/2026 08:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/7c2891253efc3810e6d6a98eec395842925f5313/114_0_4240_3392/master/4240.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=32da55e0dd08bb04fe5de1fe5aac4f4b",
+      "country": "DE",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+      "published_on": "26/12/2026 13:10 (Boa Vista)",
+      "image": "https://static.dw.com/image/80298288_6.jpg",
       "selection": "automatic"
     },
     {
-      "title": "Grupo extremista aliado ao Irã alerta vizinhos à embaixada dos EUA no Iraque sobre ataque",
-      "summary": "O Kataib Hezbollah, um poderoso grupo armado iraquiano apoiado pelo Irã, alertou os moradores próximos à embaixada dos EUA em Bagdá para que se afastassem e ameaçou os parceiros comerciais do primeiro-ministro Ali al-Zaidi em um comunicado divulgado neste sábado. Al-Zaidi tem procurado exercer maior controle estatal no Iraque.",
+      "title": "Ucrânia: Um morto e 13 feridos em Kyiv com o fim do cessar-fogo de Natal",
+      "summary": "Mísseis balísticos russos atingiram Kiev cerca de uma hora depois de expirado o cessar-fogo de 48 horas no Natal, matando pelo menos uma pessoa e ferindo 13 pessoas. Explosões abalaram a capital ucraniana e os moradores foram instados a se abrigar, disse o prefeito de Kiev, Vitali Klitschko. Relatórios de Jack Pownall.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
-      "published_on": "26/12/2026 07:53 (Boa Vista)",
-      "image": "https://g1.globo.com/mundo/noticia/2026/12/26/None",
-      "selection": "automatic"
-    },
-    {
-      "title": "Guerra e inflação definem perspectivas futuras incertas para os iranianos",
-      "summary": "A perda de empregos, as crises energéticas e a escassez de alimentos amplificam as dificuldades dos iranianos apanhados num ciclo de instabilidade económica.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "published_on": "26/12/2026 02:26 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ebb43be69-1798224707.jpg?resize=1920%2C1440",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "published_on": "26/12/2026 12:58 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
       "selection": "automatic"
     },
     {
@@ -67,6 +54,32 @@
       "url": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html",
       "published_on": "26/12/2026 05:50 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/5QZMJTUEMVHPFBGNKM2FF5N7VM.jpg?auth=d143523c7f4a650ceca568d1710c6bfe64c79a33bba7343a8e2e7a2d20ea020e",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump diz que assinará projeto de lei restringindo exportações de chips para a China; Pentágono avalia ação em Cuba",
+      "summary": "O presidente Trump diz que planeja assinar um projeto de lei que restringiria ainda mais o acesso da China a chips de computador avançados. Isto ocorre num momento em que a administração Trump considera uma possível ação militar em Cuba. Olivia Rinaldi tem mais.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/",
+      "published_on": "26/12/2026 11:50 (Boa Vista)",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/806d53ba-7e74-406a-9e43-b0b6d3a16ca0/thumbnail/1200x630/d43054179ff7e0464d6bac53a28ffb93/cbsn-fusion-trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba-thumbnail.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Especialista diz que um “vírus coríntio” se espalhou por Washington no governo Trump; entenda",
+      "summary": "Colunas desta arquitetura da Grécia antiga viraram uma marca da administração do atual presidente, que inclui os pilares na grande maioria dos seus projetos arquitetônicos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/especialista-diz-que-um-virus-corintio-se-espalhou-por-washington-no-governo-trump-entenda/",
+      "published_on": "26/12/2026 11:00 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/10/Trump-apresenta-imagens-do-salaao-de-baile-da-Casa-Branca.jpg?w=200",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
       "published_on": "25/12/2026 05:03 (Boa Vista)",
       "image": "https://images.euronews.com/articles/stories/10/04/80/90/696x392_cmsv2_4cebb086-e928-5253-813f-36401f53be14-10048090.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "China alerta sobre caos econômico global devido à lei de chips dos EUA",
-      "summary": "Trump reconheceu que a legislação “provavelmente causaria uma guerra comercial em grande escala, e pior”.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 10:01 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
       "selection": "automatic"
     }
   ]
