@@ -1,7 +1,7 @@
 {
   "edition": "25/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T00:20:17.076263Z",
+  "checked_at": "2026-12-26T00:25:24.413547Z",
   "status": "checado",
   "items": [
     {
@@ -31,16 +31,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia retoma ataques com mísseis contra Ucrânia horas após o fim da trégua de Natal",
-      "summary": "Prefeito de Kiev relatou explosões e alertou que a capital ucraniana estava sob ataque balístico; trégua foi a primeira de três acordadas para as celebrações de fim de ano",
+      "title": "Guerra do Irã ao vivo: ataque aéreo atinge navio no porto de Ras Isa, controlado pelos Houthi, no Iêmen",
+      "summary": "Um ataque aéreo atinge um porto de combustível no Iêmen administrado por Houthi, enquanto a marinha iraniana afirma que minas incendiaram dois navios-tanque perto de Ormuz.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/russia-retoma-ataques-com-misseis-contra-ucrania-horas-apos-o-fim-da-tregua-de-natal/",
-      "published_on": "25/12/2026 19:29 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/2026-12-02T152723Z_2_LOP280302122026RP1_RTRMADP_BASEIMAGE-960X540_UKRAINE-CRISIS-ATTACK-KYIV-CENTRE.jpg?w=200",
+      "country": "QA",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published_on": "25/12/2026 20:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=1920%2C1440",
       "selection": "automatic"
     },
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Tempestades nos EUA deixam milhares sem energia elétrica e interrompem viagens no dia de Natal",
-      "summary": "O Nordeste foi o mais afetado, e mais de 2.700 voos sofreram atrasos e 400 foram cancelados até o momento.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published_on": "25/12/2026 17:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "selection": "automatic"
-    },
-    {
       "title": "Velas e balões brancos entre os escombros: venezuelanos lamentam as vítimas do terremoto no Natal",
       "summary": "Famílias em Caraballeda, na Venezuela, comemoram o Natal em meio aos escombros, homenageando os entes queridos mortos nos terremotos de junho que custaram pelo menos 6.500 vidas.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published_on": "25/12/2026 10:01 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "China ameaça retaliar EUA após Trump anunciar apoio à restrição de chips de IA",
+      "summary": "Projeto aprovado por unanimidade no Congresso americano prevê limitar exportação de chips avançados a adversários como China e Rússia",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/china-ameaca-retaliar-eua-apos-trump-anunciar-apoio-a-restricao-de-chips-de-ia/",
+      "published_on": "25/12/2026 20:02 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEMBL0VJ-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     }
   ]
