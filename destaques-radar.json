@@ -1,7 +1,7 @@
 {
   "edition": "26/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-26T12:05:26.965677Z",
+  "checked_at": "2026-12-26T12:10:35.389885Z",
   "status": "checado",
   "items": [
     {
@@ -18,6 +18,19 @@
       "selection": "automatic"
     },
     {
+      "title": "As primárias de Murdoch: os ataques do magnata ameaçam a tentativa de Vance de suceder Trump",
+      "summary": "A Fox News e o Wall Street Journal intensificaram os ataques ao vice-presidente – poderia isso abrir a porta a Marco Rubio? O novo filme de Danny Boyle, Ink, um drama sobre o primeiro ano de Rupert Murdoch como proprietário do jornal britânico Sun, inclui uma cena em que o empresário de mídia australiano diz ao seu editor Larry Lamb: \"Talvez seja necessário ",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+      "published_on": "26/12/2026 08:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/7c2891253efc3810e6d6a98eec395842925f5313/114_0_4240_3392/master/4240.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=32da55e0dd08bb04fe5de1fe5aac4f4b",
+      "selection": "automatic"
+    },
+    {
       "title": "Grupo extremista aliado ao Irã alerta vizinhos à embaixada dos EUA no Iraque sobre ataque",
       "summary": "O Kataib Hezbollah, um poderoso grupo armado iraquiano apoiado pelo Irã, alertou os moradores próximos à embaixada dos EUA em Bagdá para que se afastassem e ameaçou os parceiros comerciais do primeiro-ministro Ali al-Zaidi em um comunicado divulgado neste sábado. Al-Zaidi tem procurado exercer maior controle estatal no Iraque.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -28,19 +41,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
       "published_on": "26/12/2026 07:53 (Boa Vista)",
       "image": "https://g1.globo.com/mundo/noticia/2026/12/26/None",
-      "selection": "automatic"
-    },
-    {
-      "title": "Rússia martela Kyiv após fim do cessar-fogo no Natal",
-      "summary": "A trégua, negociada pela administração Trump, foi a primeira de três planeadas para a época festiva.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "published_on": "26/12/2026 07:36 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -70,16 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "A Arábia Saudita sofre o maior abalo econômico em cinco anos devido ao Estreito de Ormuz e aos ataques dos houthis",
-      "summary": "A economia irá cair significativamente este ano e o regime vê os seus sonhos megalomaníacos serem cerceados, adiados ou mesmo abandonados.",
+      "title": "As dificuldades econômicas aumentam enquanto o presidente da Nigéria, ‘T-Pain’, busca a reeleição",
+      "summary": "Custo de vida, deterioração da segurança e cortes de energia entre as frustrações dos eleitores sob a administração de Bola Tinubu Numa recente manhã de terça-feira, o sargento domingo fez sinal para um carro particular na fronteira dos estados nigerianos de Rivers e Bayelsa. O policial estava buscando uma carona gratuita do posto de segurança até um mercado",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Economia",
       "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-      "published_on": "26/12/2026 00:30 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/MWGALAD5P5N3PO5IPJCTMIGOAU.jpg?auth=ff3489a50d413e1305c21fe4b3be41476b8a3f802bac2f25c76d5afa464a9844",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "published_on": "26/12/2026 08:00 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a53afdf5245b2603b7140741fe26a4d6",
       "selection": "automatic"
     },
     {
