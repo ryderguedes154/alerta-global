@@ -1,8 +1,8 @@
 {
   "edition": "27/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-27T20:42:18.881226Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-27T20:47:26.509364Z",
+  "status": "checado",
   "items": [
     {
       "title": "Marinheiros mortos e derramamentos de petróleo aumentam à medida que a guerra com o Irã atinge o Estreito de Ormuz",
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Israel realiza novos ataques no Líbano um dia após matar comandante do Hezbollah",
+      "summary": "Militares afirmaram que a operação buscou impedir a reconstrução da capacidade de produção de mísseis pelo Hezbollah",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/israel-realiza-novos-ataques-no-libano-um-dia-apos-matar-comandante-do-hezbollah/",
+      "published_on": "27/12/2026 16:23 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportTopNews/tagreuters.com2026binary_LYNXMPEMBQ0CH-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Possível ataque de Trump a Cuba preocupa parlamentares dos EUA",
       "summary": "Navio de guerra militar dos EUA na costa norte de Cuba em 24 de dezembro de 2026. AFP Photo/ Scott Sanfilippo/ Handout Parlamentares democratas e alguns republicanos manifestaram preocupação durante o fim de semana com a possibilidade de o presidente Donald Trump lançar uma ação militar contra Cuba, em meio a tensões intensificadas pela presença de um navio",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/27/possivel-ataque-de-trump-a-cuba-preocupa-parlamentares-dos-eua.ghtml",
       "published_on": "27/12/2026 15:25 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/YiHGPyKoFBU81xvVyxi-oiO3Un8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/cnazC1TkeDxKwTTAtZ8g/afp-20261226-e3fb7ct-v2-highres-uscubatensions.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O Hezbollah enterra seu líder militar, morto por Israel, em meio a uma demonstração de força",
-      "summary": "O ataque contra Bilal Abu Issa, o membro mais importante do grupo xiita morto em um ano, ocorre poucos dias após a chegada de Gadi Eisenkot ao poder.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
-      "published_on": "27/12/2026 14:33 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/LQMYOG27RNOPNI5H5EUIUD7UD4.jpg?auth=61fbbbf089eab6e96489e7915096e1e5f6b9e998f7bf5a192fa70e2fd5b4ec53",
       "selection": "automatic"
     },
     {
