@@ -1,8 +1,8 @@
 {
   "edition": "27/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-27T20:31:40.643720Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-27T20:37:01.828878Z",
+  "status": "checado",
   "items": [
     {
       "title": "Marinheiros mortos e derramamentos de petróleo aumentam à medida que a guerra com o Irã atinge o Estreito de Ormuz",
@@ -15,6 +15,19 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
       "published_on": "27/12/2026 11:06 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798383893.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques russos matam 12 na Ucrânia enquanto países europeus relatam acidentes e incursões de drones",
+      "summary": "KYIV, Ucrânia (AP) – Os ataques russos em toda a Ucrânia mataram 12 pessoas, disseram autoridades no domingo, enquanto países vizinhos relatavam incursões e quedas de drones. Quatro pessoas foram mortas na região de Donetsk, na linha de frente da Ucrânia, disse o chefe local Vadym Filashkin, com ataques destruindo parcialmente duas…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "27/12/2026 05:50 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/3147b06b78b1b9c53c6fd91543a3238c1218c2e5/_large.jpeg",
       "selection": "automatic"
     },
     {
@@ -41,19 +54,6 @@
       "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
       "published_on": "27/12/2026 14:33 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/LQMYOG27RNOPNI5H5EUIUD7UD4.jpg?auth=61fbbbf089eab6e96489e7915096e1e5f6b9e998f7bf5a192fa70e2fd5b4ec53",
-      "selection": "automatic"
-    },
-    {
-      "title": "Israel intensifica a ação militar no Líbano com ataques aéreos contra o Hezbollah",
-      "summary": "Autoridades disseram que um depósito de armas estava entre os alvos na região do Beqaa. Um dia após a morte do comandante militar do Hezbollah, Israel lançou uma onda de ataques aéreos na região oriental do Beqaa, no Líbano, um reduto do Hezbollah, em mais uma escalada da ação militar israelense no Líbano desde que Gadi Eisenkot assumiu o cargo de primeiro-m",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-      "published_on": "27/12/2026 14:18 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=41b2989ad9aa839453ab7c988ae7d4d4",
       "selection": "automatic"
     },
     {
