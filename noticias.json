@@ -10,8 +10,8 @@
     "date": "2026-12-27T01:37:04Z",
     "lang": "en",
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798335410.jpg?resize=1920%2C1080&quality=80",
-    "summary_pt": "Milhares de pessoas participaram dos protestos antigoverno em Tel Aviv no sábado.",
-    "title_pt": "Confrontos irrompem em protestos antigovernamentais em Israel"
+    "title_pt": "Confrontos irrompem em protestos antigovernamentais em Israel",
+    "summary_pt": "Milhares de pessoas participaram dos protestos antigoverno em Tel Aviv no sábado."
   },
   {
     "title": "Three children, one woman stabbed to death in Florida",
@@ -364,20 +364,6 @@
     "summary_pt": "Jake Kwon, da BBC, prepara pratos coreanos enquanto explica por que os restaurantes tradicionais estão desaparecendo aos poucos em todo o país."
   },
   {
-    "title": "How Europe’s security organisation narrowly avoided a breakdown",
-    "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-    "category": "Geral",
-    "region": "Global",
-    "country": "QA",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-    "date": "2026-12-26T23:05:52Z",
-    "lang": "en",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
-    "title_pt": "Como a organização de segurança da Europa evitou por pouco um colapso",
-    "summary_pt": "Um compromisso diplomático de última hora em Viena afastou a OSCE da beira da paralisia institucional."
-  },
-  {
     "title": "Korean food is having a global moment - but is struggling at home",
     "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
     "category": "Geral",
@@ -390,6 +376,20 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
     "title_pt": "A comida coreana está em alta no mundo todo, mas enfrenta dificuldades no próprio país",
     "summary_pt": "As tradições culinárias únicas que há muito tempo definem a culinária coreana estão se tornando cada vez mais difíceis de manter vivas."
+  },
+  {
+    "title": "How Europe’s security organisation narrowly avoided a breakdown",
+    "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+    "category": "Geral",
+    "region": "Global",
+    "country": "QA",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+    "date": "2026-12-26T23:05:52Z",
+    "lang": "en",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
+    "title_pt": "Como a organização de segurança da Europa evitou por pouco um colapso",
+    "summary_pt": "Um compromisso diplomático de última hora em Viena afastou a OSCE da beira da paralisia institucional."
   },
   {
     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -616,18 +616,18 @@
     "summary_pt": "A rádio do exército israelense diz que o chefe do braço militar do Hezbollah é alvo de apoiadores do grupo armado paralisando a capital do Líbano. Israel realizou um ataque aéreo ao sul de Beirute, visando o que disse ser o chefe do braço militar do Hezbollah, em seu primeiro ataque aéreo perto da capital do Líbano desde que um cessar-fogo foi assinado em junho. As pessoas ouviram aviões de guerra chegando"
   },
   {
-    "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
+    "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
     "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
     "category": "Geral",
     "region": "Global",
     "country": "FR",
     "source": "Le Monde",
     "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-    "date": "2026-12-26T21:50:29Z",
+    "date": "2026-12-26T21:50:27Z",
     "lang": "fr",
     "image": "https://img.lemde.fr/2026/12/26/0/0/3777/2518/1440/960/60/0/4b780db_ftp-1-mwrqjdjathnd-afp-e3fb4ct.jpg",
-    "title_pt": "Cuba: o exército dos EUA reposiciona aviões-tanque na Flórida",
-    "summary_pt": "Esses movimentos surgem no momento em que aumentam as especulações sobre uma possível operação americana em Cuba."
+    "title_pt": "Cuba: o Exército dos EUA reposiciona cerca de 20 aviões-tanque na Flórida",
+    "summary_pt": "Esses movimentos ocorrem em meio à crescente especulação sobre uma possível operação dos Estados Unidos em Cuba."
   },
   {
     "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
@@ -3354,7 +3354,7 @@
   {
     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "category": "Geral",
+    "category": "Saúde",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
@@ -5881,7 +5881,7 @@
   {
     "title": "China warns of global economic chaos over US chip law",
     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "category": "Economia",
+    "category": "Tecnologia",
     "region": "Global",
     "country": "GB",
     "source": "BBC News",
