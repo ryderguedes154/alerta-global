@@ -1,7 +1,7 @@
 {
   "edition": "28/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-28T07:48:03.590789Z",
+  "checked_at": "2026-12-28T07:53:21.839561Z",
   "status": "checado",
   "items": [
     {
@@ -41,6 +41,19 @@
       "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
       "published_on": "28/12/2026 03:36 (Boa Vista)",
       "image": "https://static.dw.com/image/60539306_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "A UE está prestes a proibir o GNL russo, um embargo com consequências significativas para a Europa e a Rússia",
+      "summary": "A partir de 1º de janeiro, a União Europeia deixará de importar gás natural liquefeito da Rússia. Um embargo que resultará em uma redistribuição complexa das cargas russas para a Ásia e poderá aumentar as tensões em um mercado abalado pela guerra no Oriente Médio.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+      "published_on": "28/12/2026 01:12 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/23/0/76/5328/3552/1440/960/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "published_on": "28/12/2026 03:07 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Terra de fogo e seca: como o clima extremo afetou a vida selvagem do Reino Unido em 2026",
-      "summary": "O relatório revela a devastação causada pelo calor e pelas tempestades na Inglaterra, no País de Gales e na Irlanda do Norte, mas nem todas as notícias são ruins. Foi um ano de avistamentos emocionantes nos parques e jardins do Reino Unido, desde mariposas-beija-flor até garças-reais-de-coroa-preta. Mas o calor e as tempestades de 2026 também causaram grande",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Clima e desastres",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-      "published_on": "28/12/2026 02:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=801655b94694c8a2448a781e2a331980",
       "selection": "automatic"
     }
   ]
