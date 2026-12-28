@@ -1,22 +1,9 @@
 {
   "edition": "28/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-28T08:14:20.990761Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-28T08:19:34.738345Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Trump diz que os EUA lançaram ataques contra o programa de drones e mísseis de Cuba",
-      "summary": "WASHINGTON (AP) — O presidente Donald Trump afirma que os EUA lançaram ataques para \"eliminar\" o programa de drones e mísseis de Cuba. Em uma publicação nas redes sociais no início da segunda-feira, ele afirmou que a instalação militar e o estaleiro naval no Porto de Havana haviam sido destruídos. Ele disse que Cuba vinha construindo...",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "28/12/2026 03:39 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/c2276fa589b12cf2452995e3b6837dbd513305d3/_xlarge.jpeg",
-      "selection": "automatic"
-    },
     {
       "title": "EUA lançam ataques contra Cuba, anuncia Trump",
       "summary": "Os ataques foram iniciados após semanas de ações antecipadas por parte do governo Trump.",
@@ -41,6 +28,19 @@
       "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
       "published_on": "28/12/2026 03:36 (Boa Vista)",
       "image": "https://static.dw.com/image/60539306_6.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump anuncia ataque contra instalações militares em Cuba",
+      "summary": "Em publicação na rede social Truth Social, presidente americano afirmou que militares conduziram um ataque de precisão para eliminar o \"programa de drones e mísseis ofensivos\"",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/eua-lancam-ataque-contra-cuba/",
+      "published_on": "28/12/2026 03:21 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/Donald-Trump-2.jpg?w=1200&h=630&crop=1",
       "selection": "automatic"
     },
     {
