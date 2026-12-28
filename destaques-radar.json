@@ -1,8 +1,8 @@
 {
   "edition": "27/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-28T01:07:15.949855Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-28T01:12:24.466317Z",
+  "status": "checado",
   "items": [
     {
       "title": "Parlamentares alertam Trump contra ação militar em Cuba",
@@ -18,19 +18,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Guerra do Irã ao vivo: Teerã aumentará gastos com defesa e afirma derrubar drone dos EUA",
-      "summary": "O Irão afirma ter abatido um drone norte-americano e que dois petroleiros pegaram fogo depois de atingirem minas no Estreito de Ormuz.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "published_on": "27/12/2026 20:00 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T085209Z_315266852_RC2J7PA8XPL9_RTRMADP_3_IRAN-CRISIS-HORMUZ-1797508095.jpg?resize=1920%2C1440",
-      "selection": "automatic"
-    },
-    {
       "title": "Estados Unidos: autoridades eleitas se opõem a uma ofensiva militar em Cuba, enquanto Donald Trump mantém dúvidas sobre uma possível operação",
       "summary": "“Não podemos permitir que este presidente mergulhe a nossa nação em mais um conflito militar inconstitucional e imprudente”, escreveu o senador democrata Cory Booker, membro da Comissão de Relações Exteriores do Senado. Os Estados Unidos reposicionaram recentemente cerca de vinte aviões-tanque na Flórida, o estado mais próximo da ilha.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,6 +28,19 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
       "published_on": "27/12/2026 19:15 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/22/0/0/5616/3744/1440/960/60/0/42e1f64_ftp-1-khm2mczoxilx-2310490161.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "“Não queremos guerra, mas não temos medo dela”, diz presidente cubano em meio à pressão dos EUA",
+      "summary": "Miguel Díaz-Canel declarou que uma eventual ação militar de Washington não teria qualquer justificativa ou legalidade; presença militar americana se intensifica na Flórida enquanto governo Trump avalia possíveis ações contra a ilha caribenha",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/nao-queremos-guerra-mas-nao-temos-medo-dela-diz-presidente-cubano-em-meio-a-pressao-dos-eua/",
+      "published_on": "27/12/2026 18:13 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBM1QH-BASEIMAGE.jpg?w=200",
       "selection": "automatic"
     },
     {
