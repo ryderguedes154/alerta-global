@@ -1,9 +1,22 @@
 {
   "edition": "28/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-29T02:12:52.185541Z",
+  "checked_at": "2026-12-29T02:18:07.753175Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
+      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+      "published_on": "28/12/2026 22:12 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
+      "selection": "automatic"
+    },
     {
       "title": "Trump afirma que uma \"ameaça nova e letal\" levou aos ataques dos EUA a Cuba",
       "summary": "O presidente Trump anunciou na segunda-feira que ataques aéreos militares foram lançados em Cuba antes do amanhecer, destruindo uma instalação militar e um estaleiro naval.",
@@ -31,19 +44,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
-      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-      "published_on": "28/12/2026 20:35 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
-      "selection": "automatic"
-    },
-    {
       "title": "Imagens de satélite da instalação naval de Cuba revelam mais sobre os danos causados pelos ataques",
       "summary": "Os edifícios parecem ser armazéns, escritórios ou, possivelmente, instalações de manutenção.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,6 +54,19 @@
       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
       "published_on": "28/12/2026 19:33 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/01/10/multimedia/int-cuba-live-damage-assessment-2-vjkt/int-cuba-live-damage-assessment-2-vjkt-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataques a cidadãos árabes por manifestantes israelenses criam um clima de medo",
+      "summary": "Uma onda de violência, principalmente durante os protestos antigovernamentais incentivados pelo ex-primeiro-ministro Benjamin Netanyahu, fez com que alguns árabes temessem por suas vidas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "published_on": "28/12/2026 18:15 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
