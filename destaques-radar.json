@@ -1,22 +1,9 @@
 {
   "edition": "28/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-29T02:49:39.049616Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-29T02:54:59.552491Z",
+  "status": "checado",
   "items": [
-    {
-      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
-      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-      "published_on": "28/12/2026 22:12 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
-      "selection": "automatic"
-    },
     {
       "title": "Trump afirma que uma \"ameaça nova e letal\" levou aos ataques dos EUA a Cuba",
       "summary": "O presidente Trump anunciou na segunda-feira que ataques aéreos militares foram lançados em Cuba antes do amanhecer, destruindo uma instalação militar e um estaleiro naval.",
@@ -26,8 +13,21 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-      "published_on": "28/12/2026 20:57 (Boa Vista)",
+      "published_on": "28/12/2026 22:51 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/f5d03efa-2717-4bce-a626-e02f45404e3e/thumbnail/1200x630g2/e2bc274bc5735c0977b8dfac05819504/ap26362544665398.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
+      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+      "published_on": "28/12/2026 22:36 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
       "selection": "automatic"
     },
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O número de mortos palestinos na guerra Israel-Hamas atingiu 75.000, afirma o Ministério da Saúde de Gaza",
+      "summary": "DEIR AL-BALAH, Faixa de Gaza (AP) – O número de mortos palestinos na guerra Israel-Hamas atingiu 75.000, disse o Ministério da Saúde de Gaza na segunda-feira, enquanto as operações militares israelenses continuam sob o novo governo israelense do primeiro-ministro Gadi Eisenkot, apesar de um frágil cessar-fogo. Israel diz que é…",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "28/12/2026 08:10 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/d7e46cec78e5cc141b13a8144efa51e7be3bf7cf/_large.webp",
+      "selection": "automatic"
+    },
+    {
       "title": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
       "summary": "Contratos do Brent e do WTI fecharam em queda nesta segunda-feira enquanto o mercado avalia chances de avanço diplomático entre Estados Unidos e Irã",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -83,29 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Onda de calor causa apagão no Rio e deixa mais de 35 mil imóveis sem energia; fenômeno eleva alerta da cidade ao nível máximo",
-      "summary": "Interrupções na rede elétrica afetam idosos e pessoas com problemas de saúde em regiões como Copacabana e Benfica, nas zonas sul e norte da capital fluminense",
+      "title": "O primeiro-ministro eslovaco Fico critica as sanções da UE ao encontrar-se com Putin em Moscovo",
+      "summary": "Bratislava depende da energia russa e está a contestar em tribunal uma decisão da UE de pôr fim às importações de gás russo até ao final de 2027.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Economia",
       "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/onda-de-calor-no-rio-causa-falhas-na-rede-eletrica-e-de-agua-fenomeno-climatico-elevou-alerta-da-defesa-civil-pela-1o-vez/",
-      "published_on": "28/12/2026 21:49 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuvas-fortes-atingem-rio-de-janeiro.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Nasdaq e S&P 500 fecham em baixa, com ataque a Cuba reduzindo o apetite por risco",
-      "summary": "Restrições iminentes sobre setor de chips também pesaram nas ações de tecnologia, o que puxou o Nasdaq para baixo",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/nasdaq-e-sp-500-fecham-em-baixa-com-ataque-a-cuba-reduzindo-o-apetite-por-risco/",
-      "published_on": "28/12/2026 17:26 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM2F16B-BASEIMAGE.jpg?w=200",
+      "country": "EU",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+      "published_on": "28/12/2026 09:31 (Boa Vista)",
+      "image": "https://images.euronews.com/articles/stories/10/05/05/24/696x392_cmsv2_f0a080ab-5205-5b0b-b28c-8480e3fb174c-10050524.jpg",
       "selection": "automatic"
     }
   ]
