@@ -1,9 +1,22 @@
 {
   "edition": "28/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-29T02:54:59.552491Z",
+  "checked_at": "2026-12-29T03:00:17.640900Z",
   "status": "checado",
   "items": [
+    {
+      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
+      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "ES",
+      "source": "El País",
+      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+      "published_on": "28/12/2026 22:55 (Boa Vista)",
+      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
+      "selection": "automatic"
+    },
     {
       "title": "Trump afirma que uma \"ameaça nova e letal\" levou aos ataques dos EUA a Cuba",
       "summary": "O presidente Trump anunciou na segunda-feira que ataques aéreos militares foram lançados em Cuba antes do amanhecer, destruindo uma instalação militar e um estaleiro naval.",
@@ -15,19 +28,6 @@
       "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
       "published_on": "28/12/2026 22:51 (Boa Vista)",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/f5d03efa-2717-4bce-a626-e02f45404e3e/thumbnail/1200x630g2/e2bc274bc5735c0977b8dfac05819504/ap26362544665398.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ataque dos EUA a Cuba, ao vivo | Trump não descarta novos ataques a Cuba e Díaz-Canel adverte que não renunciarão ao seu direito de se defender",
-      "summary": "O presidente dos Estados Unidos ameaça usar \"uma força como nunca se viu\" se a ilha reagir à operação e adverte: \"Nossa paciência não é ilimitada\" | Cuba rompe relações diplomáticas com os Estados Unidos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-      "published_on": "28/12/2026 22:36 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/GVG6EAHR4ZBC5PKATM3RLI4J5U.JPG?auth=51c1bf804afe139472cfeb403e85fa16c5521ec96b4642ee80a4a1a19eddb1dc",
       "selection": "automatic"
     },
     {
