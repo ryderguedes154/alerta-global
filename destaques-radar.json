@@ -1,7 +1,7 @@
 {
   "edition": "29/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T00:53:14.073804Z",
+  "checked_at": "2026-12-30T00:58:22.538494Z",
   "status": "checado",
   "items": [
     {
@@ -26,7 +26,7 @@
       "country": "US",
       "source": "CBS News",
       "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-      "published_on": "29/12/2026 20:51 (Boa Vista)",
+      "published_on": "29/12/2026 20:56 (Boa Vista)",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/efadc907-31fd-44b6-b6b4-a784df7a3a84/thumbnail/1200x630/7659a91930a2cb2f1d7f421cf33af2e7/ap26363561550910.jpg",
       "selection": "automatic"
     },
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "EUA defendem ataques a Cuba e dizem que país recebeu ajuda do Irã para estocar tecnologia",
-      "summary": "Mike Waltz alegou que Cuba estava “estocando a mesma tecnologia” usada pelos rebeldes houthis no Iêmen",
+      "title": "EUA invocam ameaça de exportação de petróleo para ocorrência de ataque em Cuba, mas setor questiona",
+      "summary": "Com a ameaça de Trump de impor tarifas aos países que vendem petróleo para Cuba, a crise energética da ilha pode piorar. AFP O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e gás natural como uma das justificativas para o ataque militar a Cuba, realizado nesta segunda-feira (28). Especialistas d",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
+      "category": "Economia",
       "region": "Global",
       "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/eua-defendem-ataques-a-cuba-e-dizem-que-pais-recebeu-ajuda-do-ira-para-estocar-tecnologia/",
-      "published_on": "29/12/2026 13:23 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Presidente-dos-EUA-Donald-Trump.jpg?w=200",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-eua-cuba-petroleo-exportacoes.ghtml",
+      "published_on": "29/12/2026 10:02 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/RpUT7QRBW_Ncl-JnY7rmOeVIGAU=/s.glbimg.com/jo/g1/f/original/2015/05/03/150424202141_sp_oil_rig_624x351_ap.jpg",
       "selection": "automatic"
     }
   ]
