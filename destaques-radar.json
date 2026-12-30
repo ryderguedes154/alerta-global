@@ -1,8 +1,8 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T22:01:51.183402Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-30T22:07:11.900656Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Pentágono diz que a China avançou suas capacidades militares à medida que crescem as preocupações com Taiwan",
+      "summary": "PEQUIM (AP) - As forças armadas da China aumentaram no ano passado o seu ritmo de operações em torno de Taiwan e a sua capacidade de unificação forçada com a ilha, enquanto as suas capacidades e atividades crescentes intensificaram o potencial para desencadear crises que poderiam envolver os EUA e aliados regionais, de acordo com um relatório anual...",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/china-us-military-report-taiwan-pentagon-report-28b02624fff6da232ee2d16468519cfe?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "30/12/2026 06:16 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/763834283775eee327d2a35b5fff2b0d6a59665b/_xlarge.jpeg",
+      "selection": "automatic"
+    },
+    {
       "title": "O ataque dos EUA a Cuba fortalecerá a reivindicação da China sobre Taiwan?",
       "summary": "Trump parece ter usado sua influência em favor de Pequim nessa questão.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
       "published_on": "30/12/2026 17:00 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798662736.jpg?resize=1920%2C1080&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Presidente cubano promete nunca se render enquanto líderes mundiais condenam os ataques aéreos de Trump",
-      "summary": "Miguel Díaz-Canel afirma que o ataque a Havana foi \"ridículo\" porque seu país não representa nenhuma ameaça aos EUA Crise em Cuba – últimas notícias Os líderes de Cuba prometeram nunca \"se ajoelhar diante do império\" e ridicularizaram os ataques aéreos do governo Trump, enquanto os EUA recebiam ainda mais críticas de líderes mundiais. O presidente do país di",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "published_on": "30/12/2026 15:22 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8d551a35c7e07135d9f415309f160897",
       "selection": "automatic"
     },
     {
