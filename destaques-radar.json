@@ -1,7 +1,7 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T21:51:08.102017Z",
+  "checked_at": "2026-12-30T21:56:31.272565Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Guerra na Ucrânia: “Enquanto mísseis caem sobre Kiev, mulheres dão à luz em abrigos”",
+      "summary": "Na maternidade número 5, em Kiev, famílias e cuidadores devem administrar o estresse e as dificuldades materiais decorrentes do conflito, além das ansiedades das gestações de alto risco e da chegada de bebês prematuros. Em Dezembro, o Ministério da Saúde testou um plano alternativo para transportar grávidas de barco ou helicóptero em caso de desastre.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Saúde",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html",
+      "published_on": "30/12/2026 13:30 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/29/197/0/2953/1968/1440/960/60/0/2dd5d39_upload-1-h9kmjpur3zzi-2026-12-14-heg-ukraine-0266.JPG",
+      "selection": "automatic"
+    },
+    {
       "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
       "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente chamava Trump de \"impostor\". Em resposta, Trump o apelidou de \"Pequeno Marco\". Os dois divergiam em diversas questões impo",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
       "published_on": "29/12/2026 16:01 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Prisão do jovem detido como alegado autor do ciberataque que afetou a DGT",
-      "summary": "O jovem de 20 anos usou uma ferramenta de IA para driblar os sistemas de segurança de trânsito, que já está recuperando alguns serviços como registro de veículos",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-      "published_on": "30/12/2026 08:53 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/JRYXMD3O6JO3BFAWQGB6ZL2LEU.jpg?auth=f03b95e1f36ca6f25673dce85a4b8f53b5fafc97eeb2352fa46fd9521f657018",
       "selection": "automatic"
     }
   ]
