@@ -1,8 +1,8 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T08:01:38.362133Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-30T08:06:53.636240Z",
+  "status": "checado",
   "items": [
     {
       "title": "O aumento dos preços dos imóveis no Reino Unido parou em 2026, pois a guerra no Irã elevou a inflação – Business Live",
@@ -13,7 +13,7 @@
       "country": "GB",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "published_on": "30/12/2026 03:31 (Boa Vista)",
+      "published_on": "30/12/2026 03:47 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/da8214c91059c188462422f5d2d81109a5837860/189_0_4858_3886/master/4858.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=798cad24b4345f8537be75206f1f76fb",
       "selection": "automatic"
     },
@@ -57,19 +57,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Como o New York Times está verificando os fatos de Trump sobre os ataques a Cuba",
-      "summary": "Os nossos repórteres e jornalistas de investigações visuais baseiam-se em fontes, fotos, imagens de satélite e outras informações para lançar uma nova luz sobre os ataques dos EUA em Cuba.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "published_on": "29/12/2026 16:01 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "ONU alerta sobre relatórios “alarmantes” do Sudão à medida que aumentam os temores sobre o conflito transfronteiriço",
       "summary": "Chefe humanitário da ONU dá alarme sobre vítimas e milhares de pessoas que fogem dos combates perto da fronteira com a Etiópia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,6 +80,19 @@
       "url": "https://www.cnnbrasil.com.br/agro/apos-cinco-anos-de-impasse-lei-antidesmatamento-entra-em-vigor-e-redefine-comercio-agricola-na-europa/",
       "published_on": "30/12/2026 02:00 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Florestas4-Divulgacao-AMIF.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como o New York Times está verificando os fatos de Trump sobre os ataques a Cuba",
+      "summary": "Os nossos repórteres e jornalistas de investigações visuais baseiam-se em fontes, fotos, imagens de satélite e outras informações para lançar uma nova luz sobre os ataques dos EUA em Cuba.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Tecnologia",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "published_on": "29/12/2026 16:01 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
