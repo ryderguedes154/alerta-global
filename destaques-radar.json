@@ -1,7 +1,7 @@
 {
   "edition": "29/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T00:32:14.850485Z",
+  "checked_at": "2026-12-30T00:37:38.304294Z",
   "status": "checado",
   "items": [
     {
@@ -70,6 +70,19 @@
       "selection": "automatic"
     },
     {
+      "title": "ONU alerta sobre relatórios “alarmantes” do Sudão à medida que aumentam os temores sobre o conflito transfronteiriço",
+      "summary": "Chefe humanitário da ONU dá alarme sobre vítimas e milhares de pessoas que fogem dos combates perto da fronteira com a Etiópia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published_on": "29/12/2026 07:22 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+      "selection": "automatic"
+    },
+    {
       "title": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
       "summary": "Futuros do Brent acumulam alta de quase 50% e o WTI avança cerca de 40% impulsionados por conflitos geopolíticos e restrições na oferta",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://www.cnnbrasil.com.br/internacional/eua-defendem-ataques-a-cuba-e-dizem-que-pais-recebeu-ajuda-do-ira-para-estocar-tecnologia/",
       "published_on": "29/12/2026 13:23 (Boa Vista)",
       "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Presidente-dos-EUA-Donald-Trump.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
-      "summary": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba O ataque militar dos Estados Unidos contra Cuba, realizado na segunda-feira (28), ocorreu após quase um ano de pressão do presidente americano, Donald Trump, sobre o governo da ilha. Desde janeiro, Washington intensificou as sanções econômicas, restringiu o fornecimento de petróleo ao país e am",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
-      "published_on": "29/12/2026 08:34 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/vq7AlxKtIzdA215V2tcXEV9x01s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/F/u/qJkcNsRiSC8hfywCGoiw/2024-10-17t204504z-143639246-rc2fmaatt0pl-rtrmadp-3-cuba-blackouts.jpg",
       "selection": "automatic"
     }
   ]
