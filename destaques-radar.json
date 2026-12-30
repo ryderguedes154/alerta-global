@@ -1,7 +1,7 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T16:37:39.922003Z",
+  "checked_at": "2026-12-30T16:42:53.867191Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Chanceler de Cuba denuncia “guerra psicológica” na ilha após ataque dos EUA",
+      "summary": "Bruno Rodríguez declarou que ofensiva de Washington busca corroer confiança e alimentar sensação de vulnerabilidade no país",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/internacional/chanceler-de-cuba-denuncia-guerra-psicologica-na-ilha-apos-ataque-dos-eua/",
+      "published_on": "30/12/2026 12:39 (Boa Vista)",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=200",
+      "selection": "automatic"
+    },
+    {
       "title": "Ucrânia e Rússia trocam mais centenas de prisioneiros após ataques mortais",
       "summary": "A Ucrânia e a Rússia trocam mais centenas de prisioneiros antes de uma trégua de feriado após ataques aéreos terem interrompido o fornecimento de energia elétrica e água em Kiev.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,19 +54,6 @@
       "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
       "published_on": "30/12/2026 12:34 (Boa Vista)",
       "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "O presidente de Cuba promete desafiar a pressão do governo Trump e questiona o motivo dos EUA para o ataque – ao vivo",
-      "summary": "Miguel Díaz-Canel afirmou que muitos dos drones nas imagens apresentadas pelos EUA eram modelos comerciais. As imagens de supostos drones cubanos deixam os especialistas céticos quanto à ameaça aos EUA em Miami. Quando Crystyan Hernandez fugiu de Cuba para Miami em 2015, ele sonhava em um dia voltar a um país livre. Agora técnico de ar-condicionado no sul da",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published_on": "30/12/2026 12:15 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=a346871e9b95a13aaa740a672d1c95cc",
       "selection": "automatic"
     },
     {
