@@ -1,20 +1,33 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T16:42:53.867191Z",
+  "checked_at": "2026-12-30T21:51:08.102017Z",
   "status": "checado",
   "items": [
     {
-      "title": "Rússia e Ucrânia realizam ataques mortais antes do cessar-fogo do ano novo",
-      "summary": "Os ataques ocorreram quando uma grande troca de prisioneiros entre Moscou e Kiev estava prevista para ser realizada.",
+      "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
+      "summary": "As autoridades negaram que quaisquer dados tenham sido roubados em um ciberataque que interrompeu os serviços de emissão de documentos de identidade e passaportes do Equador. Mas, em meio a um aumento nos ataques cibernéticos feitos por IA, legisladores e empresas de segurança soaram o alarme.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "published_on": "30/12/2026 16:31 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Segundo cessar-fogo de 48 horas entre a Ucrânia e a Rússia entra em vigor",
+      "summary": "A trégua de Ano-Novo, que deve permanecer em vigor até a noite de 1º de janeiro, vem após ataques mortais de ambos os lados.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "GB",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_on": "30/12/2026 12:25 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/12/2026 17:03 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "selection": "automatic"
     },
     {
@@ -31,42 +44,42 @@
       "selection": "automatic"
     },
     {
-      "title": "Chanceler de Cuba denuncia “guerra psicológica” na ilha após ataque dos EUA",
-      "summary": "Bruno Rodríguez declarou que ofensiva de Washington busca corroer confiança e alimentar sensação de vulnerabilidade no país",
+      "title": "O ataque dos EUA a Cuba fortalecerá a reivindicação da China sobre Taiwan?",
+      "summary": "Trump parece ter usado sua influência em favor de Pequim nessa questão.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/chanceler-de-cuba-denuncia-guerra-psicologica-na-ilha-apos-ataque-dos-eua/",
-      "published_on": "30/12/2026 12:39 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=200",
-      "selection": "automatic"
-    },
-    {
-      "title": "Ucrânia e Rússia trocam mais centenas de prisioneiros após ataques mortais",
-      "summary": "A Ucrânia e a Rússia trocam mais centenas de prisioneiros antes de uma trégua de feriado após ataques aéreos terem interrompido o fornecimento de energia elétrica e água em Kiev.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-      "published_on": "30/12/2026 12:34 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "As tarifas de Trump foram um \"fracasso absoluto\" no cumprimento de quaisquer objetivos: especialistas",
-      "summary": "Depois de quase dois anos de tarifas, nenhum dos objetivos declarados de aumentar a produção industrial, os empregos e a arrecadação de impostos se concretizou.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
       "region": "Global",
       "country": "QA",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "published_on": "30/12/2026 10:26 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32d879540f-1798494329.jpg?resize=1835%2C1080",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "published_on": "30/12/2026 17:00 (Boa Vista)",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798662736.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Presidente cubano promete nunca se render enquanto líderes mundiais condenam os ataques aéreos de Trump",
+      "summary": "Miguel Díaz-Canel afirma que o ataque a Havana foi \"ridículo\" porque seu país não representa nenhuma ameaça aos EUA Crise em Cuba – últimas notícias Os líderes de Cuba prometeram nunca \"se ajoelhar diante do império\" e ridicularizaram os ataques aéreos do governo Trump, enquanto os EUA recebiam ainda mais críticas de líderes mundiais. O presidente do país di",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "published_on": "30/12/2026 15:22 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8d551a35c7e07135d9f415309f160897",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+      "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente chamava Trump de \"impostor\". Em resposta, Trump o apelidou de \"Pequeno Marco\". Os dois divergiam em diversas questões impo",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Geral",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
+      "published_on": "30/12/2026 14:32 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
       "published_on": "30/12/2026 08:53 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/JRYXMD3O6JO3BFAWQGB6ZL2LEU.jpg?auth=f03b95e1f36ca6f25673dce85a4b8f53b5fafc97eeb2352fa46fd9521f657018",
-      "selection": "automatic"
-    },
-    {
-      "title": "EUA invocam ameaça de exportação de petróleo para ocorrência de ataque em Cuba, mas setor questiona",
-      "summary": "Com a ameaça de Trump de impor tarifas aos países que vendem petróleo para Cuba, a crise energética da ilha pode piorar. AFP O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e gás natural como uma das justificativas para o ataque militar a Cuba, realizado nesta segunda-feira (28). Especialistas d",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-eua-cuba-petroleo-exportacoes.ghtml",
-      "published_on": "29/12/2026 10:02 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/RpUT7QRBW_Ncl-JnY7rmOeVIGAU=/s.glbimg.com/jo/g1/f/original/2015/05/03/150424202141_sp_oil_rig_624x351_ap.jpg",
       "selection": "automatic"
     }
   ]
