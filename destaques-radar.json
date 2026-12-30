@@ -1,7 +1,7 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T16:27:09.229240Z",
+  "checked_at": "2026-12-30T16:32:23.545510Z",
   "status": "checado",
   "items": [
     {
@@ -70,19 +70,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Do petróleo aos interesses imobiliários: diferenças e semelhanças entre os ataques dos Estados Unidos à Venezuela e a Cuba",
-      "summary": "Félix Arteaga, pesquisador principal do Elcano Royal Institute, aponta a atualização da doutrina Monroe por Trump como um elemento comum, mas alerta para outras distinções",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "ES",
-      "source": "El País",
-      "url": "https://elpais.com/videos/2026-12-30/del-petroleo-a-los-intereses-inmobiliarios-diferencias-y-similitudes-entre-los-ataques-de-estados-unidos-a-venezuela-y-a-cuba.html",
-      "published_on": "30/12/2026 00:30 (Boa Vista)",
-      "image": "https://imagenes.elpais.com/resizer/v2/GVY7TQYAWNEHVB6DK5WPYL7ZCY.jpeg?auth=98272e892ab7c9c4c5fc80c43bc75e8a30b03f60be1f12d8826c7a67cda7d964",
-      "selection": "automatic"
-    },
-    {
       "title": "Como o New York Times está verificando os fatos de Trump sobre os ataques a Cuba",
       "summary": "Os nossos repórteres e jornalistas de investigações visuais baseiam-se em fontes, fotos, imagens de satélite e outras informações para lançar uma nova luz sobre os ataques dos EUA em Cuba.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -106,6 +93,19 @@
       "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
       "published_on": "30/12/2026 08:53 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/JRYXMD3O6JO3BFAWQGB6ZL2LEU.jpg?auth=f03b95e1f36ca6f25673dce85a4b8f53b5fafc97eeb2352fa46fd9521f657018",
+      "selection": "automatic"
+    },
+    {
+      "title": "EUA invocam ameaça de exportação de petróleo para ocorrência de ataque em Cuba, mas setor questiona",
+      "summary": "Com a ameaça de Trump de impor tarifas aos países que vendem petróleo para Cuba, a crise energética da ilha pode piorar. AFP O presidente dos Estados Unidos, Donald Trump, apontou uma suposta ameaça às exportações americanas de petróleo e gás natural como uma das justificativas para o ataque militar a Cuba, realizado nesta segunda-feira (28). Especialistas d",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/29/ataque-eua-cuba-petroleo-exportacoes.ghtml",
+      "published_on": "29/12/2026 10:02 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/RpUT7QRBW_Ncl-JnY7rmOeVIGAU=/s.glbimg.com/jo/g1/f/original/2015/05/03/150424202141_sp_oil_rig_624x351_ap.jpg",
       "selection": "automatic"
     }
   ]
