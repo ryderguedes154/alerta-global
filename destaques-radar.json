@@ -1,7 +1,7 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T02:35:03.399779Z",
+  "checked_at": "2026-12-31T02:40:11.112802Z",
   "status": "checado",
   "items": [
     {
@@ -44,6 +44,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump supostamente pondera novos ataques ao Irão",
+      "summary": "A administração Trump diz estar frustrada com o conflito de 10 meses e pode agir antes que os democratas tomem o controle do Congresso na próxima semana. Donald Trump está considerando novos ataques militares contra o Irã, informaram vários meios de comunicação dos EUA na quarta-feira, poucos dias depois de ordenar ataques aéreos contra Cuba. O New York Time",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published_on": "30/12/2026 22:29 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9c2ca803ee6d26f4b7cd308fa0b70695",
+      "selection": "automatic"
+    },
+    {
       "title": "Ucrânia e Rússia iniciam cessar-fogo de Ano-Novo após ataques mortais",
       "summary": "Um cessar-fogo de Ano-Novo entrou em vigor horas depois de os dois países terem trocado 1.400 prisioneiros de guerra e de ataques russos com mísseis e drones terem interrompido o fornecimento de água e eletricidade em partes da Ucrânia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
       "published_on": "30/12/2026 20:56 (Boa Vista)",
       "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
-      "summary": "Trump notifica congresso americano mais de 48 horas depois do ataque a Cuba O presidente dos Estados Unidos, Donald Trump, está avaliando retomar ataques contra o Irã, revelou o jornal The New York Times nesta quarta-feira (30). Entre as opções estão operações com bombardeios em larga escala. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp As inf",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml",
-      "published_on": "30/12/2026 20:27 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/Z4pyIxRfnbG1SLBrZ1crc5sk_II=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/K/MMzhedR7SdTUARsNGIlA/2026-12-15t231714z-1121844827-rc2g8pavclg0-rtrmadp-3-g20-summit.jpg",
       "selection": "automatic"
     },
     {
