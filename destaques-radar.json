@@ -1,8 +1,8 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-30T22:43:10.076131Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-31T02:14:15.274976Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
@@ -13,7 +13,7 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-      "published_on": "30/12/2026 16:31 (Boa Vista)",
+      "published_on": "30/12/2026 18:31 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
@@ -31,6 +31,32 @@
       "selection": "automatic"
     },
     {
+      "title": "Ucrânia e Rússia iniciam cessar-fogo de Ano-Novo após ataques mortais",
+      "summary": "Um cessar-fogo de Ano-Novo entrou em vigor horas depois de os dois países terem trocado 1.400 prisioneiros de guerra e de ataques russos com mísseis e drones terem interrompido o fornecimento de água e eletricidade em partes da Ucrânia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "published_on": "30/12/2026 20:56 (Boa Vista)",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/17760c36-f8e3-4b04-a4bd-ce4d51655be0/thumbnail/1200x630/b38eb61ef65d0d8fd95cff79f456792f/ukraine-strike-2311406408.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
+      "summary": "Trump notifica congresso americano mais de 48 horas depois do ataque a Cuba O presidente dos Estados Unidos, Donald Trump, está avaliando retomar ataques contra o Irã, revelou o jornal The New York Times nesta quarta-feira (30). Entre as opções estão operações com bombardeios em larga escala. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp As inf",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml",
+      "published_on": "30/12/2026 20:27 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/Z4pyIxRfnbG1SLBrZ1crc5sk_II=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/K/MMzhedR7SdTUARsNGIlA/2026-12-15t231714z-1121844827-rc2g8pavclg0-rtrmadp-3-g20-summit.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Terremoto de magnitude 6.0 — 50 km WNW of San Antonio de los Cobres, Argentina",
       "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -41,32 +67,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
       "published_on": "30/12/2026 09:08 (Boa Vista)",
       "image": "",
-      "selection": "automatic"
-    },
-    {
-      "title": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
-      "summary": "Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA). A reunião resultou em uma declaração, publicada nesta quarta-feira (30) pela Casa Branca, em que os países latino-americanos “reconhecem” as preocupações de segurança do gov",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "Agência Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-      "published_on": "30/12/2026 18:17 (Boa Vista)",
-      "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713876&o=rss",
-      "selection": "automatic"
-    },
-    {
-      "title": "Sudão apresenta à ONU evidências de ataques de drones vindos da Etiópia",
-      "summary": "O ministro dos Negócios Estrangeiros do Sudão acusou a Etiópia de permitir que o seu território fosse utilizado para ataques.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "QA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "published_on": "30/12/2026 17:48 (Boa Vista)",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798667268.jpg?resize=1920%2C1080&quality=80",
       "selection": "automatic"
     },
     {
@@ -83,6 +83,19 @@
       "selection": "automatic"
     },
     {
+      "title": "A gigante australiana de supermercados Woolworths afirma que o ciberataque lhe custou US$ 647 milhões",
+      "summary": "O varejista desativou seu site no início deste mês, depois que hackers conseguiram acessar seus sistemas.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published_on": "30/12/2026 21:52 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
       "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente chamava Trump de \"impostor\". Em resposta, Trump o apelidou de \"Pequeno Marco\". Os dois divergiam em diversas questões impo",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -93,19 +106,6 @@
       "url": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
       "published_on": "30/12/2026 14:32 (Boa Vista)",
       "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como o New York Times está verificando os fatos de Trump sobre os ataques a Cuba",
-      "summary": "Os nossos repórteres e jornalistas de investigações visuais baseiam-se em fontes, fotos, imagens de satélite e outras informações para lançar uma nova luz sobre os ataques dos EUA em Cuba.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Tecnologia",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "published_on": "29/12/2026 16:01 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
       "selection": "automatic"
     }
   ]
