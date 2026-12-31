@@ -1,8 +1,8 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T10:39:32.900340Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-31T10:44:43.770546Z",
+  "status": "checado",
   "items": [
     {
       "title": "Preços do petróleo disparam após notícias de que Trump está considerando novos ataques ao Irã",
@@ -15,6 +15,19 @@
       "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
       "published_on": "31/12/2026 04:39 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "O ministro das Relações Exteriores do Irã diz que seu país está pronto para a guerra e outras notícias do Oriente Médio",
+      "summary": "O ministro dos Negócios Estrangeiros do Irão diz que o seu país está pronto para uma guerra com os Estados Unidos. Seus comentários foram feitos no momento em que o presidente dos EUA, Donald Trump, ameaçou nos últimos meses novos ataques ao Irã, ao mesmo tempo que declarou que a guerra efetivamente acabou. Enquanto isso, a mídia estatal iraniana informa que",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/mideast-iran-yemen-saudi-december-31-2026-a1b7ead821411f0d34101360d4d8e21c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
+      "published_on": "31/12/2026 06:38 (Boa Vista)",
+      "image": "https://ic-cdn.flipboard.com/apnews.com/77c7c046c53ee2a0358327ccefe495904f629180/_xlarge.jpeg",
       "selection": "automatic"
     },
     {
@@ -67,19 +80,6 @@
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
       "published_on": "30/12/2026 22:17 (Boa Vista)",
       "image": "",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã está ‘pronto para a guerra’, afirma o ministro das Relações Exteriores, enquanto os EUA consideram ataques",
-      "summary": "Os comentários do ministro iraniano, Abbas Araghchi, surgiram após relatos de que o presidente Trump estava a pensar numa nova ação militar.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-      "published_on": "31/12/2026 06:23 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
