@@ -1,7 +1,7 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T18:33:02.765984Z",
+  "checked_at": "2026-12-31T18:38:30.452911Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "O Irã alerta que está “travado e carregado”, enquanto Trump supostamente avalia grandes ataques dos EUA",
+      "summary": "Os preços do petróleo subiram mais de 6% com base nos relatos de que o presidente dos EUA discutiu a retomada das principais operações de combate numa reunião na quarta-feira.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Economia",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published_on": "31/12/2026 08:33 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
       "summary": "As autoridades negaram que quaisquer dados tenham sido roubados em um ciberataque que interrompeu os serviços de emissão de documentos de identidade e passaportes do Equador. Mas, em meio a um aumento nos ataques cibernéticos feitos por IA, legisladores e empresas de segurança soaram o alarme.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
       "published_on": "31/12/2026 14:20 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/25/0/0/4366/2910/1440/960/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Da energia solar à suspeita de espionagem: ataques de Trump ameaçam relação entre China e Cuba",
-      "summary": "Pequim renegociou prazos de dívidas soberanas enquanto empresas contabilizam prejuízos com a retração da economia da ilha",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Economia",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/da-energia-solar-a-suspeita-de-espionagem-ataques-de-trump-ameacam-relacao-entre-china-e-cuba/",
-      "published_on": "31/12/2026 13:13 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM4H1FO-BASEIMAGE-e1797118313495.jpg?w=200",
       "selection": "automatic"
     },
     {
