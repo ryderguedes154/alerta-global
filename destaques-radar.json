@@ -1,7 +1,7 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T18:27:37.628693Z",
+  "checked_at": "2026-12-31T18:33:02.765984Z",
   "status": "checado",
   "items": [
     {
@@ -15,6 +15,19 @@
       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
       "published_on": "31/12/2026 13:05 (Boa Vista)",
       "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2125a90bd0aae008a2e2bf9ed48ad95a",
+      "selection": "automatic"
+    },
+    {
+      "title": "Rússia e Ucrânia trocam centenas de prisioneiros enquanto o cessar-fogo de ano novo está em andamento",
+      "summary": "Um adolescente foi morto por um drone russo na cidade ucraniana de Kharkiv no primeiro dia da trégua de 48 horas, disse o prefeito.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_on": "31/12/2026 10:55 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "selection": "automatic"
     },
     {
@@ -57,29 +70,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Ucrânia e Rússia trocam prisioneiros enquanto o cessar-fogo de Ano Novo se concretiza",
-      "summary": "Uma segunda trégua curta entre a Rússia e a Ucrânia entrou em vigor no Ano Novo, e os dois lados realizaram outra troca de prisioneiros em grande escala.",
+      "title": "Irã ‘pronto para a guerra’, afirma o ministro das Relações Exteriores, enquanto Trump considera novos ataques",
+      "summary": "Os comentários do ministro iraniano, Abbas Araghchi, surgiram após relatos de que o presidente Trump estava a pensar numa nova ação militar.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
-      "published_on": "31/12/2026 11:02 (Boa Vista)",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/823f278f-b483-4413-bc65-523d1925ac1f/thumbnail/1200x630/1dcc8907fb232a7570ebf20e34efcecb/ukraine-russia-prisoner-war-swap.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
-      "summary": "Inteligência dos EUA contradiz Trump, diz agência Avaliações dos serviços de Inteligência dos Estados Unidos não corroboram afirmações feitas nesta semana pelo presidente Donald Trump de que Cuba está desenvolvendo mísseis \"sofisticados\" e capazes de atingir os país, segundo a agência de notícias Reuters. ✅ Siga o canal de notícias internacionais do g1 no Wh",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
-      "published_on": "31/12/2026 10:07 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/W-1r5J-6_0AVIZTgoJVo9suJL28=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/i/5ANNc3RaaphOe49m6ICQ/2026-12-29t163410z-566766693-rc2shpa7r4sf-rtrmadp-3-cuba-crisis-usa-un.jpg",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+      "published_on": "31/12/2026 11:08 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
