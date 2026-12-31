@@ -1,8 +1,8 @@
 {
   "edition": "30/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T02:29:56.675353Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-31T02:35:03.399779Z",
+  "status": "checado",
   "items": [
     {
       "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
@@ -15,6 +15,19 @@
       "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
       "published_on": "30/12/2026 18:31 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Terremoto de magnitude 6.1 — 145 km S of Boyolangu, Indonesia",
+      "summary": "Evento sísmico registrado pelo USGS. Consulte a fonte oficial para localização, profundidade e atualizações.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Clima e desastres",
+      "region": "145 km S of Boyolangu, Indonesia",
+      "country": "GLOBAL",
+      "source": "USGS",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+      "published_on": "30/12/2026 22:17 (Boa Vista)",
+      "image": "",
       "selection": "automatic"
     },
     {
@@ -93,19 +106,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published_on": "30/12/2026 21:52 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
-      "summary": "Marco Rubio é o rosto da política externa de Trump como seu secretário de Estado. Reuters Marco Rubio já foi um crítico ferrenho de Donald Trump. Durante a campanha das primárias republicanas de 2016, que ele perdeu, Rubio constantemente chamava Trump de \"impostor\". Em resposta, Trump o apelidou de \"Pequeno Marco\". Os dois divergiam em diversas questões impo",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Geral",
-      "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
-      "published_on": "30/12/2026 14:32 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/qgi2GfCebZAqIzwnW6IqvPJNMtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/2/KWAR9kTbmbAnTbfI0hZQ/imagem-cortada-89-.jpg",
       "selection": "automatic"
     }
   ]
