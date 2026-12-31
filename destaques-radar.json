@@ -1,7 +1,7 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T10:28:47.729500Z",
+  "checked_at": "2026-12-31T10:34:16.690218Z",
   "status": "checado",
   "items": [
     {
@@ -15,19 +15,6 @@
       "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
       "published_on": "31/12/2026 04:39 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
-      "selection": "automatic"
-    },
-    {
-      "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
-      "summary": "As autoridades negaram que quaisquer dados tenham sido roubados em um ciberataque que interrompeu os serviços de emissão de documentos de identidade e passaportes do Equador. Mas, em meio a um aumento nos ataques cibernéticos feitos por IA, legisladores e empresas de segurança soaram o alarme.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Segurança cibernética",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-      "published_on": "30/12/2026 18:31 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
@@ -54,6 +41,19 @@
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "published_on": "31/12/2026 02:49 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Um ciberataque no Equador aumenta os temores de um futuro turbulento de ataques de hackers",
+      "summary": "As autoridades negaram que quaisquer dados tenham sido roubados em um ciberataque que interrompeu os serviços de emissão de documentos de identidade e passaportes do Equador. Mas, em meio a um aumento nos ataques cibernéticos feitos por IA, legisladores e empresas de segurança soaram o alarme.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Segurança cibernética",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "published_on": "30/12/2026 18:31 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
