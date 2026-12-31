@@ -1,8 +1,8 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2026-12-31T18:59:18.468715Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2026-12-31T19:04:27.809695Z",
+  "status": "checado",
   "items": [
     {
       "title": "O preço do petróleo sobe após Trump ter dito que está pensando em novos ataques ao Irã",
@@ -57,6 +57,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Por que Vladimir Putin está poupando a Finlândia após o ataque com mísseis no seu espaço aéreo",
+      "summary": "O Presidente da Rússia pediu desculpas ao seu homólogo finlandês, Alexander Stubb, pelo míssil que sobrevoou o país nórdico, ao mesmo tempo que negou a origem russa de um drone que caiu na Polónia. Uma forma de “dividir os membros da Aliança Atlântica”, sugeriu o primeiro-ministro polaco, Donald Tusk.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+      "published_on": "31/12/2026 15:00 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/28/45/0/5865/3910/1440/960/60/0/f5702d6_ftp-1-9kys2cf2blmt-2026-12-28t185928z-791877152-rc25hpa5wfty-rtrmadp-3-ukraine-crisis-russia-finland-putin.JPG",
+      "selection": "automatic"
+    },
+    {
       "title": "VÍDEO | Guerra na Ucrânia: em plena trégua, um adolescente é morto por um drone russo em Kharkiv",
       "summary": "A Rússia acusou a Ucrânia de não ter respeitado esse cessar-fogo, realizando centenas de ataques de artilharia e com drones. Um último cessar-fogo deve ocorrer de 6 a 8 de janeiro, para a celebração do Natal Ortodoxo.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,19 +80,6 @@
       "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
       "published_on": "31/12/2026 14:20 (Boa Vista)",
       "image": "https://img.lemde.fr/2026/12/25/0/0/4366/2910/1440/960/60/0/0599e2c_ftp-1-wfp9kov8fx4d-afp-e3ed7cq.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã ‘pronto para a guerra’, afirma o ministro das Relações Exteriores, enquanto Trump considera novos ataques",
-      "summary": "Os comentários do ministro iraniano, Abbas Araghchi, surgiram após relatos de que o presidente Trump estava a pensar numa nova ação militar.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-      "published_on": "31/12/2026 11:08 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
