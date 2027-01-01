@@ -1,8 +1,8 @@
 {
   "edition": "01/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-01T08:15:27.767402Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2027-01-01T08:20:39.851975Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump aumenta as tarifas dos EUA sobre automóveis do Canadá na escalada da guerra comercial",
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Rússia e Ucrânia trocam mais prisioneiros enquanto o cessar-fogo de Ano-Novo se mantém, apesar das alegações de violações",
-      "summary": "A trégua de 48 horas parece estar sendo amplamente mantida, apesar das alegações de violações de ambos os lados, já que a Ucrânia afirma que três pessoas foram mortas no primeiro dia.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_on": "31/12/2026 16:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Trump revive lei anticomunista da Guerra Fria para",
       "summary": "O fato de o presidente dos EUA, Trump, ter retomado uma lei anticomunista raramente usada gerou preocupações sobre possíveis restrições à dissidência política nos EUA. O que os críticos chamaram de ataque à liberdade de expressão, ele disse ser uma questão de segurança nacional.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
       "published_on": "01/01/2027 02:01 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798783202.jpg?resize=1615%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Rússia e Ucrânia trocam mais prisioneiros enquanto o cessar-fogo de Ano-Novo se mantém, apesar das alegações de violações",
+      "summary": "A trégua de 48 horas parece estar sendo amplamente mantida, apesar das alegações de violações de ambos os lados, já que a Ucrânia afirma que três pessoas foram mortas no primeiro dia.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_on": "31/12/2026 16:15 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "selection": "automatic"
     },
     {
