@@ -1,7 +1,7 @@
 {
   "edition": "01/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-01T23:21:49.168930Z",
+  "checked_at": "2027-01-01T23:26:59.113411Z",
   "status": "checado",
   "items": [
     {
@@ -31,6 +31,19 @@
       "selection": "automatic"
     },
     {
+      "title": "Trump confirma ataque dos EUA ao Irã e ameaça destruir infraestrutura energética do país",
+      "summary": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee O presidente dos Estados Unidos, Donald Trump, confirmou nesta sexta-feira (1º) que o país realizou ataques com mísseis, aeronaves e drone",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+      "published_on": "01/01/2027 19:20 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/7-WwGN_ZLs93TED41AhcloyTgeY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/AxGsaFQuueyvX33CgJbg/2026-12-28t163650z-1912708253-rc24hpawifbi-rtrmadp-3-usa-trump.jpg",
+      "selection": "automatic"
+    },
+    {
       "title": "Israel aciona sirenes de alerta diante da possibilidade de lançamento de mísseis",
       "summary": "Sirenes de alerta foram acionadas em todo o território de Israel nesta sexta-feira (1º), diante da possibilidade de lançamento de mísseis contra o país, segundo as Forças Armadas israelenses. De acordo com os militares, a medida é preventiva e tem como objetivo preparar a população para um possível ataque. Avisos com instruções também foram enviados diretame",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -54,19 +67,6 @@
       "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
       "published_on": "01/01/2027 19:05 (Boa Vista)",
       "image": "https://imagenes.elpais.com/resizer/v2/LK3LQUUK3NNFVB7YJXSL356JNY.jpg?auth=99016048d02e374d2ed8381abfcbf93e54d0304a35f9f9b9e3aab6fa6b0ed10a",
-      "selection": "automatic"
-    },
-    {
-      "title": "Trump supostamente se reúne com assessores para discutir opções para novos ataques ao Irã",
-      "summary": "A Grã-Bretanha retira pessoal de Teerã e os militares israelenses estão em alerta máximo em meio à agitação da atividade diplomática Donald Trump teria se reunido com os principais conselheiros de segurança nacional na sexta-feira para discutir opções para novos ataques militares ao Irã, informou o Wall Street Journal, enquanto uma enxurrada de movimentos di",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "published_on": "01/01/2027 18:48 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5fad2324b1a314d0288aa35fefad5d42",
       "selection": "automatic"
     },
     {
