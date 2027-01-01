@@ -1,8 +1,8 @@
 {
   "edition": "01/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-01T17:07:52.157056Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2027-01-01T17:13:15.325900Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump intensifica a guerra comercial com o Canadá por causa das tarifas sobre veículos",
@@ -31,42 +31,42 @@
       "selection": "automatic"
     },
     {
-      "title": "\"Sábado de sol\": os planos de férias dos britânicos são nublados pela guerra no Irã, pela IA e pela crise climática",
-      "summary": "As reservas para Dubai despencam e os preços para a Turquia, o Egito e o Oriente Médio caem – mas quase um quarto das pessoas não planeja tirar férias este ano, segundo um estudo. Os turistas britânicos acharão cada vez mais difícil deixar os acontecimentos mundiais para trás este ano, sugerem dados do setor, já que a guerra no Irã, o avanço da IA e a crise ",
+      "title": "Rússia e Ucrânia acusam-se mutuamente de violações do cessar-fogo",
+      "summary": "A Ucrânia e a Rússia acusaram-se mutuamente de violar um cessar-fogo de Ano Novo mediado pelos EUA, lançando ainda mais dúvidas sobre a frágil trégua. Kiev diz que os ataques russos mataram seis civis desde que o cessar-fogo de 48 horas entrou em vigor, enquanto Moscovo afirma que a Ucrânia cometeu mais de 4.000 violações. A trégua temporária deve expirar ai",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "published_on": "01/01/2027 12:50 (Boa Vista)",
+      "image": "https://s.france24.com/media/display/1e512d08-0602-11f2-9486-c96e65c7c051/w:1024/p:16x9/EN-20270101-170122-170414-CS.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "Donald Trump desenterra a lei anticomunista da Guerra Fria, mensagem enviada à formação de Zohran Mamdani e Alexandria Ocasio-Cortez",
+      "summary": "A Lei de Controlo Comunista, um texto que proibia o Partido Comunista nos Estados Unidos e criminalizava a adesão a organizações que realizavam “ações comunistas”, foi transmitida num memorando do presidente americano.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "FR",
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
+      "published_on": "01/01/2027 12:39 (Boa Vista)",
+      "image": "https://img.lemde.fr/2026/12/28/0/0/5500/3666/1440/960/60/0/73339e0_ftp-1-fov33padxtsb-2026-12-28t155502z-955804671-rc23hpaz5k3e-rtrmadp-3-usa-trump.JPG",
+      "selection": "automatic"
+    },
+    {
+      "title": "Protestos depois que Trump busca uso da lei anticomunista da era da Guerra Fria",
+      "summary": "Apoiadores do DSA recuam depois que o presidente orienta as autoridades a usarem a Lei de Controle Comunista de 1954",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "GB",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-      "published_on": "01/01/2027 11:00 (Boa Vista)",
-      "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=50b768cb990332be39fc7f39b82c80ff",
-      "selection": "automatic"
-    },
-    {
-      "title": "Irã sediará negociações com potências regionais enquanto Trump pondera ataques",
-      "summary": "O Ministério das Relações Exteriores do Irã disse que se reunirá com autoridades do Egito, do Paquistão, do Catar, da Arábia Saudita e da Turquia em Teerã, enquanto o presidente Trump considera retomar os ataques após meses de impasse.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "published_on": "01/01/2027 10:16 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-      "selection": "automatic"
-    },
-    {
-      "title": "Cuba acusa Trump de reviver política de perseguição da Guerra Fria",
-      "summary": "Vice-chanceler cubano critica uso da Lei de Controle Comunista de 1954 para investigar ligações com o país",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "BR",
-      "source": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/internacional/cuba-acusa-trump-de-reviver-politica-de-perseguicao-da-guerra-fria/",
-      "published_on": "01/01/2027 09:11 (Boa Vista)",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM4H1FO-BASEIMAGE-e1797118313495.jpg?w=200",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "published_on": "01/01/2027 12:36 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d58186feafe04384634d0071e4c9c5bb",
       "selection": "automatic"
     },
     {
