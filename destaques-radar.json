@@ -1,8 +1,8 @@
 {
   "edition": "31/12/2026",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-01T00:22:51.929097Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2027-01-01T00:28:02.275696Z",
+  "status": "checado",
   "items": [
     {
       "title": "Trump aumenta as tarifas dos EUA sobre automóveis do Canadá na escalada da guerra comercial",
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Exército cubano aumenta sua presença em Havana dias após Trump ordenar ataques",
-      "summary": "HAVANA (AP) — As forças armadas cubanas aumentaram sua presença nas ruas de Havana na quinta-feira, dias depois de o presidente dos Estados Unidos, Donald Trump, ordenar ataques à ilha. Soldados patrulharam as ruas e tanques foram posicionados em locais estratégicos, como a Praça da Revolução. Os Estados Unidos intensificaram seu […]",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "31/12/2026 17:35 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/d2be41f1aa5fda4c58324a44b4321b7110794273/_large.jpeg",
-      "selection": "automatic"
-    },
-    {
       "title": "Rússia e Ucrânia trocam mais prisioneiros enquanto o cessar-fogo de Ano-Novo se mantém, apesar das alegações de violações",
       "summary": "A trégua de 48 horas parece estar sendo amplamente mantida, apesar das alegações de violações de ambos os lados, já que a Ucrânia afirma que três pessoas foram mortas no primeiro dia.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -67,6 +54,19 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "published_on": "31/12/2026 17:17 (Boa Vista)",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80",
+      "selection": "automatic"
+    },
+    {
+      "title": "Como os planos secretos de Teerã e um erro crítico remodelaram a guerra no Irã",
+      "summary": "Uma das primeiras salvas do ataque israelense e americano matou o aiatolá Ali Khamenei e altos funcionários militares. O regime recorreu ao Plano 110.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "published_on": "31/12/2026 16:51 (Boa Vista)",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
     {
