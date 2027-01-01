@@ -1,7 +1,7 @@
 {
   "edition": "01/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-01T22:34:29.159310Z",
+  "checked_at": "2027-01-01T22:39:43.851963Z",
   "status": "checado",
   "items": [
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Um novo ano difícil para os palestinos em Gaza, com os ataques israelenses matando pelo menos 18",
-      "summary": "DEIR AL-BALAH, Gaza (AP) – Os ataques israelenses mataram pelo menos 18 pessoas em Gaza na sexta-feira, incluindo sete membros da mesma família, disseram autoridades de saúde. Foi um início de ano difícil para os palestinos no enclave e um dos dias mais mortíferos desde que o novo governo de Israel foi…",
+      "title": "A Chemist Warehouse afirma que os dados dos clientes foram roubados em um ciberataque e desativa seu site",
+      "summary": "Hackers acessaram os dados de 4.300 clientes australianos e neozelandeses, enquanto a marca de roupas de dormir Peter Alexander também notifica os clientes sobre a violação do site. Receba nosso e-mail de notícias de última hora, o aplicativo gratuito ou o podcast diário de notícias. A Chemist Warehouse revelou que cerca de 4.300 clientes na Austrália e na N",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "US",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/israel-palestinians-gaza-hamas-strikes-3146a7e926615db6aff7d5af380fd843?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FInternational+News",
-      "published_on": "01/01/2027 06:36 (Boa Vista)",
-      "image": "https://ic-cdn.flipboard.com/apnews.com/5b5ec06b9825131bf684ad182881f4b707b5392b/_large.jpeg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "published_on": "01/01/2027 02:58 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01ef9d9444f7177c063f8f11597c59a8",
       "selection": "automatic"
     }
   ]
