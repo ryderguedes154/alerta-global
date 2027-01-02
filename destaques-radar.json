@@ -1,8 +1,8 @@
 {
   "edition": "02/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-02T11:13:50.094323Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2027-01-02T11:19:00.687672Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "O que sabemos sobre os últimos ataques dos EUA e de Israel ao Irã",
-      "summary": "Os EUA afirmam ter lançado a \"Mãe de Todas as Bombas\" no Irã, que seria sua munição não nuclear mais poderosa.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/01/2027 06:58 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-      "selection": "automatic"
-    },
-    {
       "title": "Por que os Estados Unidos e Israel lançaram novos ataques contra o Irã?",
       "summary": "Novos ataques EUA-Israel contra o Irã provocaram uma nova onda de hostilidades em todo o Golfo, com explosões em Dubai, Catar, Bahrein e Arábia Saudita, enquanto Israel, Jordânia e Kuwait também afirmam estar respondendo a ameaças de mísseis.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -52,8 +39,21 @@
       "country": "GB",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/01/2027 06:52 (Boa Vista)",
+      "published_on": "02/01/2027 07:15 (Boa Vista)",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b57/live/5f8a7140-069c-11f2-b95c-3b742ce37f43.png",
+      "selection": "automatic"
+    },
+    {
+      "title": "O que sabemos sobre os últimos ataques dos EUA e de Israel ao Irã",
+      "summary": "Os EUA afirmam ter lançado a \"Mãe de Todas as Bombas\" no Irã, que seria sua munição não nuclear mais poderosa.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/01/2027 07:13 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
       "selection": "automatic"
     },
     {
@@ -65,7 +65,7 @@
       "country": "US",
       "source": "The New York Times",
       "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "published_on": "02/01/2027 07:06 (Boa Vista)",
+      "published_on": "02/01/2027 07:17 (Boa Vista)",
       "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-promo-0210-zmgq/01iran-blog-promo-0210-zmgq-mediumSquareAt3X.jpg",
       "selection": "automatic"
     },
