@@ -1,7 +1,7 @@
 {
   "edition": "02/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-02T11:39:46.064186Z",
+  "checked_at": "2027-01-02T11:44:57.083366Z",
   "status": "checado",
   "items": [
     {
@@ -31,19 +31,6 @@
       "selection": "automatic"
     },
     {
-      "title": "Por que os Estados Unidos e Israel lançaram novos ataques contra o Irã?",
-      "summary": "Novos ataques EUA-Israel contra o Irã provocaram uma nova onda de hostilidades em todo o Golfo, com explosões em Dubai, Catar, Bahrein e Arábia Saudita, enquanto Israel, Jordânia e Kuwait também afirmam estar respondendo a ameaças de mísseis.",
-      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Conflitos",
-      "region": "Global",
-      "country": "GB",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-      "published_on": "02/01/2027 07:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
-      "selection": "automatic"
-    },
-    {
       "title": "O que sabemos sobre os últimos ataques dos EUA e de Israel ao Irã",
       "summary": "Os EUA afirmam ter lançado a \"Mãe de Todas as Bombas\" no Irã, que seria sua munição não nuclear mais poderosa.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
@@ -57,16 +44,29 @@
       "selection": "automatic"
     },
     {
-      "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
-      "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e diversas outras cidades iranianas registraram bombardeios. O regime iraniano respondeu lançando mísseis contra Israel e atacando os países vizinhos no Oriente Médio. EUA e Israel retomaram na sexta (1) ataques de larga escala contra o Irã, que pediu uma reunião de emergência na ONU. O Ex",
+      "title": "Conflito no Oriente Médio pode aproximar o mundo da recessão, alerta economista",
+      "summary": "Os custos mais altos de energia e as taxas de hipoteca são \"quase inevitáveis\" se a mais recente escalada entre os Estados Unidos, Israel e o Irã continuar, afirma o professor Mohamed El-Erian.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "BR",
-      "source": "G1 Mundo",
-      "url": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
-      "published_on": "02/01/2027 07:36 (Boa Vista)",
-      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+      "country": "GB",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "published_on": "02/01/2027 06:51 (Boa Vista)",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "selection": "automatic"
+    },
+    {
+      "title": "EUA e Israel retomam grandes ataques ao Irã após 10 meses de guerra",
+      "summary": "O presidente Trump afirma que as informações de inteligência desclassificadas mostrarão que ele \"tinha o dever absoluto de agir\", enquanto ataques dos EUA e de Israel atingem Teerã e a cidade sagrada iraniana de Mashhad.",
+      "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
+      "category": "Conflitos",
+      "region": "Global",
+      "country": "US",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "published_on": "02/01/2027 07:40 (Boa Vista)",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/02/187bbde9-3f2a-4f53-84a9-6e564b17bd16/thumbnail/1200x630g2/4c1eb8a1d70c49db1de6a78aa4b6412a/iran-us-strikes-2311947315.jpg",
       "selection": "automatic"
     },
     {
