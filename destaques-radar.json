@@ -1,7 +1,7 @@
 {
   "edition": "02/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-02T11:34:34.098705Z",
+  "checked_at": "2027-01-02T11:39:46.064186Z",
   "status": "checado",
   "items": [
     {
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "EUA e Israel retomam grandes ataques ao Irã após 10 meses de guerra",
-      "summary": "O presidente Trump afirma que as informações de inteligência desclassificadas mostrarão que ele \"tinha o dever absoluto de agir\", enquanto ataques dos EUA e de Israel atingem Teerã e a cidade sagrada iraniana de Mashhad.",
+      "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+      "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e diversas outras cidades iranianas registraram bombardeios. O regime iraniano respondeu lançando mísseis contra Israel e atacando os países vizinhos no Oriente Médio. EUA e Israel retomaram na sexta (1) ataques de larga escala contra o Irã, que pediu uma reunião de emergência na ONU. O Ex",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
-      "country": "US",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-      "published_on": "02/01/2027 07:33 (Boa Vista)",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/02/187bbde9-3f2a-4f53-84a9-6e564b17bd16/thumbnail/1200x630g2/4c1eb8a1d70c49db1de6a78aa4b6412a/iran-us-strikes-2311947315.jpg",
+      "country": "BR",
+      "source": "G1 Mundo",
+      "url": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+      "published_on": "02/01/2027 07:36 (Boa Vista)",
+      "image": "https://s2-g1.glbimg.com/jj0GJyRSCBPRxYsZZ3L8v4zS_0o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
       "selection": "automatic"
     },
     {
@@ -96,16 +96,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Autoridades de saúde afirmam que ataques israelenses mataram 18 pessoas em Gaza",
-      "summary": "O número de mortos foi um dos mais altos desde que o primeiro-ministro Gadi Eisenkot assumiu o cargo no mês passado. As forças armadas israelenses disseram ter matado vários militantes palestinos.",
+      "title": "A Chemist Warehouse afirma que os dados dos clientes foram roubados em um ciberataque e desativa seu site",
+      "summary": "Hackers acessaram os dados de 4.300 clientes australianos e neozelandeses, enquanto a marca de roupas de dormir Peter Alexander também notifica os clientes sobre a violação do site. Receba nosso e-mail de notícias de última hora, o aplicativo gratuito ou o podcast diário de notícias. A Chemist Warehouse revelou que cerca de 4.300 clientes na Austrália e na N",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
-      "category": "Saúde",
+      "category": "Segurança cibernética",
       "region": "Global",
-      "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "published_on": "01/01/2027 19:38 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+      "country": "GB",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "published_on": "01/01/2027 02:58 (Boa Vista)",
+      "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01ef9d9444f7177c063f8f11597c59a8",
       "selection": "automatic"
     }
   ]
