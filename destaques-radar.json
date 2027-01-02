@@ -1,8 +1,8 @@
 {
   "edition": "02/01/2027",
   "description": "Seleção automática de manchetes publicadas por fontes jornalísticas e oficiais, com links originais. As informações devem ser confirmadas na fonte e podem ser atualizadas.",
-  "checked_at": "2027-01-02T11:29:22.205922Z",
-  "status": "sem_novas_materias_relevantes",
+  "checked_at": "2027-01-02T11:34:34.098705Z",
+  "status": "checado",
   "items": [
     {
       "title": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
@@ -40,7 +40,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
       "published_on": "02/01/2027 07:15 (Boa Vista)",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b57/live/5f8a7140-069c-11f2-b95c-3b742ce37f43.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
       "selection": "automatic"
     },
     {
@@ -57,16 +57,16 @@
       "selection": "automatic"
     },
     {
-      "title": "Atualizações ao vivo: Irã dispara mísseis em todo o Oriente Médio em retaliação aos ataques EUA-Israel",
-      "summary": "O ataque maciço dos EUA e de Israel mergulhou a região de volta na incerteza, sem um objetivo final claro. O presidente Trump ainda não definiu claramente seus objetivos de guerra, além de dizer ao The New York Times que queria a \"vitória\".",
+      "title": "EUA e Israel retomam grandes ataques ao Irã após 10 meses de guerra",
+      "summary": "O presidente Trump afirma que as informações de inteligência desclassificadas mostrarão que ele \"tinha o dever absoluto de agir\", enquanto ataques dos EUA e de Israel atingem Teerã e a cidade sagrada iraniana de Mashhad.",
       "impact_br": "Impactos específicos no Brasil não foram avaliados automaticamente. Consulte a matéria original.",
       "category": "Conflitos",
       "region": "Global",
       "country": "US",
-      "source": "The New York Times",
-      "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "published_on": "02/01/2027 07:17 (Boa Vista)",
-      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-promo-0210-zmgq/01iran-blog-promo-0210-zmgq-mediumSquareAt3X.jpg",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "published_on": "02/01/2027 07:33 (Boa Vista)",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/02/187bbde9-3f2a-4f53-84a9-6e564b17bd16/thumbnail/1200x630g2/4c1eb8a1d70c49db1de6a78aa4b6412a/iran-us-strikes-2311947315.jpg",
       "selection": "automatic"
     },
     {
